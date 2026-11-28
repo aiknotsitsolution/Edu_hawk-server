@@ -472,10 +472,18 @@ export default function HeroSection() {
   };
 
   useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentHeroSlide((prev) => (prev + 1) % ROTATING_HEADINGS.length);
-    }, 4500);
-    return () => clearInterval(interval);
+    let interval;
+    // Delay initial slide rotation by 6.5s so browser establishes initial LCP paint immediately on first frame
+    const timeout = setTimeout(() => {
+      interval = setInterval(() => {
+        setCurrentHeroSlide((prev) => (prev + 1) % ROTATING_HEADINGS.length);
+      }, 5000);
+    }, 6500);
+
+    return () => {
+      clearTimeout(timeout);
+      if (interval) clearInterval(interval);
+    };
   }, []);
 
   const seo = homeData.seo || {
@@ -505,7 +513,7 @@ export default function HeroSection() {
         path="/"
         ogType="website"
       >
-        <link rel="preload" as="image" href={HERO_SLIDE_IMAGES[0] || heroAbroad1} fetchPriority="high" />
+        <link rel="preload" as="image" href={HERO_SLIDE_IMAGES[0] || heroAbroad1} fetchpriority="high" />
       </SeoHead>
 
       <div className="min-h-screen bg-white font-sans overflow-x-hidden w-full text-slate-900">
@@ -533,6 +541,8 @@ export default function HeroSection() {
                   height={1281}
                   sizes="100vw"
                   loading={index === 0 ? "eager" : "lazy"}
+                  decoding={index === 0 ? "sync" : "async"}
+                  fetchpriority={index === 0 ? "high" : "low"}
                   className="w-full h-full object-cover aspect-auto"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#071d38]/85 via-black/50 to-black/30" />
@@ -574,19 +584,23 @@ export default function HeroSection() {
                 </div>
 
                 {/* Slider Indicators - Integrated in content flow */}
-                <div className="flex justify-center gap-2.5 z-30 pointer-events-auto">
+                <div className="flex justify-center gap-1 z-30 pointer-events-auto items-center">
                   {ROTATING_HEADINGS.map((_, i) => (
                     <button
                       key={i}
                       type="button"
                       aria-label={`Slide ${i + 1}`}
                       onClick={() => setCurrentHeroSlide(i)}
-                      className={`h-2 rounded-full transition-all duration-400 shadow-md cursor-pointer ${
-                        i === currentHeroSlide % ROTATING_HEADINGS.length
-                          ? "w-8 bg-[#d4a853] ring-2 ring-[#d4a853]/60"
-                          : "w-2 bg-white/60 hover:bg-white/90"
-                      }`}
-                    />
+                      className="p-3 min-w-[44px] min-h-[44px] flex items-center justify-center cursor-pointer group"
+                    >
+                      <span
+                        className={`h-2 rounded-full transition-all duration-400 shadow-md block ${
+                          i === currentHeroSlide % ROTATING_HEADINGS.length
+                            ? "w-8 bg-[#d4a853] ring-2 ring-[#d4a853]/60"
+                            : "w-2 bg-white/60 group-hover:bg-white/90"
+                        }`}
+                      />
+                    </button>
                   ))}
                 </div>
               </div>
@@ -603,7 +617,7 @@ export default function HeroSection() {
                 const isLongText = (s.n || "").length > 6;
                 return (
                   <div key={i} className="flex flex-col items-center justify-start text-center p-2 group">
-                    <div className={`h-10 sm:h-12 flex items-center justify-center font-black text-[#d4a853] tracking-tight leading-tight group-hover:scale-105 transition-transform ${
+                    <div className={`h-10 sm:h-12 flex items-center justify-center font-black text-[#996515] tracking-tight leading-tight group-hover:scale-105 transition-transform ${
                       isLongText
                         ? "text-sm sm:text-lg lg:text-xl font-extrabold whitespace-nowrap sm:whitespace-normal"
                         : "text-2xl sm:text-3xl lg:text-4xl"
@@ -667,7 +681,7 @@ export default function HeroSection() {
           <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 lg:gap-14 items-center">
             <div>
               <div className="w-14 bg-gradient-to-r from-[#d4a853] to-[#f0c070] mb-4 h-1" />
-              <p className="text-[#d4a853] uppercase tracking-widest text-xs font-bold mb-2">
+              <p className="text-[#996515] uppercase tracking-widest text-xs font-bold mb-2">
                 {about.tag || "WHO WE ARE"}
               </p>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0a2342] leading-tight mb-5">
@@ -726,7 +740,7 @@ export default function HeroSection() {
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-12 md:mb-16">
               <div className="w-16 h-1 bg-gradient-to-r from-[#d4a853] to-[#f0c070] mx-auto mb-4" />
-              <p className="text-[#d4a853] uppercase tracking-widest text-xs md:text-sm font-bold mb-3">
+              <p className="text-[#996515] uppercase tracking-widest text-xs md:text-sm font-bold mb-3">
                 {studyPrograms.tag || "EXPLORE YOUR OPTIONS"}
               </p>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#0a2342] mb-4">
@@ -791,7 +805,7 @@ export default function HeroSection() {
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-10 md:mb-14">
               <div className="w-16 h-1 bg-gradient-to-r from-[#d4a853] to-[#f0c070] mx-auto mb-4" />
-              <p className="text-[#d4a853] uppercase tracking-widest text-xs md:text-sm font-bold mb-3">
+              <p className="text-[#996515] uppercase tracking-widest text-xs md:text-sm font-bold mb-3">
                 {studyDestinations.tag || "EXPLORE THE WORLD"}
               </p>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#0a2342] mb-4">
@@ -843,7 +857,7 @@ export default function HeroSection() {
                     <span className="font-bold text-sm text-[#0a2342] group-hover:text-[#d4a853] transition-colors">
                       {country.name}
                     </span>
-                    <span className="text-[11px] text-slate-400 mt-0.5">Explore Programs →</span>
+                    <span className="text-[11px] text-slate-600 mt-0.5">Explore Programs →</span>
                   </Link>
                 ))}
               </div>
@@ -863,7 +877,7 @@ export default function HeroSection() {
                     <span className="font-bold text-sm text-[#0a2342] group-hover:text-[#d4a853] transition-colors">
                       {country.name}
                     </span>
-                    <span className="text-[11px] text-slate-400 mt-0.5">MBBS Guide →</span>
+                    <span className="text-[11px] text-slate-600 mt-0.5">MBBS Guide →</span>
                   </Link>
                 ))}
               </div>
@@ -886,7 +900,7 @@ export default function HeroSection() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-14">
               <div className="w-16 h-1 bg-gradient-to-r from-[#d4a853] to-[#f0c070] mx-auto mb-4" />
-              <p className="text-[#d4a853] uppercase tracking-widest text-xs md:text-sm font-bold mb-3">
+              <p className="text-[#996515] uppercase tracking-widest text-xs md:text-sm font-bold mb-3">
                 {whyChoose.tag || "THE EDU-HAWK ADVANTAGE"}
               </p>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#0a2342] mb-4">
@@ -963,7 +977,7 @@ export default function HeroSection() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-14">
               <div className="w-16 h-1 bg-gradient-to-r from-[#d4a853] to-[#f0c070] mx-auto mb-4" />
-              <p className="text-[#d4a853] uppercase tracking-widest text-xs md:text-sm font-bold mb-3">
+              <p className="text-[#996515] uppercase tracking-widest text-xs md:text-sm font-bold mb-3">
                 {ourServices.tag || "COMPLETE OVERSEAS EDUCATION SUPPORT"}
               </p>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#0a2342] mb-4">
@@ -1011,7 +1025,7 @@ export default function HeroSection() {
               {scholarships.description || "Your academic ambitions shouldn't be limited by uncertainty about finances. Explore university scholarships, merit-based awards, country-specific funding, and other financial opportunities that may be available for your chosen program."}
             </p>
 
-            <p className="text-slate-500 text-xs sm:text-sm max-w-2xl mx-auto mb-8 font-medium">
+            <p className="text-slate-600 text-xs sm:text-sm max-w-2xl mx-auto mb-8 font-medium">
               {scholarships.subtext || "Our counselors help you understand scholarship eligibility, requirements, and application timelines."}
             </p>
 
@@ -1031,7 +1045,7 @@ export default function HeroSection() {
           <div className="max-w-4xl mx-auto">
             <div className="mb-10 text-center">
               <div className="w-16 h-1 bg-gradient-to-r from-[#d4a853] to-[#f0c070] mx-auto mb-4" />
-              <p className="text-[#d4a853] uppercase tracking-widest text-xs md:text-sm font-bold mb-3">
+              <p className="text-[#996515] uppercase tracking-widest text-xs md:text-sm font-bold mb-3">
                 FREQUENTLY ASKED QUESTIONS
               </p>
               <h3 className="text-3xl sm:text-4xl font-extrabold text-[#0a2342]">
@@ -1114,7 +1128,7 @@ export default function HeroSection() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-14">
               <div className="w-16 h-1 bg-gradient-to-r from-[#d4a853] to-[#f0c070] mx-auto mb-4" />
-              <p className="text-[#d4a853] uppercase tracking-widest text-xs md:text-sm font-bold mb-3">
+              <p className="text-[#996515] uppercase tracking-widest text-xs md:text-sm font-bold mb-3">
                 GET IN TOUCH
               </p>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#0a2342] mb-4">
@@ -1289,13 +1303,13 @@ export default function HeroSection() {
                       {item.icon}
                     </div>
                     <div>
-                      <div className="text-[#d4a853] text-[10px] uppercase tracking-widest font-bold mb-0.5">
+                      <div className="text-[#996515] text-[10px] uppercase tracking-widest font-bold mb-0.5">
                         {item.title}
                       </div>
                       <div className="font-bold text-[#0a2342] text-sm sm:text-base">
                         {item.detail}
                       </div>
-                      <div className="text-slate-500 text-xs mt-0.5">
+                      <div className="text-slate-600 text-xs mt-0.5">
                         {item.sub}
                       </div>
                     </div>
@@ -1319,7 +1333,7 @@ export default function HeroSection() {
             href="https://wa.me/919630736070?text=Hi%20EduHawk,%20I%20am%20interested%20in%20Study%20Abroad"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex-1 flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-emerald-600 text-white font-semibold text-xs shadow-md"
+            className="flex-1 flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-emerald-700 text-white font-semibold text-xs shadow-md"
           >
             <MessageCircle size={15} />
             <span>WhatsApp</span>

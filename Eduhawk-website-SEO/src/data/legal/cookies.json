@@ -1,0 +1,54 @@
+{
+  "seo": {
+    "title": "Cookies Policy | Edu-Hawk Worldwide",
+    "description": "Learn how EduHawk Worldwide uses essential, analytical, functional, and marketing cookies, and how to manage them in your browser settings."
+  },
+  "title": "Cookies Policy",
+  "lastUpdated": "January 15, 2026",
+  "sections": [
+    {
+      "heading": "What are Cookies?",
+      "content": "Cookies are small text files that are stored on your device when you visit a website. They help websites remember your preferences, improve performance, and provide a better browsing experience.\n\nAt **EduHawk Worldwide**, we use cookies to make our website easier to use and more relevant to your needs."
+    },
+    {
+      "heading": "Types of Cookies We Use",
+      "bullets": [
+        "**Essential Cookies:** These are necessary for the website to work properly, including navigation, security, and accessibility.",
+        "**Analytical Cookies:** These help us understand how visitors use our website so we can improve content, layout, and user experience.",
+        "**Functional Cookies:** These remember your preferences and settings such as language or region-related choices.",
+        "**Marketing Cookies:** These may be used to understand the effectiveness of campaigns and provide more relevant promotional content."
+      ]
+    },
+    {
+      "heading": "Why We Use Cookies",
+      "content": "We use cookies to:",
+      "bullets": [
+        "Improve website performance and reliability",
+        "Remember user preferences and settings",
+        "Analyze user behavior and improve our services",
+        "Provide more relevant search and content recommendations"
+      ]
+    },
+    {
+      "heading": "Your Choices",
+      "content": "You can manage cookies through your browser settings. Most browsers allow you to accept, reject, or delete cookies. However, disabling certain cookies may affect the functionality of some parts of our website.\n\nYou may also use your browser’s privacy settings to block third-party cookies or clear stored cookies at any time."
+    },
+    {
+      "heading": "Third-Party Cookies",
+      "content": "Some third-party services used on our website may also place cookies to help us measure performance, improve services, or manage analytics. We do not sell your personal data, and third-party cookies are governed by the respective provider’s privacy settings and policies."
+    },
+    {
+      "heading": "Consent and Updates",
+      "content": "By continuing to use our website, you consent to the use of cookies in accordance with this policy. We may update this Cookies Policy from time to time to reflect changes in technology, law, or our services."
+    }
+  ],
+  "contactTitle": "Contact Us",
+  "contactIntro": "If you have any questions regarding this Cookies Policy, please contact us:",
+  "contact": {
+    "phone": "+91 96307 36070",
+    "email": "info@eduhawk.in",
+    "website": "eduhawk.in"
+  },
+  "consentText": "",
+  "copyright": "© 2026 EduHawk Worldwide. All Rights Reserved."
+}

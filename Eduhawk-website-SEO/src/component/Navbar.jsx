@@ -359,6 +359,7 @@ const Navbar = () => {
     { name: "Tajikistan", path: "tajikistan" },
     { name: "Egypt", path: "egypt" },
     { name: "Georgia", path: "georgia" },
+    { name: "China", path: "china" },
     { name: "Vietnam", path: "vietnam" },
   ];
 

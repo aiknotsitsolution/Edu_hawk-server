@@ -702,7 +702,7 @@ const PhysiotherapyAbroad = () => {
         </div>
       </section>
 
-      {/* ================= 1. WHY STUDY PHYSIOTHERAPY IN USA ================= */}
+      {/* ================= Why Study PHYSIOTHERAPY IN USA ================= */}
       <section className="py-16 sm:py-20 bg-slate-50" id="why-usa">
         <div className="max-w-6xl mx-auto px-6">
           <div className="mb-10">

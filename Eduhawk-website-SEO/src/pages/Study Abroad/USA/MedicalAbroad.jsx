@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import cmsData from "../../../data/study_abroad/usa_mbbs.json";
 import SeoHead from "../../../component/SeoHead.jsx";
 
 const MedicalAbroad = () => {

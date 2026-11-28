@@ -95,10 +95,10 @@ export default function About() {
         path="/about"
         ogType="website"
       >
-        <link rel="preload" as="image" href={heroAbroad1} fetchPriority="high" />
+        <link rel="preload" as="image" href={heroAbroad1} fetchpriority="high" />
       </SeoHead>
 
-      <div className="min-h-screen bg-white font-sans text-slate-800">
+      <div className="min-h-screen bg-white font-sans text-slate-800 overflow-x-clip">
         <h1 className="sr-only">About Edu-Hawk Worldwide - Global Education &amp; Study Abroad Consultancy</h1>
 
         {/* 1. HERO CAROUSEL */}

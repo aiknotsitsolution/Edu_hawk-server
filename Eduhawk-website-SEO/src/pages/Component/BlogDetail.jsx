@@ -86,8 +86,8 @@ const BlogDetail = () => {
     postExcerpt || "Read the latest study abroad articles from Edu Hawk.";
   const canonicalPath = mySlug ? `/blog/${mySlug}` : "/blog";
 
-  // Post failed to load (rejected thunk, no data) — small message, no endless spinner.
-  if (!post && detailStatus === "failed") {
+  // Post failed to load (rejected thunk, no data, or fetch finished without post) — small message, no endless spinner.
+  if (!post && detailStatus !== "loading") {
     return (
       <>
         <SeoHead
@@ -98,12 +98,13 @@ const BlogDetail = () => {
         />
         <article className="min-h-screen bg-gray-50 pt-8 pb-20">
           <div className="mx-auto max-w-2xl px-4 py-24 text-center">
+            <h1 className="mb-4 text-3xl font-bold text-gray-900">Article Not Found</h1>
             <p className="mb-6 text-lg text-gray-600">
-              This article could not be loaded. It may have been removed.
+              The article you are looking for could not be found or may have been removed.
             </p>
             <Link
               to="/blog"
-              className="inline-flex items-center rounded-full bg-indigo-600 px-6 py-3 font-medium text-white transition-colors hover:bg-indigo-700"
+              className="inline-flex items-center rounded-full bg-indigo-600 px-6 py-3 font-medium text-white transition-colors hover:bg-indigo-700 shadow-md"
             >
               ← View all articles
             </Link>

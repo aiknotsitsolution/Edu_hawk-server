@@ -22,7 +22,7 @@ const page = {
   keywords: "Study Language Courses in Switzerland, Language Courses in Switzerland for Indian Students, Best Universities in Switzerland, Switzerland Language Courses Admission, Cost of Studying in Switzerland, Edu-Hawk Worldwide",
   introTitle: "Switzerland Language Course \u2013 Complete Guide for Indian Students",
   heroParas: [
-    "1. Why study language courses in Switzerland?"
+    "Why Study language courses in Switzerland?"
 ],
   overview: [
     "**Switzerland Language Courses for Indian Students** offer an opportunity to learn a new language in a multi-lingual and multi-cultural environment. Switzerland is a nice place for students who want to learn a new language in a multi-lingual and multi-cultural environment. Switzerland has German, French, Italian and Romansh as national languages, and students can learn communication skills and experience Swiss culture and international education.",

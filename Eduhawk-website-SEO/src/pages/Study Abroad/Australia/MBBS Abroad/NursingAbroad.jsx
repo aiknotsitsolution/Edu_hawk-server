@@ -31,7 +31,6 @@ const page = {
   ],
   overview: [
     "Pursue accredited Nursing programs in Australia, featuring state-of-the-art simulation laboratories and extensive supervised hospital clinical placements. Indian students acquire internationally respected qualifications leading to professional registration with the Nursing and Midwifery Board of Australia (NMBA).",
-    "Australian nursing programs assist students acquire the information and practical skills needed for professional nursing practice by combining academic instruction, simulation-based training, and supervised clinical assignments.",
     "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey."
   ],
   level: "Undergraduate & Postgraduate",

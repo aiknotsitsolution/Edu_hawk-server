@@ -266,7 +266,7 @@ export default function TestDetailPage() {
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
             <img
               src={currentHeroBg}
-              alt=""
+              alt={`${test?.name || "Standardised Test"} Preparation Banner`}
               className="w-full h-full object-cover opacity-60 scale-105 transform motion-safe:transition-transform motion-safe:duration-1000"
               loading="eager"
             />

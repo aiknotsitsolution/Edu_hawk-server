@@ -34,6 +34,7 @@ const Nepal = () => {
                   srcSet="https://asmi.edu.kg/wp-content/uploads/slider2/DJI_0086.jpeg 1x, https://asmi.edu.kg/wp-content/uploads/slider2/DJI_0086.jpeg 2x"
                   sizes="100vw"
                 />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/30 pointer-events-none" />
           <div className="absolute inset-0 flex items-center justify-center">
             <h1 className="text-5xl md:text-7xl font-bold text-white drop-shadow-2xl">
               {cmsData?.hero?.title || "STUDY MBBS IN NEPAL"}

@@ -724,7 +724,7 @@ export const router = createBrowserRouter([
       },
       {
         path: "study-abroad/usa/mbbs",
-        element: <MbbsAbroad />,
+        element: <Navigate to="/study-abroad" replace />,
       },
       {
         path: "study-abroad/usa/business-management",
@@ -951,6 +951,33 @@ export const router = createBrowserRouter([
         path: "mbbs-abroad/italy",
         element: <Italy />,
       },
+      // Bare Country Route Redirects (UI-006)
+      { path: "russia", element: <Navigate to="/mbbs-abroad/russia" replace /> },
+      { path: "georgia", element: <Navigate to="/mbbs-abroad/georgia" replace /> },
+      { path: "kazakhstan", element: <Navigate to="/mbbs-abroad/kazakhstan" replace /> },
+      { path: "kyrgyzstan", element: <Navigate to="/mbbs-abroad/kyrgyzstan" replace /> },
+      { path: "uzbekistan", element: <Navigate to="/mbbs-abroad/uzbekistan" replace /> },
+      { path: "tajikistan", element: <Navigate to="/mbbs-abroad/tajikistan" replace /> },
+      { path: "armenia", element: <Navigate to="/mbbs-abroad/armenia" replace /> },
+      { path: "belarus", element: <Navigate to="/mbbs-abroad/belarus" replace /> },
+      { path: "china", element: <Navigate to="/mbbs-abroad/china" replace /> },
+      { path: "egypt", element: <Navigate to="/mbbs-abroad/egypt" replace /> },
+      { path: "iran", element: <Navigate to="/mbbs-abroad/iran" replace /> },
+      { path: "nepal", element: <Navigate to="/mbbs-abroad/nepal" replace /> },
+      { path: "vietnam", element: <Navigate to="/mbbs-abroad/vietnam" replace /> },
+      { path: "bangladesh", element: <Navigate to="/mbbs-abroad/bangladesh" replace /> },
+      { path: "italy", element: <Navigate to="/mbbs-abroad/italy" replace /> },
+      // Study Abroad Short Country Redirects
+      { path: "uk", element: <Navigate to="/study-abroad" replace /> },
+      { path: "usa", element: <Navigate to="/study-abroad" replace /> },
+      { path: "canada", element: <Navigate to="/study-abroad" replace /> },
+      { path: "australia", element: <Navigate to="/study-abroad" replace /> },
+      { path: "germany", element: <Navigate to="/study-abroad" replace /> },
+      { path: "finland", element: <Navigate to="/study-abroad" replace /> },
+      { path: "france", element: <Navigate to="/study-abroad" replace /> },
+      { path: "ireland", element: <Navigate to="/study-abroad" replace /> },
+      { path: "switzerland", element: <Navigate to="/study-abroad" replace /> },
+      { path: "spain", element: <Navigate to="/study-abroad" replace /> },
       {
         path: "blog/education-blog",
         element: <Navigate to="/blog" replace />,
@@ -1056,6 +1083,10 @@ export const router = createBrowserRouter([
         element: <InformationTechnologyStandaloneFinland />,
       },
       {
+        path: "study-abroad/finland/it",
+        element: <Navigate to="/study-abroad/finland/information-technology" replace />,
+      },
+      {
         path: "study-abroad/finland/engineering/information-technology",
         element: <InformationTechnologyFinland />,
       },
@@ -1086,6 +1117,10 @@ export const router = createBrowserRouter([
       {
         path: "study-abroad/finland/pg/computer-science-engineering",
         element: <MastersinComputerScienceEngineeringPGFinland />,
+      },
+      {
+        path: "study-abroad/finland/pg/computer-science",
+        element: <Navigate to="/study-abroad/finland/pg/computer-science-engineering" replace />,
       },
       {
         path: "study-abroad/finland/pg/electrical-engineering",
@@ -1931,6 +1966,10 @@ export const router = createBrowserRouter([
       {
         path: "study-abroad/uk/computer-science",
         element: <ComputerScienceUK />,
+      },
+      {
+        path: "study-abroad/uk/pg/computer-science",
+        element: <Navigate to="/study-abroad/uk/computer-science" replace />,
       },
       {
         path: "study-abroad/uk/information-technology",
@@ -3373,14 +3412,13 @@ export const routeList = [
   "/study-abroad/finland/business-management",
   "/study-abroad/finland/computer-science",
   "/study-abroad/finland/information-technology",
-  "/study-abroad/finland/it",
   "/study-abroad/finland/pg/aerospace-engineering",
   "/study-abroad/finland/pg/automobile-engineering",
   "/study-abroad/finland/pg/biomedical-engineering",
   "/study-abroad/finland/pg/chemical-engineering",
   "/study-abroad/finland/pg/civil-engineering",
   "/study-abroad/finland/pg/computer-engineering",
-  "/study-abroad/finland/pg/computer-science",
+  "/study-abroad/finland/pg/computer-science-engineering",
   "/study-abroad/finland/pg/electrical-engineering",
   "/study-abroad/finland/pg/electronics-communication",
   "/study-abroad/finland/pg/mechanical-engineering",

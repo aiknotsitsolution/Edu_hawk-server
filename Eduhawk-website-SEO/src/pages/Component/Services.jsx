@@ -111,10 +111,10 @@ export default function Services() {
         path="/services"
         ogType="website"
       >
-        <link rel="preload" as="image" href={serviceHero1} fetchPriority="high" />
+        <link rel="preload" as="image" href={serviceHero1} fetchpriority="high" />
       </SeoHead>
 
-      <div className="min-h-screen bg-white font-sans text-slate-800">
+      <div className="min-h-screen bg-white font-sans text-slate-800 overflow-x-clip">
         {/* Page heading visually hidden for SEO architecture */}
         <h1 className="sr-only">
           Edu-Hawk Worldwide - MBBS Abroad Admission, Counselling and Visa Services
@@ -140,7 +140,7 @@ export default function Services() {
                     currentSlide === idx ? "scale(1.06)" : "scale(1.02)",
                 }}
                 loading={idx === 0 ? "eager" : "lazy"}
-                fetchPriority={idx === 0 ? "high" : "low"}
+                fetchpriority={idx === 0 ? "high" : "low"}
                 srcSet={`${slide.img} 1x, ${slide.img} 2x`}
                 sizes="100vw"
               />

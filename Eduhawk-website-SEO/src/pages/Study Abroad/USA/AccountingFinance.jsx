@@ -123,8 +123,8 @@ const AccountingFinance = () => {
   return (
     <div className="font-sans text-slate-800 bg-white min-h-screen antialiased">
       <SeoHead
-        title="Study Accounting & Finance Abroad | Edu Hawk"
-        description="Study Accounting & Finance abroad with professional pathways like ACCA, CFA and CPA and complete end-to-end admission support."
+        title={afData?.seo?.title || "Study Accounting & Finance Abroad | Edu Hawk"}
+        description={afData?.seo?.description || "Study Accounting & Finance abroad with professional pathways like ACCA, CFA and CPA and complete end-to-end admission support."}
         path="/study-abroad/usa/accounting-finance"
         ogType="website"
         twitterCard="summary_large_image"
@@ -132,10 +132,10 @@ const AccountingFinance = () => {
       {/* Hero with Image */}
       <section className="relative h-[520px] md:h-[580px] flex items-center overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=2011&auto=format&fit=crop"
+          src={afData?.hero?.image || "https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=2011&auto=format&fit=crop"}
           alt="Accounting and Finance professionals"
           className="absolute inset-0 w-full h-full object-cover"
-                  srcSet="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=2011&auto=format&fit=crop 1x, https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=2011&auto=format&fit=crop 2x"
+                  srcSet={`${afData?.hero?.image || "https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=2011&auto=format&fit=crop"} 1x`}
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
         <div className="absolute inset-0 bg-gradient-to-r from-slate-900/90 via-slate-900/75 to-slate-900/55" />
@@ -145,26 +145,30 @@ const AccountingFinance = () => {
             <span className="mx-1.5">›</span> Accounting & Finance
           </div>
           <div className="text-xs font-semibold tracking-wider uppercase text-blue-300 mb-3">
-            Study Accounting & Finance · Abroad
+            {afData?.hero?.badge || "Study Accounting & Finance · Abroad"}
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight max-w-2xl mb-5 text-white">
-            Study{" "}
-            <span className="bg-gradient-to-r from-blue-400 to-emerald-300 bg-clip-text text-transparent">
-              Accounting & Finance Abroad
-            </span>{" "}
-            with confidence
+            {afData?.hero?.title ? (
+              afData.hero.title
+            ) : (
+              <>
+                Study{" "}
+                <span className="bg-gradient-to-r from-blue-400 to-emerald-300 bg-clip-text text-transparent">
+                  Accounting & Finance Abroad
+                </span>{" "}
+                with confidence
+              </>
+            )}
           </h1>
           <p className="text-base sm:text-lg text-white/80 max-w-xl mb-8 leading-relaxed">
-            Top universities, strong industry exposure, professional pathways
-            and complete end-to-end support — from admission to pre-departure.
-            Honest guidance by EduHawk.
+            {afData?.hero?.subtitle || "Top universities, strong industry exposure, professional pathways and complete end-to-end support — from admission to pre-departure. Honest guidance by EduHawk."}
           </p>
           <div className="flex flex-wrap gap-3.5">
             <a
               href="/contact"
               className="inline-flex items-center justify-center px-7 py-3.5 rounded-[10px] font-semibold text-base bg-blue-600 text-white hover:bg-blue-700 transition-all no-underline shadow-lg shadow-blue-600/25"
             >
-              Book free counselling
+              {afData?.hero?.ctaText || "Book free counselling"}
             </a>
             <a
               href="#destinations"

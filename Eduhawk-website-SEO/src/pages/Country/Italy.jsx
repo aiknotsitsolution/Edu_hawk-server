@@ -46,7 +46,7 @@ const Italy = () => {
             className="w-full h-full object-cover brightness-75"
                   srcSet={`${UniversityPadua} 1x, ${UniversityPadua} 2x`}
                   sizes="100vw"
-                  fetchPriority="high"
+                  fetchpriority="high"
                 />
           <div className="absolute inset-0 flex items-center justify-center">
             <h1 className="text-5xl md:text-7xl font-bold text-white drop-shadow-2xl text-center px-4">

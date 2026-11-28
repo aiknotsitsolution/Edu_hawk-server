@@ -666,6 +666,7 @@ const Georgia = () => {
                   srcSet="https://upload.wikimedia.org/wikipedia/commons/5/50/2014_Kutaisi%2C_Fontanna_na_centralnym_placu_%2806%29.jpg 1x, https://upload.wikimedia.org/wikipedia/commons/5/50/2014_Kutaisi%2C_Fontanna_na_centralnym_placu_%2806%29.jpg 2x"
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/30 pointer-events-none" />
           <div className="absolute inset-0 flex items-center justify-center">
             <h1 className="text-5xl md:text-7xl font-bold text-white drop-shadow-2xl">
               {cmsData?.hero?.title || "STUDY MBBS IN GEORGIA"}
