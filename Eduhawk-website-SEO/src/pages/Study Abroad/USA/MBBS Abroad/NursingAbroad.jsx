@@ -513,7 +513,7 @@ const NursingAbroad = () => {
         </div>
       </section>
 
-      {/* ================= 1. WHY STUDY NURSING IN THE USA? ================= */}
+      {/* ================= Why Study NURSING IN THE USA? ================= */}
       <section className="py-10 sm:py-14" id="why-usa">
         <div className="max-w-6xl mx-auto px-6">
           <div className="max-w-3xl mb-12">

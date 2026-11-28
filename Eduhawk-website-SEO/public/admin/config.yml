@@ -232,6 +232,321 @@ collections:
               - { label: "Label", name: "l", widget: "string" }
 
   # ============================================================
+  # LEGAL & POLICIES
+  # ============================================================
+  - name: "legal_pages"
+    label: "Legal & Policy Pages"
+    delete: false
+    files:
+      - label: "Terms & Conditions"
+        name: "terms_and_conditions"
+        file: "Eduhawk-website-SEO/src/data/legal/terms.json"
+        fields:
+          - label: "SEO Metadata"
+            name: "seo"
+            widget: "object"
+            fields:
+              - { label: "Page Title", name: "title", widget: "string" }
+              - { label: "Meta Description", name: "description", widget: "text" }
+          - { label: "Page Heading", name: "title", widget: "string" }
+          - { label: "Last Updated Date", name: "lastUpdated", widget: "string" }
+          - label: "Sections"
+            name: "sections"
+            widget: "list"
+            fields:
+              - { label: "Section Heading", name: "heading", widget: "string" }
+              - { label: "Content (Paragraphs)", name: "content", widget: "text", required: false }
+              - { label: "Bullet Points", name: "bullets", widget: "list", required: false }
+              - { label: "Note / Subtext", name: "note", widget: "string", required: false }
+              - { label: "Alert Note", name: "alertNote", widget: "string", required: false }
+              - label: "Alert Type"
+                name: "alertType"
+                widget: "select"
+                options: ["default", "warning", "danger", "success"]
+                default: "default"
+                required: false
+              - { label: "Show Social Media Icons", name: "showSocial", widget: "boolean", default: false, required: false }
+          - label: "Contact Information"
+            name: "contact"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Phone", name: "phone", widget: "string" }
+              - { label: "Email", name: "email", widget: "string" }
+              - { label: "Website", name: "website", widget: "string" }
+          - { label: "Consent Text", name: "consentText", widget: "text", required: false }
+          - { label: "Copyright Text", name: "copyright", widget: "string", required: false }
+
+      - label: "Privacy Policy"
+        name: "privacy_policy"
+        file: "Eduhawk-website-SEO/src/data/legal/privacy.json"
+        fields:
+          - label: "SEO Metadata"
+            name: "seo"
+            widget: "object"
+            fields:
+              - { label: "Page Title", name: "title", widget: "string" }
+              - { label: "Meta Description", name: "description", widget: "text" }
+          - { label: "Page Heading", name: "title", widget: "string" }
+          - { label: "Last Updated Date", name: "lastUpdated", widget: "string" }
+          - label: "Sections"
+            name: "sections"
+            widget: "list"
+            fields:
+              - { label: "Section Heading", name: "heading", widget: "string" }
+              - { label: "Content (Paragraphs)", name: "content", widget: "text", required: false }
+              - { label: "Bullet Points", name: "bullets", widget: "list", required: false }
+              - { label: "Note / Subtext", name: "note", widget: "string", required: false }
+              - { label: "Alert Note", name: "alertNote", widget: "string", required: false }
+              - label: "Alert Type"
+                name: "alertType"
+                widget: "select"
+                options: ["default", "warning", "danger", "success"]
+                default: "default"
+                required: false
+              - { label: "Show Social Media Icons", name: "showSocial", widget: "boolean", default: false, required: false }
+          - label: "Contact Information"
+            name: "contact"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Phone", name: "phone", widget: "string" }
+              - { label: "Email", name: "email", widget: "string" }
+              - { label: "Website", name: "website", widget: "string" }
+          - { label: "Consent Text", name: "consentText", widget: "text", required: false }
+          - { label: "Copyright Text", name: "copyright", widget: "string", required: false }
+
+      - label: "Cookies Policy"
+        name: "cookies_policy"
+        file: "Eduhawk-website-SEO/src/data/legal/cookies.json"
+        fields:
+          - label: "SEO Metadata"
+            name: "seo"
+            widget: "object"
+            fields:
+              - { label: "Page Title", name: "title", widget: "string" }
+              - { label: "Meta Description", name: "description", widget: "text" }
+          - { label: "Page Heading", name: "title", widget: "string" }
+          - { label: "Last Updated Date", name: "lastUpdated", widget: "string" }
+          - label: "Sections"
+            name: "sections"
+            widget: "list"
+            fields:
+              - { label: "Section Heading", name: "heading", widget: "string" }
+              - { label: "Content (Paragraphs)", name: "content", widget: "text", required: false }
+              - { label: "Bullet Points", name: "bullets", widget: "list", required: false }
+              - { label: "Note / Subtext", name: "note", widget: "string", required: false }
+              - { label: "Alert Note", name: "alertNote", widget: "string", required: false }
+              - label: "Alert Type"
+                name: "alertType"
+                widget: "select"
+                options: ["default", "warning", "danger", "success"]
+                default: "default"
+                required: false
+              - { label: "Show Social Media Icons", name: "showSocial", widget: "boolean", default: false, required: false }
+          - label: "Contact Information"
+            name: "contact"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Phone", name: "phone", widget: "string" }
+              - { label: "Email", name: "email", widget: "string" }
+              - { label: "Website", name: "website", widget: "string" }
+          - { label: "Consent Text", name: "consentText", widget: "text", required: false }
+          - { label: "Copyright Text", name: "copyright", widget: "string", required: false }
+
+
+  # ============================================================
+  # STANDARDISED TESTS & EXAMS
+  # ============================================================
+  - name: "standardised_tests"
+    label: "Standardised Tests & Exams"
+    delete: false
+    files:
+      - label: "DELF"
+        name: "test_delf"
+        file: "Eduhawk-website-SEO/src/data/common/tests/delf.json"
+        media_folder: "Eduhawk-website-SEO/public/uploads/tests"
+        public_folder: "/uploads/tests"
+        fields:
+          - { label: "Exam Title", name: "title", widget: "string" }
+          - { label: "Category", name: "category", widget: "string", required: false }
+          - { label: "Format", name: "format", widget: "string", required: false }
+          - { label: "Score Needed", name: "score_needed", widget: "string", required: false }
+          - { label: "Registration Fee", name: "fee", widget: "string", required: false }
+          - { label: "Overview", name: "overview", widget: "text", required: false }
+          - { label: "Preparation Guidance", name: "preparation", widget: "text", required: false }
+          - { label: "Official Link", name: "official_link", widget: "string", required: false }
+      - label: "DUOLINGO"
+        name: "test_duolingo"
+        file: "Eduhawk-website-SEO/src/data/common/tests/duolingo.json"
+        media_folder: "Eduhawk-website-SEO/public/uploads/tests"
+        public_folder: "/uploads/tests"
+        fields:
+          - { label: "Exam Title", name: "title", widget: "string" }
+          - { label: "Category", name: "category", widget: "string", required: false }
+          - { label: "Format", name: "format", widget: "string", required: false }
+          - { label: "Score Needed", name: "score_needed", widget: "string", required: false }
+          - { label: "Registration Fee", name: "fee", widget: "string", required: false }
+          - { label: "Overview", name: "overview", widget: "text", required: false }
+          - { label: "Preparation Guidance", name: "preparation", widget: "text", required: false }
+          - { label: "Official Link", name: "official_link", widget: "string", required: false }
+      - label: "FMGE"
+        name: "test_fmge"
+        file: "Eduhawk-website-SEO/src/data/common/tests/fmge.json"
+        media_folder: "Eduhawk-website-SEO/public/uploads/tests"
+        public_folder: "/uploads/tests"
+        fields:
+          - { label: "Exam Title", name: "title", widget: "string" }
+          - { label: "Category", name: "category", widget: "string", required: false }
+          - { label: "Format", name: "format", widget: "string", required: false }
+          - { label: "Score Needed", name: "score_needed", widget: "string", required: false }
+          - { label: "Registration Fee", name: "fee", widget: "string", required: false }
+          - { label: "Overview", name: "overview", widget: "text", required: false }
+          - { label: "Preparation Guidance", name: "preparation", widget: "text", required: false }
+          - { label: "Official Link", name: "official_link", widget: "string", required: false }
+      - label: "GMAT"
+        name: "test_gmat"
+        file: "Eduhawk-website-SEO/src/data/common/tests/gmat.json"
+        media_folder: "Eduhawk-website-SEO/public/uploads/tests"
+        public_folder: "/uploads/tests"
+        fields:
+          - { label: "Exam Title", name: "title", widget: "string" }
+          - { label: "Category", name: "category", widget: "string", required: false }
+          - { label: "Format", name: "format", widget: "string", required: false }
+          - { label: "Score Needed", name: "score_needed", widget: "string", required: false }
+          - { label: "Registration Fee", name: "fee", widget: "string", required: false }
+          - { label: "Overview", name: "overview", widget: "text", required: false }
+          - { label: "Preparation Guidance", name: "preparation", widget: "text", required: false }
+          - { label: "Official Link", name: "official_link", widget: "string", required: false }
+      - label: "GOETHE"
+        name: "test_goethe"
+        file: "Eduhawk-website-SEO/src/data/common/tests/goethe.json"
+        media_folder: "Eduhawk-website-SEO/public/uploads/tests"
+        public_folder: "/uploads/tests"
+        fields:
+          - { label: "Exam Title", name: "title", widget: "string" }
+          - { label: "Category", name: "category", widget: "string", required: false }
+          - { label: "Format", name: "format", widget: "string", required: false }
+          - { label: "Score Needed", name: "score_needed", widget: "string", required: false }
+          - { label: "Registration Fee", name: "fee", widget: "string", required: false }
+          - { label: "Overview", name: "overview", widget: "text", required: false }
+          - { label: "Preparation Guidance", name: "preparation", widget: "text", required: false }
+          - { label: "Official Link", name: "official_link", widget: "string", required: false }
+      - label: "GRE"
+        name: "test_gre"
+        file: "Eduhawk-website-SEO/src/data/common/tests/gre.json"
+        media_folder: "Eduhawk-website-SEO/public/uploads/tests"
+        public_folder: "/uploads/tests"
+        fields:
+          - { label: "Exam Title", name: "title", widget: "string" }
+          - { label: "Category", name: "category", widget: "string", required: false }
+          - { label: "Format", name: "format", widget: "string", required: false }
+          - { label: "Score Needed", name: "score_needed", widget: "string", required: false }
+          - { label: "Registration Fee", name: "fee", widget: "string", required: false }
+          - { label: "Overview", name: "overview", widget: "text", required: false }
+          - { label: "Preparation Guidance", name: "preparation", widget: "text", required: false }
+          - { label: "Official Link", name: "official_link", widget: "string", required: false }
+      - label: "IELTS"
+        name: "test_ielts"
+        file: "Eduhawk-website-SEO/src/data/common/tests/ielts.json"
+        media_folder: "Eduhawk-website-SEO/public/uploads/tests"
+        public_folder: "/uploads/tests"
+        fields:
+          - { label: "Exam Title", name: "title", widget: "string" }
+          - { label: "Category", name: "category", widget: "string", required: false }
+          - { label: "Format", name: "format", widget: "string", required: false }
+          - { label: "Score Needed", name: "score_needed", widget: "string", required: false }
+          - { label: "Registration Fee", name: "fee", widget: "string", required: false }
+          - { label: "Overview", name: "overview", widget: "text", required: false }
+          - { label: "Preparation Guidance", name: "preparation", widget: "text", required: false }
+          - { label: "Official Link", name: "official_link", widget: "string", required: false }
+      - label: "NEET"
+        name: "test_neet"
+        file: "Eduhawk-website-SEO/src/data/common/tests/neet.json"
+        media_folder: "Eduhawk-website-SEO/public/uploads/tests"
+        public_folder: "/uploads/tests"
+        fields:
+          - { label: "Exam Title", name: "title", widget: "string" }
+          - { label: "Category", name: "category", widget: "string", required: false }
+          - { label: "Format", name: "format", widget: "string", required: false }
+          - { label: "Score Needed", name: "score_needed", widget: "string", required: false }
+          - { label: "Registration Fee", name: "fee", widget: "string", required: false }
+          - { label: "Overview", name: "overview", widget: "text", required: false }
+          - { label: "Preparation Guidance", name: "preparation", widget: "text", required: false }
+          - { label: "Official Link", name: "official_link", widget: "string", required: false }
+      - label: "PTE"
+        name: "test_pte"
+        file: "Eduhawk-website-SEO/src/data/common/tests/pte.json"
+        media_folder: "Eduhawk-website-SEO/public/uploads/tests"
+        public_folder: "/uploads/tests"
+        fields:
+          - { label: "Exam Title", name: "title", widget: "string" }
+          - { label: "Category", name: "category", widget: "string", required: false }
+          - { label: "Format", name: "format", widget: "string", required: false }
+          - { label: "Score Needed", name: "score_needed", widget: "string", required: false }
+          - { label: "Registration Fee", name: "fee", widget: "string", required: false }
+          - { label: "Overview", name: "overview", widget: "text", required: false }
+          - { label: "Preparation Guidance", name: "preparation", widget: "text", required: false }
+          - { label: "Official Link", name: "official_link", widget: "string", required: false }
+      - label: "SAT"
+        name: "test_sat"
+        file: "Eduhawk-website-SEO/src/data/common/tests/sat.json"
+        media_folder: "Eduhawk-website-SEO/public/uploads/tests"
+        public_folder: "/uploads/tests"
+        fields:
+          - { label: "Exam Title", name: "title", widget: "string" }
+          - { label: "Category", name: "category", widget: "string", required: false }
+          - { label: "Format", name: "format", widget: "string", required: false }
+          - { label: "Score Needed", name: "score_needed", widget: "string", required: false }
+          - { label: "Registration Fee", name: "fee", widget: "string", required: false }
+          - { label: "Overview", name: "overview", widget: "text", required: false }
+          - { label: "Preparation Guidance", name: "preparation", widget: "text", required: false }
+          - { label: "Official Link", name: "official_link", widget: "string", required: false }
+      - label: "TOEFL"
+        name: "test_toefl"
+        file: "Eduhawk-website-SEO/src/data/common/tests/toefl.json"
+        media_folder: "Eduhawk-website-SEO/public/uploads/tests"
+        public_folder: "/uploads/tests"
+        fields:
+          - { label: "Exam Title", name: "title", widget: "string" }
+          - { label: "Category", name: "category", widget: "string", required: false }
+          - { label: "Format", name: "format", widget: "string", required: false }
+          - { label: "Score Needed", name: "score_needed", widget: "string", required: false }
+          - { label: "Registration Fee", name: "fee", widget: "string", required: false }
+          - { label: "Overview", name: "overview", widget: "text", required: false }
+          - { label: "Preparation Guidance", name: "preparation", widget: "text", required: false }
+          - { label: "Official Link", name: "official_link", widget: "string", required: false }
+      - label: "USMLE"
+        name: "test_usmle"
+        file: "Eduhawk-website-SEO/src/data/common/tests/usmle.json"
+        media_folder: "Eduhawk-website-SEO/public/uploads/tests"
+        public_folder: "/uploads/tests"
+        fields:
+          - { label: "Exam Title", name: "title", widget: "string" }
+          - { label: "Category", name: "category", widget: "string", required: false }
+          - { label: "Format", name: "format", widget: "string", required: false }
+          - { label: "Score Needed", name: "score_needed", widget: "string", required: false }
+          - { label: "Registration Fee", name: "fee", widget: "string", required: false }
+          - { label: "Overview", name: "overview", widget: "text", required: false }
+          - { label: "Preparation Guidance", name: "preparation", widget: "text", required: false }
+          - { label: "Official Link", name: "official_link", widget: "string", required: false }
+      - label: "WHICH TEST DO I NEED"
+        name: "test_which_test_do_i_need"
+        file: "Eduhawk-website-SEO/src/data/common/tests/which-test-do-i-need.json"
+        media_folder: "Eduhawk-website-SEO/public/uploads/tests"
+        public_folder: "/uploads/tests"
+        fields:
+          - { label: "Exam Title", name: "title", widget: "string" }
+          - { label: "Category", name: "category", widget: "string", required: false }
+          - { label: "Format", name: "format", widget: "string", required: false }
+          - { label: "Score Needed", name: "score_needed", widget: "string", required: false }
+          - { label: "Registration Fee", name: "fee", widget: "string", required: false }
+          - { label: "Overview", name: "overview", widget: "text", required: false }
+          - { label: "Preparation Guidance", name: "preparation", widget: "text", required: false }
+          - { label: "Official Link", name: "official_link", widget: "string", required: false }
+
+  # ============================================================
   # 2. MEDICAL COLLEGES (MBBS ABROAD)
   # ============================================================
   - name: "medical_colleges"
@@ -1269,6 +1584,62 @@ collections:
     label: "Study Abroad - USA"
     delete: false
     files:
+      - label: "Accounting & Finance"
+        name: "usa_accounting_finance"
+        file: "Eduhawk-website-SEO/src/data/study_abroad/usa/accounting_finance.json"
+        media_folder: "Eduhawk-website-SEO/public/uploads/study_abroad/usa"
+        public_folder: "/uploads/study_abroad/usa"
+        fields:
+          - label: "SEO Metadata"
+            name: "seo"
+            widget: "object"
+            fields:
+              - { label: "Page Title", name: "title", widget: "string" }
+              - { label: "Meta Description", name: "description", widget: "text" }
+          - label: "Hero Section"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Badge Tag", name: "badge", widget: "string" }
+              - { label: "Page Heading", name: "title", widget: "string" }
+              - { label: "Subtitle", name: "subtitle", widget: "text" }
+              - { label: "Hero Image", name: "image", widget: "image", required: false }
+              - { label: "Button CTA Text", name: "ctaText", widget: "string" }
+          - label: "Key Statistics"
+            name: "stats"
+            widget: "list"
+            fields:
+              - { label: "Value", name: "n", widget: "string" }
+              - { label: "Label", name: "l", widget: "string" }
+          - label: "Program Highlights & Fees"
+            name: "highlights"
+            widget: "object"
+            fields:
+              - { label: "Degree Awarded", name: "degree", widget: "string" }
+              - { label: "Duration", name: "duration", widget: "string" }
+              - { label: "Tuition / Fee Structure", name: "fee", widget: "string" }
+              - { label: "Eligibility Criteria", name: "eligibility", widget: "string" }
+              - { label: "Medium of Instruction", name: "medium", widget: "string" }
+          - label: "Course & Specialization Overview"
+            name: "overview"
+            widget: "markdown"
+          - label: "Top US Universities"
+            name: "universities"
+            widget: "list"
+            fields:
+              - { label: "University Name", name: "name", widget: "string" }
+              - { label: "Location / State", name: "location", widget: "string" }
+              - { label: "University Image", name: "image", widget: "image", required: false }
+              - { label: "Tuition Fee Range", name: "fee", widget: "string", required: false }
+              - { label: "Program Duration", name: "duration", widget: "string", required: false }
+              - { label: "Description", name: "desc", widget: "text" }
+              - { label: "Official Portal Link", name: "link", widget: "string", required: false }
+          - label: "Frequently Asked Questions"
+            name: "faq"
+            widget: "list"
+            fields:
+              - { label: "Question", name: "question", widget: "string" }
+              - { label: "Answer", name: "answer", widget: "text" }
       - label: "Dentistry (MBBS Abroad)"
         name: "usa_dentistry"
         file: "Eduhawk-website-SEO/src/data/study_abroad/usa/dentistry.json"

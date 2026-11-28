@@ -54,7 +54,7 @@ const page = {
   title: "MBA in Canada for Indian Students | Edu-Hawk Worldwide",
   description: "Study MBA in Canada: Top universities, English-taught programs, tuition fees (CAD $30,000–$120,000+), scholarships, eligibility criteria, and post-graduation work permit (PGWP) opportunities.",
   keywords: "Study MBA in Canada, MBA in Canada for Indian Students, Best Universities in Canada, Cost of Studying in Canada, MBA Admission Process Canada",
-  introTitle: "MBA in Canada for Indian Students",
+  introTitle: "Program Overview",
   heroParas: [
     "Pursue an accredited Master of Business Administration (MBA) in Canada, combining advanced management coursework, case-based learning, and corporate consulting projects. International students gain executive leadership expertise and explore Post-Graduation Work Permit (PGWP) opportunities, subject to program duration and official IRCC eligibility criteria.",
   ],

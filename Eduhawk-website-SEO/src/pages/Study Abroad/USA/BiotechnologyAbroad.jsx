@@ -1,4 +1,6 @@
 import sideImg from "../../../Images/Abroad/USA/Biotechnology/side.webp";
+import cmsData from "../../../data/study_abroad/usa/biotechnology.json";
+import SeoHead from "../../../component/SeoHead.jsx";
 import React, { useState } from "react";
 
 const BiotechnologyAbroad = () => {
@@ -121,13 +123,19 @@ const BiotechnologyAbroad = () => {
 
   return (
     <div className="font-sans text-slate-800 bg-white min-h-screen antialiased">
+      <SeoHead
+        title={cmsData?.seo?.title || "Study Biotechnology in USA for Indian Students | Edu-Hawk Worldwide"}
+        description={cmsData?.seo?.description || "Complete guide to studying Biotechnology in the USA for Indian students: B.S. & M.S. programmes, top US universities, tuition fees, eligibility, and STEM OPT careers."}
+        path="/study-abroad/usa/biotechnology"
+        ogType="website"
+      />
       {/* Hero */}
       <section className="relative h-[520px] md:h-[580px] flex items-center overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?q=80&w=2070&auto=format&fit=crop"
+          src={cmsData?.hero?.image || "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?q=80&w=2070&auto=format&fit=crop"}
           alt="Biotechnology research lab"
           className="absolute inset-0 w-full h-full object-cover"
-                  srcSet="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?q=80&w=2070&auto=format&fit=crop 1x, https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?q=80&w=2070&auto=format&fit=crop 2x"
+                  srcSet={`${cmsData?.hero?.image || "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?q=80&w=2070&auto=format&fit=crop"} 1x`}
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
         <div className="absolute inset-0 bg-gradient-to-r from-slate-900/90 via-slate-900/75 to-slate-900/50" />
@@ -137,26 +145,30 @@ const BiotechnologyAbroad = () => {
             <span className="mx-1.5">›</span> Biotechnology
           </div>
           <div className="text-xs font-semibold tracking-wider uppercase text-blue-300 mb-3">
-            Study Biotechnology · Abroad
+            {cmsData?.hero?.badge || "Study Biotechnology · Abroad"}
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight max-w-2xl mb-5 text-white">
-            Study{" "}
-            <span className="bg-gradient-to-r from-blue-400 to-amber-300 bg-clip-text text-transparent">
-              Biotechnology Abroad
-            </span>{" "}
-            with confidence
+            {cmsData?.hero?.title ? (
+              cmsData.hero.title
+            ) : (
+              <>
+                Study{" "}
+                <span className="bg-gradient-to-r from-blue-400 to-amber-300 bg-clip-text text-transparent">
+                  Biotechnology Abroad
+                </span>{" "}
+                with confidence
+              </>
+            )}
           </h1>
           <p className="text-base sm:text-lg text-white/80 max-w-xl mb-8 leading-relaxed">
-            Advanced research labs, strong industry connections, transparent
-            fees and complete end-to-end support — from admission to
-            pre-departure. Honest guidance by EduHawk.
+            {cmsData?.hero?.subtitle || "Advanced research labs, strong industry connections, transparent fees and complete end-to-end support — from admission to pre-departure. Honest guidance by EduHawk."}
           </p>
           <div className="flex flex-wrap gap-3.5">
             <a
               href="/contact"
               className="inline-flex items-center justify-center px-7 py-3.5 rounded-[10px] font-semibold text-base bg-blue-600 text-white hover:bg-blue-700 transition-all no-underline shadow-lg shadow-blue-600/25"
             >
-              Book free counselling
+              {cmsData?.hero?.ctaText || "Book free counselling"}
             </a>
             <a
               href="#destinations"

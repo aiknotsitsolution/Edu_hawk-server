@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import cmsData from "../../../data/study_abroad/usa_mbbs.json";
 import { useLocation, Link } from "react-router-dom";
 import SeoHead from "../../../component/SeoHead.jsx";
 import LeadModal from "../../../component/LeadModal.jsx";
@@ -322,7 +323,7 @@ const MbbsAbroad = () => {
         path={canonicalPath}
         ogType="website"
       >
-        <link rel="preload" as="image" href={heroTrusted} fetchPriority="high" />
+        <link rel="preload" as="image" href={heroTrusted} fetchpriority="high" />
         {FAQ_ITEMS?.length > 0 && (
           <script type="application/ld+json">
             {JSON.stringify({
@@ -353,7 +354,7 @@ const MbbsAbroad = () => {
               width={1920}
               height={1281}
               loading={idx === 0 ? "eager" : "lazy"}
-              fetchPriority={idx === 0 ? "high" : "low"}
+              fetchpriority={idx === 0 ? "high" : "low"}
               className="w-full h-full object-cover scale-105 transition-transform duration-[12000ms] brightness-[0.80]"
               style={{
                 transform:

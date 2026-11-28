@@ -2362,10 +2362,10 @@ export const SolidUniversityCard = ({ uni, index = 0, className = "" }) => {
             if (!rawHighlights || !rawHighlights.length) return null;
             return (
               <div className="mt-4 pt-3 border-t border-slate-100">
-                <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">
+                <div className="text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-2">
                   Programme Highlights
                 </div>
-                <ul className="space-y-1.5 text-xs text-slate-600">
+                <ul className="space-y-1.5 text-xs text-slate-700">
                   {rawHighlights.slice(0, 3).map((f, fi) => (
                     <li key={fi} className="flex items-start gap-2">
                       <span className="text-blue-600 font-bold flex-shrink-0 mt-0.5">✓</span>
@@ -2381,7 +2381,7 @@ export const SolidUniversityCard = ({ uni, index = 0, className = "" }) => {
         {/* Footer / Official Portal Link */}
         {(u.link || u.url || u.website) && (
           <div className="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
-            <span className="text-xs text-slate-400 font-medium">Official Portal</span>
+            <span className="text-xs text-slate-600 font-medium">Official Portal</span>
             <a
               href={u.link || u.url || u.website}
               target="_blank"
@@ -2787,7 +2787,7 @@ export const EligibilityCtaCard = ({
 
 
 
-  const isPG = level === "PG" || level === "Postgraduate";
+  const isPG = /postgraduate|master|mba|msc|pg\b/i.test(level || "");
 
 
 
@@ -3083,7 +3083,7 @@ const RelatedBranches = ({ level, currentSlug, country = "USA" }) => {
 
 
 
-              <span className="text-slate-300 group-hover:text-blue-600 transition-colors">
+              <span className="text-slate-500 group-hover:text-blue-600 transition-colors">
 
 
 
@@ -3159,7 +3159,7 @@ const RelatedBranches = ({ level, currentSlug, country = "USA" }) => {
 
 
 
-                <span className="text-slate-300 group-hover:text-blue-600 transition-colors">
+                <span className="text-slate-500 group-hover:text-blue-600 transition-colors">
 
 
 
@@ -3359,7 +3359,7 @@ export const RelatedStudyAbroadCourses = ({ seoPath = "", country = "" }) => {
               <h3 className="font-semibold text-slate-900 group-hover:text-blue-600 transition-colors">
                 {parentLink.title}
               </h3>
-              <span className="text-slate-300 group-hover:text-blue-600 transition-colors">
+              <span className="text-slate-500 group-hover:text-blue-600 transition-colors">
                 →
               </span>
             </div>
@@ -3378,7 +3378,7 @@ export const RelatedStudyAbroadCourses = ({ seoPath = "", country = "" }) => {
                 <h3 className="font-semibold text-slate-900 group-hover:text-blue-600 transition-colors">
                   {item.name}
                 </h3>
-                <span className="text-slate-300 group-hover:text-blue-600 transition-colors">
+                <span className="text-slate-500 group-hover:text-blue-600 transition-colors">
                   →
                 </span>
               </div>
@@ -4699,6 +4699,18 @@ const normalizeAbroadGroups = (groups) => {
     i++;
   }
 
+  // Clean trailing headings or trailing single-item subheader paragraphs with zero content following them
+  while (normalized.length > 0) {
+    const last = normalized[normalized.length - 1];
+    const isHeading = last && (last.t === "h3" || last.t === "h4" || last.t === "heading");
+    const isSingleShortP = last && last.t === "p" && Array.isArray(last.items) && last.items.length === 1 && typeof last.items[0] === "string" && last.items[0].length < 60 && !last.items[0].endsWith(".");
+    if (isHeading || isSingleShortP) {
+      normalized.pop();
+    } else {
+      break;
+    }
+  }
+
   return normalized;
 };
 
@@ -5017,7 +5029,7 @@ if (g.t === "ul")
             <div key={i} className="my-6 rounded-2xl overflow-hidden border border-slate-200/80 shadow-md relative group bg-slate-50">
               <img
                 src={g.src}
-                alt={g.alt || ""}
+                alt={g.alt || g.title || g.caption || ((page?.name ? `${page.name} in ${page.country || "Abroad"} - Academic Campus` : "Study Abroad Education Campus"))}
                 loading="lazy"
                 className="w-full h-auto max-h-[460px] object-cover group-hover:scale-105 transition-transform duration-500"
               />
@@ -5666,9 +5678,34 @@ export const AbroadCoursePage = ({
         const shade = idx % 2 === 1 ? "bg-slate-50" : "";
         let s = { ...rawS };
 
+        // Safeguard against ghost empty sections (only headings with zero content/lead/groups/cards)
+        const hasContent = Boolean(
+          (s.groups && s.groups.length > 0) ||
+          (s.items && s.items.length > 0) ||
+          (s.paras && s.paras.length > 0) ||
+          (s.content && s.content.length > 0) ||
+          (s.cards && s.cards.length > 0) ||
+          (s.unis && s.unis.length > 0) ||
+          (s.unis_data && s.unis_data.length > 0) ||
+          (s.lead && String(s.lead).trim().length > 0) ||
+          (s.desc && String(s.desc).trim().length > 0) ||
+          (s.text && String(s.text).trim().length > 0) ||
+          (s.subtitle && String(s.subtitle).trim().length > 0) ||
+          s.img || s.steps || s.timeline
+        );
+
+        if (!hasContent) {
+          return null;
+        }
+
         // Normalize cards placed at the section root
         const cardsHasUnis = Array.isArray(s.cards) && s.cards.some((c) => c && (c.name || c.uni || c.university || c.img || c.image));
         const isUniSlot = s.slot === "universities" || s.id === "universities" || s.slot === "unis" || s.id === "unis" || /(?:top\s+)?universit|institutions/i.test(s.title || s.eyebrow || "");
+
+        // If universities have already been rendered on this page and this section has no groups/content of its own, do not re-render a ghost heading
+        if (renderedUnis && isUniSlot && (!s.groups || s.groups.length === 0) && (!s.lead || String(s.lead).trim().length === 0)) {
+          return null;
+        }
 
         const explicitSecUnis = (Array.isArray(s.unis) && s.unis.length > 0)
           ? s.unis
@@ -6331,6 +6368,8 @@ export const withCmsData = (page = {}, cmsData = {}, uniImages = {}) => {
     sec && (
       sec.slot === "universities" ||
       sec.id === "universities" ||
+      sec.slot === "unis" ||
+      sec.id === "unis" ||
       /universit/i.test(sec.eyebrow || sec.title || "")
     )
   );
@@ -6396,8 +6435,18 @@ export const withCmsData = (page = {}, cmsData = {}, uniImages = {}) => {
       const pKey = pageSec.slot || pageSec.id;
       let matchedCmsIdx = -1;
       if (pKey) {
+        matchedCmsIdx = validCmsSecs.findIndex((cSec, cIdx) => {
+          if (usedCmsIndices.has(cIdx)) return false;
+          if (cSec.slot === pKey || cSec.id === pKey) return true;
+          if ((pKey === "unis" || pKey === "universities") && (cSec.slot === "unis" || cSec.slot === "universities" || cSec.id === "unis" || cSec.id === "universities")) {
+            return true;
+          }
+          return false;
+        });
+      }
+      if (matchedCmsIdx === -1 && isUniSec(pageSec)) {
         matchedCmsIdx = validCmsSecs.findIndex((cSec, cIdx) =>
-          !usedCmsIndices.has(cIdx) && (cSec.slot === pKey || cSec.id === pKey)
+          !usedCmsIndices.has(cIdx) && isUniSec(cSec)
         );
       }
       if (matchedCmsIdx === -1 && pageSec.title) {

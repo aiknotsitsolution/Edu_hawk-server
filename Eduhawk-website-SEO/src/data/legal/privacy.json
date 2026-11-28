@@ -1,0 +1,94 @@
+{
+  "seo": {
+    "title": "Privacy Policy | Edu-Hawk Worldwide",
+    "description": "Read EduHawk Worldwide's privacy policy to learn what personal information we collect, how we use and protect it, and your rights."
+  },
+  "title": "Privacy Policy",
+  "lastUpdated": "January 15, 2026",
+  "sections": [
+    {
+      "heading": "General",
+      "content": "At **EduHawk Worldwide**, we value your privacy and are committed to protecting the personal data of users who access our services through our website **eduhawk.in** or any associated platforms.\n\nThis Privacy Policy explains how we collect, use, store, and protect your information when you interact with our website. By using our services, you agree to the terms outlined in this policy.",
+      "alertNote": "If you do not agree with any part of this Privacy Policy, please do not use our website or services.",
+      "alertType": "danger"
+    },
+    {
+      "heading": "Information We Collect",
+      "content": "When you visit our website, register, or submit an inquiry, we may collect the following information:",
+      "bullets": [
+        "Full Name",
+        "Email Address",
+        "Phone Number",
+        "Academic Details & Interests",
+        "Any other information you voluntarily provide"
+      ],
+      "note": "This information is referred to as **Personal Information**."
+    },
+    {
+      "heading": "How We Use Your Information",
+      "content": "We collect this data to:",
+      "bullets": [
+        "Provide counseling and educational services",
+        "Respond to your queries",
+        "Send updates, notifications, and promotional content",
+        "Improve our services through analytics and research"
+      ]
+    },
+    {
+      "heading": "Cookies",
+      "content": "EduHawk Worldwide uses cookies to enhance your browsing experience. Cookies are small data files stored on your device that help us:",
+      "bullets": [
+        "Understand user preferences",
+        "Improve website performance",
+        "Deliver personalized content"
+      ],
+      "note": "You can choose to accept or decline cookies through your browser settings."
+    },
+    {
+      "heading": "How We Protect Your Data",
+      "content": "We use industry-standard security measures to protect your personal information, including:",
+      "bullets": [
+        "Secure servers and encrypted systems",
+        "Regular security audits and monitoring",
+        "Restricted access to sensitive data"
+      ],
+      "alertNote": "While we take strong precautions, no system is 100% secure. However, we continuously upgrade our technology to ensure maximum protection.",
+      "alertType": "warning"
+    },
+    {
+      "heading": "Use of Information",
+      "content": "Your information may be used for:",
+      "bullets": [
+        "Providing educational consultation services",
+        "Communication via call, email, SMS, or WhatsApp",
+        "Marketing and promotional activities",
+        "Internal analysis and improvements"
+      ],
+      "alertNote": "We do not sell your personal information to third parties.",
+      "alertType": "success"
+    },
+    {
+      "heading": "Follow Us on Social Media",
+      "content": "EduHawk Worldwide operates on the following platforms:",
+      "showSocial": true,
+      "socialNote": "We are not responsible for any content posted by users on these platforms. We are only responsible for the data we collect through our official channels."
+    },
+    {
+      "heading": "Your Rights",
+      "content": "You have the right to:",
+      "bullets": [
+        "Access your personal data",
+        "Request correction or deletion",
+        "Withdraw consent at any time"
+      ]
+    }
+  ],
+  "contactTitle": "Contact Information",
+  "contact": {
+    "phone": "+91 96307 36070",
+    "email": "info@eduhawk.in",
+    "website": "eduhawk.in"
+  },
+  "consentText": "We may update or modify this Privacy Policy at any time. Users will be notified via email or website notice.\n\nBy using our website, you consent to our Privacy Policy and agree to its terms.",
+  "copyright": "© 2026 EduHawk Worldwide. All Rights Reserved."
+}

@@ -1,4 +1,5 @@
 import React, { useRef, useState, useEffect } from "react";
+import cmsData from "../../data/main_pages/landingpage.json";
 import { useNavigate } from "react-router-dom";
 import {
   DollarSign,
@@ -321,8 +322,8 @@ export default function Landingpage() {
   return (
     <div className="font-['Sora'] bg-slate-50 text-slate-950 overflow-x-hidden">
       <SeoHead
-        title="MBBS Abroad Consultant | Edu-Hawk Worldwide"
-        description="Your dream of MBBS abroad starts here. India's trusted MBBS abroad consultancy: NMC recognized universities, low fees, no donation. admissions open."
+        title={cmsData?.seo?.title || "MBBS Abroad Consultant | Edu-Hawk Worldwide"}
+        description={cmsData?.seo?.description || "Your dream of MBBS abroad starts here. India's trusted MBBS abroad consultancy: NMC recognized universities, low fees, no donation. admissions open."}
         path="/landingpage"
       >
         {/* Fonts loaded via proper <link> in head (preconnect hints) instead of a
@@ -436,21 +437,26 @@ export default function Landingpage() {
         <div className="absolute inset-0 bg-gradient-to-br from-black/70 via-black/60 to-black/70 z-10" />
         <div className="max-w-5xl mx-auto px-6 lg:px-10 relative z-20">
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight tracking-tighter mb-6 text-white">
-            Your Dream of{" "}
-            <span className="font-['Playfair_Display'] italic bg-gradient-to-r from-cyan-300 via-white to-violet-300 bg-clip-text text-transparent">
-              MBBS Abroad
-            </span>{" "}
-            Starts Here
+            {cmsData?.hero?.title ? (
+              cmsData.hero.title
+            ) : (
+              <>
+                Your Dream of{" "}
+                <span className="font-['Playfair_Display'] italic bg-gradient-to-r from-cyan-300 via-white to-violet-300 bg-clip-text text-transparent">
+                  MBBS Abroad
+                </span>{" "}
+                Starts Here
+              </>
+            )}
           </h1>
           <p className="text-xl text-white/90 max-w-2xl mb-10">
-            India's trusted MBBS abroad consultancy. NMC recognized universities •
-            Low fees • No donation
+            {cmsData?.hero?.subtitle || "India's trusted MBBS abroad consultancy. NMC recognized universities • Low fees • No donation"}
           </p>
           <button
             onClick={openCounseling}
             className="px-10 py-5 bg-gradient-to-r from-cyan-500 to-violet-600 text-white rounded-2xl font-semibold text-lg hover:scale-105 transition-all shadow-2xl"
           >
-            Get Free Counseling Now →
+            {cmsData?.hero?.ctaText ? `${cmsData.hero.ctaText} →` : "Get Free Counseling Now →"}
           </button>
         </div>
       </section>

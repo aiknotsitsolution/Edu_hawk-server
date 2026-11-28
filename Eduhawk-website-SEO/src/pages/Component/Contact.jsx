@@ -208,7 +208,7 @@ export default function Contact() {
         path="/contact"
         ogType="website"
       >
-        <link rel="preload" as="image" href={contactData.hero?.image || contactHero} fetchPriority="high" />
+        <link rel="preload" as="image" href={contactData.hero?.image || contactHero} fetchpriority="high" />
       </SeoHead>
 
       <div className="min-h-screen bg-white font-sans text-slate-800">
@@ -225,7 +225,7 @@ export default function Contact() {
             width={1920}
             height={1282}
             loading="eager"
-            fetchPriority="high"
+            fetchpriority="high"
             className="absolute inset-0 h-full w-full object-cover brightness-[0.75] scale-105"
             srcSet={contactData.hero?.image ? undefined : `${contactHero} 1x, ${contactHero} 2x`}
             sizes="100vw"

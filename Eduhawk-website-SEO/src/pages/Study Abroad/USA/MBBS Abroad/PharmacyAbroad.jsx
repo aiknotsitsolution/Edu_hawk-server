@@ -679,7 +679,7 @@ const PharmacyAbroad = () => {
         </div>
       </section>
 
-      {/* ================= 1. WHY STUDY PHARMACY IN USA ================= */}
+      {/* ================= Why Study PHARMACY IN USA ================= */}
       <section className="py-16 sm:py-20 bg-slate-50" id="why-usa">
         <div className="max-w-6xl mx-auto px-6">
           <div className="mb-10">

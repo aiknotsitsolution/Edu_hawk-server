@@ -42,7 +42,7 @@ const page = {
     {
       slot: "why",
       eyebrow: "Why USA",
-      title: "1. Why Study Information Technology in the USA?",
+      title: "Why Study Information Technology in the USA?",
       groups: [
         {
           t: "p",

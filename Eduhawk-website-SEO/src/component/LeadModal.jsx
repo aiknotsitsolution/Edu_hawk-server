@@ -497,13 +497,13 @@ export default function LeadModal({ isOpen, onClose }) {
             {/* Micro-Social Proof Trust Strip */}
             <div className="pt-1.5 text-center">
               <div className="inline-flex items-center justify-center gap-2 text-[10.5px] sm:text-xs font-semibold text-slate-700 bg-slate-50 border border-slate-200/90 rounded-full px-3.5 py-1 shadow-2xs">
-                <span className="text-amber-500 font-bold">★ 4.8/5</span>
+                <span className="text-amber-700 font-bold">★ 4.8/5</span>
                 <span className="text-slate-300">•</span>
                 <span>1,200+ Students Guided</span>
                 <span className="text-slate-300">•</span>
                 <span className="text-emerald-700 font-medium">Avg. Response: 10 mins</span>
               </div>
-              <p className="text-[10px] text-slate-400 mt-1 flex items-center justify-center gap-1">
+              <p className="text-[10px] text-slate-600 mt-1 flex items-center justify-center gap-1">
                 <ShieldCheck size={12} className="text-emerald-600 inline" />
                 <span>100% Free &amp; Confidential • Zero Spam Guarantee</span>
               </p>

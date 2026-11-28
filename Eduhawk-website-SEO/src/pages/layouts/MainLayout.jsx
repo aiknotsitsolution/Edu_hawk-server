@@ -312,7 +312,7 @@ const MainLayout = () => {
         <section
           aria-live="polite"
           aria-label="Study abroad university information"
-          className="fixed bottom-24 left-4 right-4 sm:right-auto sm:w-full z-40 max-w-sm rounded-2xl border border-blue-100 bg-white p-4 shadow-2xl sm:bottom-6 sm:left-6 transition-all duration-300"
+          className="fixed bottom-36 sm:bottom-6 left-4 sm:left-6 right-4 sm:right-auto z-40 max-w-sm rounded-2xl border border-blue-100 bg-white p-4 shadow-2xl transition-all duration-300"
         >
           {/* Close / Dismiss button (Re-appears automatically after ~20 seconds) */}
           <button

@@ -18,7 +18,7 @@ const page = {
   "title": "Pharmacy in Italy for Indian Students | Edu-Hawk Worldwide",
   "description": "Study Pharmacy in Italy: Top universities, English-taught programs, tuition fees (€1,000–€4,000/yr), scholarships, eligibility criteria, and post-study work opportunities.",
   "keywords": "",
-  "introTitle": "1. Why Study Pharmacy in Italy?",
+  "introTitle": "Why Study Pharmacy in Italy?",
   heroParas: [
     "Pharmacy in Italy offers an in-depth 5-year single-cycle master's curriculum covering medicinal chemistry, pharmacology, clinical toxicology, and European drug licensing regulations."
   ],
