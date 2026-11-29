@@ -116,12 +116,7 @@
         {
           "t": "ul",
           "items": [
-            "Programming and data structure",
-            "Discrete mathematics and mathematics",
-            "Architecture of computers",
-            "Database Management System",
-            "Networking and operating system",
-            "Software Engineering Basics"
+            "Programming and data structure Discrete mathematics and mathematics Architecture of computers Database Management System Networking and operating system Software Engineering Basics"
           ]
         },
         {
@@ -158,12 +153,8 @@
           "t": "ul",
           "items": [
             "Machine learning and artificial intelligence",
-            "Big data and data science",
-            "Cyber Security",
-            "Software Eng. Advanced",
-            "Distributed systems and cloud computing",
-            "Embedded Systems and Robotics",
-            "Computer Network",
+            "Big data and data science Cyber Security Software Eng. Advanced",
+            "Distributed systems and cloud computing Embedded Systems and Robotics Computer Network",
             "High performance computing."
           ]
         },
@@ -575,9 +566,7 @@
           "t": "ul",
           "items": [
             "University application and enrollment fees",
-            "Visa and residence permit costs",
-            "Medical insurance",
-            "Accommodation and daily costs",
+            "Visa and residence permit costs Medical insurance Accommodation and daily costs",
             "Books, software and study materials",
             "Costs of travel and initial settlement"
           ]
@@ -597,8 +586,7 @@
         {
           "t": "ul",
           "items": [
-            "Regional level - Need-based scholarships and financial aid",
-            "University Merit Scholarships",
+            "Regional level - Need-based scholarships and financial aid University Merit Scholarships",
             "Reductions or exemptions in tuition fees",
             "Other government or institutional funding also eligible"
           ]
@@ -690,13 +678,8 @@
         {
           "t": "ul",
           "items": [
-            "Software Engineer Intern",
-            "Web Developer @",
-            "Application Developer",
-            "Technical Support Engineer",
-            "Junior Systems Engineer",
-            "Software Testing & QA Engineer",
-            "Data Analyst (Junior)"
+            "Software Engineer Intern Web Developer @ Application Developer Technical Support Engineer Junior Systems Engineer",
+            "Software Testing & QA Engineer Data Analyst (Junior)"
           ]
         },
         {
@@ -709,13 +692,7 @@
           "t": "ul",
           "items": [
             "Software Engineer -",
-            "AI / Machine Learning Engineer",
-            "Data, Scientist",
-            "Cyber Security Engineer",
-            "Cloud Engineer",
-            "Data Engineer",
-            "System Architecture",
-            "Research Engineer"
+            "AI / Machine Learning Engineer Data, Scientist Cyber Security Engineer Cloud Engineer Data Engineer System Architecture Research Engineer"
           ]
         },
         {
@@ -849,8 +826,7 @@
           "items": [
             "Valid passport.",
             "Bachelor's degree or provisional degree certificate",
-            "Academic transcripts and mark sheets",
-            "Resume or CV",
+            "Academic transcripts and mark sheets Resume or CV",
             "Certificate of proficiency in English if required",
             "Statement of purpose/motivation letter (if applicable)",
             "Letters of recommendation (if required)",

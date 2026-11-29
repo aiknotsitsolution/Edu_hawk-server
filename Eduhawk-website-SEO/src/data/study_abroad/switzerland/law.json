@@ -97,21 +97,21 @@
           "desc": "Located near UN and WHO headquarters, world-famous for international relations, biomedical sciences, and multilateral diplomacy."
         }
       ],
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Is it possible for Indian students to study Law in Switzerland after Class 12?",
-      "lead": "Yes, provided that the university accepts Indian qualifications and there are no other academic or language requirements.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Do I need IELTS for Law in Switzerland?",
-      "lead": "Not all the time. The requirements depend on the language of instruction of the program and the university’s admission policy.",
-      "groups": []
+      "groups": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Is it possible for Indian students to study Law in Switzerland after Class 12?",
+              "desc": "Yes, provided that the university accepts Indian qualifications and there are no other academic or language requirements."
+            },
+            {
+              "title": "Do I need IELTS for Law in Switzerland?",
+              "desc": "Not all the time. The requirements depend on the language of instruction of the program and the university’s admission policy."
+            }
+          ]
+        }
+      ]
     },
     {
       "slot": "programs",

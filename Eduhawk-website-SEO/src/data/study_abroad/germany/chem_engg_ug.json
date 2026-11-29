@@ -169,13 +169,9 @@
         {
           "t": "list",
           "items": [
-            "Production Engineer",
-            "Plant Operations Engineer",
-            "Process Design Engineer",
-            "Quality Control or Quality Assurance Engineer",
-            "Environmental Engineer Engineer",
-            "Research and Development Pharmaceutical Process Engineer",
-            "Energy and Sustainability Engineer"
+            "Production Engineer Plant Operations Engineer Process Design Engineer",
+            "Quality Control or Quality Assurance Engineer Environmental Engineer Engineer",
+            "Research and Development Pharmaceutical Process Engineer Energy and Sustainability Engineer"
           ]
         },
         {

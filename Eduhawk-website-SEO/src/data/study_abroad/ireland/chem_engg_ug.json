@@ -99,20 +99,11 @@
         {
           "t": "ul",
           "items": [
-            "Mathematics for engineering",
-            "thermodynamics in chemical engineering",
-            "Mechanics of fluids",
-            "Transfer of mass and heat",
-            "Engineering of Chemical Reactions",
-            "Instrumentation and control of the process",
-            "separations",
-            "Chemical plant design",
-            "chemical industry",
-            "Bio chemical engineering",
-            "Risk management and process safety",
-            "Sustainable and environmental engineering",
-            "Processing of biopharmaceuticals and pharmaceuticals",
-            "Plant design and operation"
+            "Mathematics for engineering thermodynamics in chemical engineering Mechanics of fluids",
+            "Transfer of mass and heat Engineering of Chemical Reactions",
+            "Instrumentation and control of the process separations Chemical plant design chemical industry Bio chemical engineering",
+            "Risk management and process safety Sustainable and environmental engineering",
+            "Processing of biopharmaceuticals and pharmaceuticals Plant design and operation"
           ]
         }
       ]
@@ -232,8 +223,7 @@
           "t": "ul",
           "items": [
             "Transcript and certificates of academic",
-            "Statement or Personal Statement Purpose",
-            "Recommendation letters",
+            "Statement or Personal Statement Purpose Recommendation letters",
             "A CV or resume for postgraduate entry",
             "Evidence of relevant projects or work experience, if required",
             "Research proposal for selected research programs",
@@ -269,11 +259,8 @@
         {
           "t": "ul",
           "items": [
-            "Housing and utility payments",
-            "Food & grocery products",
-            "Public transportation",
-            "Books, laptop and study materials",
-            "Medical insurance",
+            "Housing and utility payments Food & grocery products Public transportation",
+            "Books, laptop and study materials Medical insurance",
             "Immigration and registration fees as applicable",
             "Personal funds and emergency funds"
           ]
@@ -368,8 +355,7 @@
           "items": [
             "If the exact program is accredited.",
             "Whether the accreditation is from Engineers Ireland, IChemE or both.",
-            "The level of qualification covered by the accreditation.",
-            "if the accreditation is for the year you intend to graduate.",
+            "The level of qualification covered by the accreditation. if the accreditation is for the year you intend to graduate.",
             "If further education or work experience is needed to achieve Chartered Engineer status.",
             "If the program matches your career plans for the future."
           ]
@@ -391,20 +377,9 @@
         {
           "t": "ul",
           "items": [
-            "Chemical Process Engineer",
-            "Process Engineer",
-            "Engineer - Manufacturing",
-            "Process Engineer (Pharmaceuticals)",
-            "Engineer in Bioprocess",
-            "Engineer Quality Control",
-            "Software Engineer",
-            "R\\&D Engineer",
-            "Civil Engineer (Environment)",
-            "Engineer, Manufacturing",
-            "Operating Plants Engineer",
-            "Process Safety Engineering",
-            "Validation Engr",
-            "Engineer Project"
+            "Chemical Process Engineer Process Engineer Engineer - Manufacturing Process Engineer (Pharmaceuticals)",
+            "Engineer in Bioprocess Engineer Quality Control Software Engineer R\\&D Engineer Civil Engineer (Environment)",
+            "Engineer, Manufacturing Operating Plants Engineer Process Safety Engineering Validation Engr Engineer Project"
           ]
         },
         {
@@ -457,13 +432,11 @@
             "Class 10 and Class 12 certificates and mark sheets for admission to degree courses.",
             "Bachelor's degree certificate and transcripts for postgraduate admission",
             "English language test results, if applicable",
-            "Personal statement or statement of purpose, if required",
-            "Recommendation letters, when required",
+            "Personal statement or statement of purpose, if required Recommendation letters, when required",
             "CV/résumé for selected graduate programs",
             "Research proposal for the chosen research programs",
             "Proof of relevant projects or working experience if requested",
-            "Confirmation of application fee, where applicable",
-            "Financial evidence of immigrations",
+            "Confirmation of application fee, where applicable Financial evidence of immigrations",
             "Health insurance and other documents needed for visa or registration"
           ]
         },

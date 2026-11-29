@@ -308,8 +308,7 @@
             "A specific Class 12 score",
             "Prerequisites for physics and mathematics",
             "An exam in the English language",
-            "A diploma or foundation route",
-            "Extra records or evaluation",
+            "A diploma or foundation route Extra records or evaluation",
             "Every Australian automotive or related engineering course has a different entrance exam."
           ]
         }
@@ -366,12 +365,8 @@
         {
           "t": "ul",
           "items": [
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transportation",
-            "Internet and mobile services",
-            "Study resources, software, and books",
-            "Individual costs",
+            "Lodging and utilities Food and groceries Public transportation Internet and mobile services",
+            "Study resources, software, and books Individual costs",
             "Health Coverage for International Students (OSHC)",
             "Initial settlement expenses and airfare",
             "Living expenses in Sydney and Melbourne could differ from those in smaller towns and rural areas."
@@ -405,11 +400,8 @@
         {
           "t": "ul",
           "items": [
-            "Scholarships for academic merit",
-            "Scholarships for international students",
-            "Engineering or faculty scholarships",
-            "Scholarships for research for qualified postgraduate students",
-            "Possibilities for outside finance",
+            "Scholarships for academic merit Scholarships for international students Engineering or faculty scholarships",
+            "Scholarships for research for qualified postgraduate students Possibilities for outside finance",
             "Scholarships may offer other advantages, such as a partial tuition fee reduction. Providers vary in terms of eligibility, award value, application dates, and renewal requirements."
           ]
         }
@@ -435,14 +427,9 @@
         {
           "t": "ul",
           "items": [
-            "Engineer for Automotive Design",
-            "Engineer for Vehicle Systems",
-            "Engineer for Mechanical Design",
-            "Engineer for Manufacturing",
+            "Engineer for Automotive Design Engineer for Vehicle Systems Engineer for Mechanical Design Engineer for Manufacturing",
             "Engineer for Automotive Testing and Quality Control",
-            "Engineer for Electric Vehicle Systems",
-            "Engineer in Mechatronics",
-            "Engineer for Production",
+            "Engineer for Electric Vehicle Systems Engineer in Mechatronics Engineer for Production",
             "CAD Design Engineer, Research and Development Engineer, and Engineering Project Coordinator"
           ]
         },
@@ -476,67 +463,6 @@
           "items": [
             "Although it may be important for future engineering career paths and professional recognition, accreditation does not automatically ensure employment, professional registration, or eligibility for immigration."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Indian Students Admission Procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Select the Proper Course",
-          "desc": "When available, compare degrees in mechanical, mechatronic, and electrical engineering with specialized automotive programs."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Verify Your Eligibility",
-          "desc": "Examine your Class 12 grades, subject requirements, English language proficiency, and any available pathways."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Make a shortlist of colleges",
-          "desc": "Examine the course material, costs, location, facilities, accreditation, scholarships, and eligibility for overseas students."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Get the paperwork ready",
-          "desc": "Gather academic transcripts, diplomas, passport information, results in English where necessary, and any other paperwork the university requests."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Send in the application",
-          "desc": "Apply in accordance with the university's procedure via the official application portal or through an authorized education agent."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Accept and Examine the Offer",
-          "desc": "Before accepting, review the terms of the offer, the tuition costs, the deposit requirements, the terms of the refund, and the deadlines."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Set Up Enrollment",
-          "desc": "If applicable, obtain the Confirmation of Enrollment (CoE) by completing the necessary acceptance and payment procedures."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Submit a student visa application",
-          "desc": "Assemble the necessary visa paperwork and submit the application in accordance with the most recent guidelines from the Australian government."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Schedule Your Arrival",
-          "desc": "Make travel, lodging, health insurance, and other practical arrangements necessary to start your studies."
         }
       ]
     },
@@ -591,13 +517,10 @@
         {
           "t": "ul",
           "items": [
-            "Verification of Enrollment",
-            "Requirement for genuine students",
-            "Evidence of financial capacity",
+            "Verification of Enrollment Requirement for genuine students Evidence of financial capacity",
             "Evidence in English, where appropriate",
             "Health Coverage for International Students",
-            "Requirements for character and health",
-            "Identity and supporting documentation"
+            "Requirements for character and health Identity and supporting documentation"
           ]
         },
         {
@@ -631,8 +554,7 @@
             "Recognizing engineering study routes associated to automobiles",
             "Making a shortlist of appropriate Australian institutions",
             "Examining subject requirements and academic eligibility",
-            "Comparing living expenses, tuition, and course design",
-            "Finding appropriate scholarship possibilities",
+            "Comparing living expenses, tuition, and course design Finding appropriate scholarship possibilities",
             "Getting ready for a university application",
             "Knowing the terms of the offer and the enrollment process"
           ]

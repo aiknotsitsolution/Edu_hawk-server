@@ -144,12 +144,8 @@
           "items": [
             "Chemical engineering master's degree",
             "Chemical Engineering Master of Applied Science",
-            "Chemical Engineering Master of Science",
-            "Biochemical Engineering Master's",
-            "Environmental Engineering Master's",
-            "Master's degree in Materials Engineering",
-            "Energy Systems Master's",
-            "Sustainable Energy Master's",
+            "Chemical Engineering Master of Science Biochemical Engineering Master's Environmental Engineering Master's",
+            "Master's degree in Materials Engineering Energy Systems Master's Sustainable Energy Master's",
             "Graduate Certificate or Diploma in Process or Chemical Engineering"
           ]
         }
@@ -314,8 +310,7 @@
             "A current curriculum vitae (CV) or resume.",
             "GRE results, if relevant.",
             "A statement of research interests or a research proposal for certain research initiatives.",
-            "Information about publications, research projects, internships, and, if applicable, related professional experience.",
-            "paid the application fee and finished the online application."
+            "Information about publications, research projects, internships, and, if applicable, related professional experience. paid the application fee and finished the online application."
           ]
         }
       ]
@@ -330,35 +325,6 @@
           "t": "p",
           "items": [
             "Estimated Annual Costs"
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Tuition Costs",
-            "CAD 20,000–60,000+"
-          ],
-          "rows": [
-            [
-              "Lodging",
-              "CAD 8,000–18,000"
-            ],
-            [
-              "CAD 3,000–6,000",
-              "Food and groceries"
-            ],
-            [
-              "Transportation",
-              "800–2000 CAD"
-            ],
-            [
-              "Academic Supplies, Software, and Books",
-              "CAD 500–2,000"
-            ],
-            [
-              "Personal Expenses and Health Insurance",
-              "CAD 1,500–4,000"
-            ]
           ]
         },
         {
@@ -496,18 +462,7 @@
         {
           "t": "ul",
           "items": [
-            "Chemical engineers",
-            "Process Engineer",
-            "Process Development Engineer",
-            "Production Engineer",
-            "Biochemical Engineer",
-            "Materials Engineer",
-            "Environmental Process Engineer",
-            "Energy Engineer",
-            "Pharmaceutical Process Engineer",
-            "Research and development engineers",
-            "Process Safety Engineer",
-            "Project Engineer"
+            "Chemical engineers Process Engineer Process Development Engineer Production Engineer Biochemical Engineer Materials Engineer Environmental Process Engineer Energy Engineer Pharmaceutical Process Engineer Research and development engineers Process Safety Engineer Project Engineer"
           ]
         },
         {

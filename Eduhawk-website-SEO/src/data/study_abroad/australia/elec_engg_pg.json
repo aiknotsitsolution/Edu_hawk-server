@@ -65,15 +65,14 @@
             "Internationally acknowledged credentials",
             "Engineering projects and hands-on learning",
             "Availability of contemporary labs and research facilities",
-            "Curriculum with an industry focus",
-            "exposure to smart technologies and renewable energy",
+            "Curriculum with an industry focus exposure to smart technologies and renewable energy",
             "Career paths in several engineering fields"
           ]
         },
         {
           "t": "p",
           "items": [
-            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey.."
+            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey."
           ]
         },
         {
@@ -85,10 +84,8 @@
         {
           "t": "ul",
           "items": [
-            "Electrical Engineering Master's degree",
-            "Professional Engineering Master's degree",
-            "Electrical and Electronic Engineering Master's degree",
-            "Power Engineering Master's degree",
+            "Electrical Engineering Master's degree Professional Engineering Master's degree",
+            "Electrical and Electronic Engineering Master's degree Power Engineering Master's degree",
             "Renewable Energy Engineering Master's Program",
             "Master of Mechatronic Engineering Master of Telecommunications Engineering",
             "Control Systems Engineering Master's degree"
@@ -173,10 +170,7 @@
         {
           "t": "ul",
           "items": [
-            "an accredited bachelor's degree in electrical engineering or a similar field.",
-            "academic standing that satisfies the basic standards set by the university.",
-            "prerequisite courses that are necessary, if any.",
-            "proof of English language competency, unless there is an exception.",
+            "an accredited bachelor's degree in electrical engineering or a similar field. academic standing that satisfies the basic standards set by the university. prerequisite courses that are necessary, if any. proof of English language competency, unless there is an exception.",
             "For some programs, additional credentials or job experience are required."
           ]
         },
@@ -195,10 +189,7 @@
         {
           "t": "ul",
           "items": [
-            "IELTS Academic",
-            "TOEFL iBT",
-            "PTE Academic",
-            "and other recognized exams may be accepted by universities."
+            "IELTS Academic TOEFL iBT PTE Academic and other recognized exams may be accepted by universities."
           ]
         },
         {
@@ -259,16 +250,7 @@
         {
           "t": "ul",
           "items": [
-            "Advanced Analysis of Electrical Circuits",
-            "Systems of Electrical Power",
-            "Electronics Power",
-            "Electrical Equipment",
-            "Engineering of Control Systems",
-            "Technologies for Renewable Energy",
-            "Protection of Electrical Systems",
-            "Processing Signals",
-            "Project Management in Engineering",
-            "Research or Capstone Project"
+            "Advanced Analysis of Electrical Circuits Systems of Electrical Power Electronics Power Electrical Equipment Engineering of Control Systems Technologies for Renewable Energy Protection of Electrical Systems Processing Signals Project Management in Engineering Research or Capstone Project"
           ]
         },
         {
@@ -330,9 +312,7 @@
         {
           "t": "ul",
           "items": [
-            "Merit grants for international students",
-            "Scholarships for academic achievement",
-            "Scholarships for engineering faculty",
+            "Merit grants for international students Scholarships for academic achievement Scholarships for engineering faculty",
             "Tuition fee reductions at universities",
             "Opportunities for qualified outside funding",
             "Institutions and providers differ in terms of scholarship amounts, eligibility, application processes, and deadlines."
@@ -360,13 +340,9 @@
         {
           "t": "ul",
           "items": [
-            "Engineer for Electrical Design",
-            "Engineer for Power Systems",
-            "Engineer for Electrical Projects",
-            "Engineer for Renewable Energy and Control Systems",
-            "Engineer for Electrical Maintenance",
-            "Engineer for Power Electronics and Automation",
-            "Consultant for Electrical Systems",
+            "Engineer for Electrical Design Engineer for Power Systems Engineer for Electrical Projects",
+            "Engineer for Renewable Energy and Control Systems Engineer for Electrical Maintenance",
+            "Engineer for Power Electronics and Automation Consultant for Electrical Systems",
             "Engineer for Research and Development",
             "Grid Integration Engineer Coordinator of Engineering Projects"
           ]
@@ -399,67 +375,6 @@
       ]
     },
     {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "THE ADMISSION PROCEDURE",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Select a specialty in electrical engineering.",
-          "desc": "Select a specialty in electrical engineering."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Verify prerequisite courses and academic eligibility.",
-          "desc": "Verify prerequisite courses and academic eligibility."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Make a short list of colleges and evaluate their curricula, costs, and scholarship opportunities.",
-          "desc": "Make a short list of colleges and evaluate their curricula, costs, and scholarship opportunities."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Prepare results in English, passport information, certifications, and academic transcripts.",
-          "desc": "Prepare results in English, passport information, certifications, and academic transcripts."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Use an authorized education agent or the university's official portal to submit the application.",
-          "desc": "Use an authorized education agent or the university's official portal to submit the application."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Examine the terms, tuition costs, and offer letter.",
-          "desc": "Examine the terms, tuition costs, and offer letter."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Finish the enrollment criteria and, if necessary, acquire the Confirmation of Enrollment (CoE).",
-          "desc": "Finish the enrollment criteria and, if necessary, acquire the Confirmation of Enrollment (CoE)."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Get the Australian student visa application ready and submit it.",
-          "desc": "Get the Australian student visa application ready and submit it."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Make travel, lodging, health insurance, and pre-departure arrangements.",
-          "desc": "Make travel, lodging, health insurance, and pre-departure arrangements."
-        }
-      ]
-    },
-    {
       "slot": "documents",
       "eyebrow": "Required Documents",
       "title": "NEEDED DOCUMENTS",
@@ -470,8 +385,7 @@
             "A valid passport",
             "Certificates for Classes 10 and 12, upon request",
             "Certificate of bachelor's degree or temporary certificate",
-            "Marksheets and academic transcripts English language test scores, if necessary",
-            "updated curriculum vitae or resume",
+            "Marksheets and academic transcripts English language test scores, if necessary updated curriculum vitae or resume",
             "If requested, a statement of purpose",
             "Letters of recommendation, if necessary",
             "Certificates of employment or internship, if applicable Scholarship documentation",
@@ -512,14 +426,9 @@
         {
           "t": "ul",
           "items": [
-            "Shortlisting for courses and universities",
-            "Evaluation of academic eligibility",
-            "Curriculum comparison and specialization",
-            "Advice on tuition and scholarships",
-            "Preparing applications and documents",
-            "Guidance on offer letters",
-            "Advice on applying for a student visa",
-            "Planning prior to departure",
+            "Shortlisting for courses and universities Evaluation of academic eligibility Curriculum comparison and specialization",
+            "Advice on tuition and scholarships Preparing applications and documents Guidance on offer letters",
+            "Advice on applying for a student visa Planning prior to departure",
             "Universities decide who gets admitted, and the Australian government decides who gets a visa."
           ]
         }

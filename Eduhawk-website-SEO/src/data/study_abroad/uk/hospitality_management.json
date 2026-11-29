@@ -389,18 +389,9 @@
         {
           "t": "ul",
           "items": [
-            "Manager of hotel operations",
-            "Reception manager",
-            "Guest Relations Officer",
-            "Manager of food and beverages",
-            "The restaurant manager",
-            "Event Organizer",
-            "The manager for conference and banquet",
-            "Executive, Revenue Management",
-            "The reservations manager",
-            "The resort's manager",
-            "A hospitality marketing specialist",
-            "The operations manager, tourism"
+            "Manager of hotel operations Reception manager Guest Relations Officer",
+            "Manager of food and beverages The restaurant manager Event Organizer",
+            "The manager for conference and banquet Executive, Revenue Management The reservations manager The resort's manager A hospitality marketing specialist The operations manager, tourism"
           ]
         },
         {
@@ -437,13 +428,6 @@
           ]
         }
       ]
-    },
-    {
-      "slot": "documents",
-      "eyebrow": "Documentation Checklist",
-      "title": "Documents Required to Study Hospitality Management in UK",
-      "lead": "",
-      "groups": []
     },
     {
       "slot": "programs",

@@ -403,8 +403,7 @@
             "A current passport is required for enrollment and travel abroad.",
             "Finalization of the student's application procedure",
             "When necessary, an English competency evaluation or placement exam",
-            "Payment of the relevant enrollment or application fees",
-            "fulfilling the requirements for admittance",
+            "Payment of the relevant enrollment or application fees fulfilling the requirements for admittance",
             "While more complex or specialized courses can have a minimum competency level, several general English classes welcome novices."
           ]
         },
@@ -488,10 +487,7 @@
           "t": "ul",
           "items": [
             "An internal placement examination",
-            "A language evaluation or interview",
-            "IELTS Academic Outcomes",
-            "PTE Academic Outcomes",
-            "TOEFL scores",
+            "A language evaluation or interview IELTS Academic Outcomes PTE Academic Outcomes TOEFL scores",
             "Additional recognized proof of English competence"
           ]
         },
@@ -531,8 +527,7 @@
           "items": [
             "An assessment of English proficiency",
             "An evaluation of speaking or writing",
-            "An interview for a placement",
-            "Results of prior examinations",
+            "An interview for a placement Results of prior examinations",
             "Documentation of academic offers for route courses",
             "Extra evaluation for specialized teacher preparation"
           ]
@@ -590,15 +585,9 @@
         {
           "t": "ul",
           "items": [
-            "Tuition for English courses",
-            "Application or enrollment fees",
-            "Educational resources",
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transportation",
+            "Tuition for English courses Application or enrollment fees Educational resources Lodging and utilities Food and groceries Public transportation",
             "Health coverage for international students, if necessary",
-            "The cost of applying for a visa",
-            "Emergency and personal costs"
+            "The cost of applying for a visa Emergency and personal costs"
           ]
         },
         {
@@ -694,15 +683,7 @@
         {
           "t": "ul",
           "items": [
-            "Administration and business",
-            "Tourism and hospitality",
-            "Customer support",
-            "Studying abroad",
-            "Sales and retail",
-            "Communications and marketing",
-            "Additional scholarly research",
-            "Expert instruction",
-            "Global commerce"
+            "Administration and business Tourism and hospitality Customer support Studying abroad Sales and retail Communications and marketing Additional scholarly research Expert instruction Global commerce"
           ]
         },
         {
@@ -710,73 +691,6 @@
           "items": [
             "A professional license, employment, or authorization to operate in Australia are not assured by completing a general English course. The student's qualifications, experience, company needs, and any applicable visa limitations all affect their eligibility for employment."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Admission Procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Identify Your Objective",
-          "desc": "Choose whether you wish to enhance your everyday English, get ready for the PTE or IELTS, fulfill the requirements for admission to a university, or pursue professional English training."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Choose the Type of Course",
-          "desc": "Compare professional English, academic English, English exam preparation, general English, and other appropriate choices."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Verify the Requirements for Entry",
-          "desc": "Examine any academic or route qualifications, age restrictions, and proficiency testing criteria."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Verify CRICOS Registration If Needed",
-          "desc": "Make sure the provider and the chosen course are properly registered if you plan to study on a student visa."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Get the paperwork ready",
-          "desc": "Gather your passport, application information, results of any applicable English tests, and any supporting documentation that the provider requests."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Send in Your Application",
-          "desc": "Apply via an approved application channel or the provider's official application webpage."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Examine Your Proposal",
-          "desc": "Verify the length of the course, the total cost of tuition, the start date, the due dates for payments, and the cancellation or refund policy."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "; Finish Enrollment",
-          "desc": "Fulfill the requirements of the offer and acquire the enrollment paperwork needed for your studies and visa procedures."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "If necessary, set up your visa",
-          "desc": "Choose the proper visa route and adhere to the most recent Australian government regulations."
-        },
-        {
-          "t": "step",
-          "step": 10,
-          "title": "Make Travel and Accommodation Plans",
-          "desc": "Make arrangements for housing, transportation, insurance if needed, money, and pre-departure planning."
         }
       ]
     },
@@ -794,8 +708,7 @@
         {
           "t": "ul",
           "items": [
-            "A valid passport",
-            "filled-out application",
+            "A valid passport filled-out application",
             "Prior academic information, if requested",
             "Results of English language tests, if any",
             "The university's current offer for certain pathway programs",

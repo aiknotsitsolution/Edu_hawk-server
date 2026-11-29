@@ -113,18 +113,7 @@
         {
           "t": "ul",
           "items": [
-            "Mathematics for Engineering",
-            "Electronics that are analog",
-            "Electronics that are digital",
-            "Design of Electronic Circuits",
-            "Semiconductor Equipment",
-            "Microcontrollers and microprocessors",
-            "Embedded Systems",
-            "Processing Signals",
-            "Systems of Control",
-            "Electromagnetic fields",
-            "Systems of Communication",
-            "Engineering Design Initiatives"
+            "Mathematics for Engineering Electronics that are analog Electronics that are digital Design of Electronic Circuits Semiconductor Equipment Microcontrollers and microprocessors Embedded Systems Processing Signals Systems of Control Electromagnetic fields Systems of Communication Engineering Design Initiatives"
           ]
         },
         {
@@ -166,14 +155,8 @@
         {
           "t": "ul",
           "items": [
-            "The Architecture of Computers",
-            "Design of Digital Systems",
-            "The use of embedded computers",
-            "Microprocessors",
-            "Hardware for computers",
-            "Digital Reasoning",
-            "Embedded System Programming",
-            "Design of Electronic Circuits"
+            "The Architecture of Computers Design of Digital Systems",
+            "The use of embedded computers Microprocessors Hardware for computers Digital Reasoning Embedded System Programming Design of Electronic Circuits"
           ]
         },
         {
@@ -198,14 +181,7 @@
           "t": "ul",
           "items": [
             "Engineering for Telecommunications",
-            "The field of electronic engineering",
-            "Electrical and Electronic Engineering",
-            "Computer and Electronic Engineering",
-            "Electrical and Electronic Technology",
-            "Engineering for Communications",
-            "Engineering for Embedded Systems",
-            "Control engineering and robotics",
-            "Electronic Information Technology"
+            "The field of electronic engineering Electrical and Electronic Engineering Computer and Electronic Engineering Electrical and Electronic Technology Engineering for Communications Engineering for Embedded Systems Control engineering and robotics Electronic Information Technology"
           ]
         },
         {
@@ -334,9 +310,7 @@
         {
           "t": "ul",
           "items": [
-            "IELTS Academic",
-            "The TOEFL iBT",
-            "PTE Academic",
+            "IELTS Academic The TOEFL iBT PTE Academic",
             "Other examinations that the organization accepts"
           ]
         },
@@ -368,9 +342,7 @@
           "t": "ul",
           "items": [
             "Academic achievement in class 12",
-            "Grades in physics and mathematics",
-            "Equivalency of Indian qualifications",
-            "Prerequisites for further subjects",
+            "Grades in physics and mathematics Equivalency of Indian qualifications Prerequisites for further subjects",
             "Minimum standards for academic performance",
             "Applicability to the engineering curriculum"
           ]
@@ -475,13 +447,8 @@
         {
           "t": "ul",
           "items": [
-            "Accommodations and utilities",
-            "Food and groceries",
-            "Local transportation",
-            "Internet and mobile services",
-            "Books and study guides",
-            "A laptop and other technical devices",
-            "Personal costs"
+            "Accommodations and utilities Food and groceries Local transportation Internet and mobile services Books and study guides",
+            "A laptop and other technical devices Personal costs"
           ]
         },
         {
@@ -555,9 +522,7 @@
         {
           "t": "ul",
           "items": [
-            "International scholarships at universities",
-            "Awards for academic merit",
-            "Scholarships for engineering faculty",
+            "International scholarships at universities Awards for academic merit Scholarships for engineering faculty",
             "Funding plans that are customized to a country",
             "Scholarships from outside sources for qualified candidates"
           ]
@@ -678,14 +643,7 @@
         {
           "t": "ul",
           "items": [
-            "Engineer in Electronics",
-            "Engineer for Communications",
-            "Engineer for Telecommunications",
-            "Engineer for Embedded Systems",
-            "RF Engineer",
-            "Engineer for Signal Processing",
-            "Engineer for Hardware Design",
-            "The Network Engineer",
+            "Engineer in Electronics Engineer for Communications Engineer for Telecommunications Engineer for Embedded Systems RF Engineer Engineer for Signal Processing Engineer for Hardware Design The Network Engineer",
             "Engineer for Control and Automation",
             "Engineer for Testing and Validation"
           ]
@@ -741,18 +699,8 @@
         {
           "t": "ul",
           "items": [
-            "Mobile networks and telecommunications",
-            "Electronics for consumers",
-            "Microelectronics and semiconductors",
-            "Aviation and aerospace",
-            "Automotive electronics",
-            "Industrial automation and robotics",
-            "Medical apparatus",
-            "Infrastructure that is digital",
-            "Manufacturing",
-            "Technologies for communication and broadcasting",
-            "Consultancy for engineering",
-            "Exploration and advancement"
+            "Mobile networks and telecommunications Electronics for consumers Microelectronics and semiconductors Aviation and aerospace Automotive electronics Industrial automation and robotics Medical apparatus Infrastructure that is digital Manufacturing",
+            "Technologies for communication and broadcasting Consultancy for engineering Exploration and advancement"
           ]
         }
       ]
@@ -780,12 +728,9 @@
           "items": [
             "A valid passport",
             "Class 10 grade report and certificate",
-            "Class 12 grade report and certificate",
-            "Academic records",
+            "Class 12 grade report and certificate Academic records",
             "The results of any necessary English language tests",
-            "The university application form or UCAS application details",
-            "Reactions to personal statements",
-            "A scholarly source"
+            "The university application form or UCAS application details Reactions to personal statements A scholarly source"
           ]
         },
         {

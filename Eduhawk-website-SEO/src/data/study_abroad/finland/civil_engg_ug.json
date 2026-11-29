@@ -45,20 +45,6 @@
   ],
   "sections": [
     {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Choose the undergraduate programme and review its curriculum.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Check eligibility for applicants with Indian Class 12 qualifications.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "universities",
       "eyebrow": "Top Finnish Universities",
       "title": "Top Universities to Consider in Finland",
@@ -100,27 +86,6 @@
       "groups": []
     },
     {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Verify academic, subject, English-language, and assessment requirements.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Application Checklist",
-      "title": "Prepare the required documents.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Application Checklist",
-      "title": "Complete the online application and submit documents through the official application route.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "fees",
       "eyebrow": "Tuition Fees & Expenses",
       "title": "Review the admission decision, tuition fee, and any applicable discount conditions.",
@@ -144,15 +109,9 @@
         {
           "t": "list",
           "items": [
-            "Civil Engineer",
-            "Structural Design Assistant",
-            "Construction Project Coordinator",
-            "Site Engineer, subject to employer requirements",
-            "Infrastructure Engineer",
-            "BIM Modeller or BIM Specialist",
-            "Transportation Planning Assistant",
-            "Quality Control Engineer",
-            "Sustainable Construction Assistant",
+            "Civil Engineer Structural Design Assistant Construction Project Coordinator",
+            "Site Engineer, subject to employer requirements Infrastructure Engineer",
+            "BIM Modeller or BIM Specialist Transportation Planning Assistant Quality Control Engineer Sustainable Construction Assistant",
             "Building and Construction Design Assistant"
           ]
         },
@@ -185,13 +144,6 @@
     {
       "slot": "programs",
       "eyebrow": "Academic Guide",
-      "title": "Civil Engineering in Finland After 12th",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
       "title": "Study Civil Engineering in Finland",
       "lead": "",
       "groups": [
@@ -202,13 +154,6 @@
           ]
         }
       ]
-    },
-    {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Eligibility for Civil Engineering in Finland",
-      "lead": "",
-      "groups": []
     },
     {
       "slot": "programs",
@@ -225,14 +170,9 @@
         {
           "t": "list",
           "items": [
-            "Edu-Hawk Worldwide",
-            "Edu-Hawk Worldwide study-abroad guidance",
+            "Edu-Hawk Worldwide Edu-Hawk Worldwide study-abroad guidance",
             "Edu-Hawk Worldwide engineering admissions support"
           ]
-        },
-        {
-          "t": "p",
-          "items": []
         }
       ]
     }

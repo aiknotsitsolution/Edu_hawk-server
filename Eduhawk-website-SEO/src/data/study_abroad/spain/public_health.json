@@ -71,51 +71,6 @@
       "lead": "Public Health in Spain for Indian Students is one area where students can find programs at different levels of academic study. Many are offered as dedicated programs at masters level with specializations in epidemiology, global health, preventive medicine and health care administration.",
       "groups": [
         {
-          "t": "table",
-          "headers": [
-            "Course",
-            "Typical Duration",
-            "Suitable For"
-          ],
-          "rows": [
-            [
-              "Bachelors in Related Health or Science Field",
-              "3–4 Years",
-              "Students After Class 12"
-            ],
-            [
-              "Master of Public Health (MPH)",
-              "1–2 years",
-              "Graduates of eligible disciplines"
-            ],
-            [
-              "MSc in Epidemiology",
-              "1–2 years",
-              "Students interested in researching diseases and data"
-            ],
-            [
-              "Preventive Medicine and Public Health",
-              "Depending on the program",
-              "Students interested in disease prevention and research"
-            ],
-            [
-              "Public Health and Health Management",
-              "1 year in some programs",
-              "Students interested in healthcare systems and administration"
-            ],
-            [
-              "Global Health",
-              "1–2 years",
-              "Students interested in global health issues"
-            ],
-            [
-              "PhD in Public Health or Related Field",
-              "3 to 5 years",
-              "Best for students who want to do advanced research"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "Program titles, teaching languages and duration vary by institution. In Spain, a master's program may be listed under a specialized title rather than simply Public Health."
@@ -261,26 +216,6 @@
       "title": "Fees for Public Health in Spain",
       "lead": "Public Health Fees in Spain is an essential consideration for Indian students planning their post graduate education budget. Tuition varies by university, program type, residency category, and academic year.",
       "groups": [
-        {
-          "t": "table",
-          "headers": [
-            "Type of Institution",
-            "Sample Annual Tuition",
-            "Approx. INR"
-          ],
-          "rows": [
-            [
-              "Public University",
-              "€1,000 – €8,000",
-              "₹1.09 – ₹8.69 lakh"
-            ],
-            [
-              "Private University",
-              "€6,000 – €20,000+",
-              "₹5.52 lakh – ₹17.72 lakh+"
-            ]
-          ]
-        },
         {
           "t": "p",
           "items": [
@@ -453,39 +388,6 @@
           "t": "p",
           "items": [
             "Potential career roles and indicative gross annual salaries are:"
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Career Role",
-            "Example Gross Yearly Salary"
-          ],
-          "rows": [
-            [
-              "Public Health Project Assistant",
-              "€20,000 – €28,000"
-            ],
-            [
-              "Public Health Research Coordinator",
-              "€24,000 – €36,000"
-            ],
-            [
-              "Health Data Analyst or Epidemiologist",
-              "€25,000 – €40,000"
-            ],
-            [
-              "Health Program Manager",
-              "€30,000 – €45,000"
-            ],
-            [
-              "Research or Health Policy Specialist",
-              "€28,000 – €45,000"
-            ],
-            [
-              "Senior Public Health Consultant",
-              "€40,000 – €60,000+"
-            ]
           ]
         },
         {

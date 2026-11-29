@@ -105,21 +105,9 @@
         {
           "t": "ul",
           "items": [
-            "BEng in Mechanical Engineering",
-            "BEng in Civil Engineering",
-            "Electrical Engineering BEng",
-            "Electronic Engineering BEng",
-            "Chemical Engineering BEng",
-            "Aerospace Engineering BEng",
-            "Automotive Engineering BEng",
-            "Biomedical Engineering BEng",
-            "Environmental Engineering BEng",
-            "A Bachelor of Engineering in Mechatronics",
-            "Robotics Engineering BEng",
-            "BEng in Materials Engineering",
-            "BEng in Industrial Engineering",
-            "A Bachelor of Engineering in Manufacturing",
-            "Computer Systems Engineering BEng"
+            "BEng in Mechanical Engineering BEng in Civil Engineering Electrical Engineering BEng Electronic Engineering BEng Chemical Engineering BEng Aerospace Engineering BEng Automotive Engineering BEng Biomedical Engineering BEng Environmental Engineering BEng",
+            "A Bachelor of Engineering in Mechatronics Robotics Engineering BEng BEng in Materials Engineering BEng in Industrial Engineering",
+            "A Bachelor of Engineering in Manufacturing Computer Systems Engineering BEng"
           ]
         },
         {
@@ -143,15 +131,9 @@
         {
           "t": "ul",
           "items": [
-            "MEng in Mechanical Engineering",
-            "MEng in Civil Engineering",
-            "Electrical and Electronic Engineering Master of Engineering",
-            "MEng in Aerospace Engineering",
-            "MEng in Chemical Engineering",
-            "MEng in Automotive Engineering",
-            "MEng in Artificial Intelligence and Robotics",
-            "MEng in Biomedical Engineering",
-            "Mechatronics Engineering Master's degree",
+            "MEng in Mechanical Engineering MEng in Civil Engineering",
+            "Electrical and Electronic Engineering Master of Engineering MEng in Aerospace Engineering MEng in Chemical Engineering MEng in Automotive Engineering",
+            "MEng in Artificial Intelligence and Robotics MEng in Biomedical Engineering Mechatronics Engineering Master's degree",
             "MEng in Computer Systems Engineering"
           ]
         },
@@ -546,18 +528,7 @@
         {
           "t": "ul",
           "items": [
-            "A mechanical engineer",
-            "A civil engineer",
-            "An electrical engineer",
-            "Engineer in Electronics",
-            "Chemical Engineer",
-            "Engineer for Aerospace",
-            "Engineer for Automobiles",
-            "Engineer in Biomedicine",
-            "Engineer for Robotics",
-            "Engineer for the Environment",
-            "Engineer for Manufacturing",
-            "Engineer for Projects"
+            "A mechanical engineer A civil engineer An electrical engineer Engineer in Electronics Chemical Engineer Engineer for Aerospace Engineer for Automobiles Engineer in Biomedicine Engineer for Robotics Engineer for the Environment Engineer for Manufacturing Engineer for Projects"
           ]
         },
         {

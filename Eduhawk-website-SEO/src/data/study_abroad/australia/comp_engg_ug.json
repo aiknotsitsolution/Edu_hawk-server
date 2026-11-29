@@ -42,12 +42,6 @@
   ],
   "sections": [
     {
-      "slot": "overview",
-      "eyebrow": "Course Scope",
-      "title": "Overview of the Course",
-      "groups": []
-    },
-    {
       "slot": "why-study",
       "eyebrow": "Key Benefits",
       "title": "Why Come to Australia to Study Computer Engineering?",
@@ -135,15 +129,8 @@
         {
           "t": "ul",
           "items": [
-            "Architecture of Computers",
-            "Systems with Embedded",
-            "Design of Digital Systems",
-            "Microcontrollers and Microprocessors",
-            "Integration of Hardware and Software",
-            "Automation and Robotics",
-            "Networks of Computers",
-            "Applications of Artificial Intelligence",
-            "Computer systems and cybersecurity"
+            "Architecture of Computers Systems with Embedded Design of Digital Systems Microcontrollers and Microprocessors",
+            "Integration of Hardware and Software Automation and Robotics Networks of Computers Applications of Artificial Intelligence Computer systems and cybersecurity"
           ]
         }
       ]
@@ -162,14 +149,8 @@
         {
           "t": "ul",
           "items": [
-            "Academic prerequisites",
-            "Typically, applicants require:",
-            "earning a Class 12 diploma or its equivalent.",
-            "the university's required minimum academic score.",
-            "typically at the necessary level of mathematics.",
-            "Where applicable, physics or other science courses.",
-            "proficiency in English.",
-            "any other prerequisites unique to the course."
+            "Academic prerequisites Typically, applicants require: earning a Class 12 diploma or its equivalent. the university's required minimum academic score. typically at the necessary level of mathematics.",
+            "Where applicable, physics or other science courses. proficiency in English. any other prerequisites unique to the course."
           ]
         }
       ]
@@ -194,9 +175,7 @@
         {
           "t": "ul",
           "items": [
-            "Academic IELTS",
-            "TOEFL iBT PTE Academic",
-            "Additional recognized English-language credentials"
+            "Academic IELTS TOEFL iBT PTE Academic Additional recognized English-language credentials"
           ]
         }
       ]
@@ -240,17 +219,7 @@
         {
           "t": "ul",
           "items": [
-            "Mathematical engineering",
-            "Fundamentals of programming",
-            "Engineering science and physics",
-            "Electronics and digital logic",
-            "Architecture of computers",
-            "Algorithms and data structures",
-            "Systems that are embedded",
-            "Networks of computers",
-            "Design of engineering",
-            "Sessions in the lab",
-            "Collaborative engineering initiatives",
+            "Mathematical engineering Fundamentals of programming Engineering science and physics Electronics and digital logic Architecture of computers Algorithms and data structures Systems that are embedded Networks of computers Design of engineering Sessions in the lab Collaborative engineering initiatives",
             "Design or research projects for the final year"
           ]
         },
@@ -306,14 +275,8 @@
         {
           "t": "ul",
           "items": [
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transportation",
-            "Internet and mobile phone",
-            "Books and study guides",
-            "Computer hardware",
-            "Health Coverage for International Students",
-            "Individual costs",
+            "Lodging and utilities Food and groceries Public transportation Internet and mobile phone Books and study guides Computer hardware",
+            "Health Coverage for International Students Individual costs",
             "Travel and upfront settlement expenses"
           ]
         },
@@ -340,10 +303,7 @@
           "t": "ul",
           "items": [
             "Merit-based scholarships at universities",
-            "Tuition-fee scholarships for international students",
-            "Awards for engineering professors",
-            "Scholarships for academic achievement",
-            "Possibilities for outside finance",
+            "Tuition-fee scholarships for international students Awards for engineering professors Scholarships for academic achievement Possibilities for outside finance",
             "Scholarships available to certain student populations or nations",
             "Scholarships may grant a fixed tuition reduction, a portion of tuition, or other specific advantages.",
             "Academic performance, course choice, citizenship, admission, and scholarship-specific requirements may all affect eligibility."
@@ -390,79 +350,6 @@
       ]
     },
     {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Indian Students' Admission Procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Select your course of study",
-          "desc": "Choose between a curriculum that combines computer science and engineering, a more general engineering degree with a suitable specialization, or a dedicated computer engineering degree."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Make a short list of colleges",
-          "desc": "Examine the course material, prerequisites, costs, school location, labs, and opportunities for hands-on learning."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Verify your eligibility for Class 12",
-          "desc": "Examine your academic record to see if you have finished the necessary science and math courses."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Verify the English language requirements",
-          "desc": "Verify the minimal scores and approved tests for your intake and course."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Get the paperwork ready",
-          "desc": "Gather your passport, academic records, and any other supporting documentation that the university requests."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Send in your application",
-          "desc": "Use the official university application portal or, if appropriate, a designated representative to submit your application."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Examine your proposal",
-          "desc": "Verify the requirements, campus, length of time, cost of tuition, terms, and deadline for acceptance."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Look into scholarships",
-          "desc": "Examine the awards that are available and apply for any additional scholarships before the deadlines."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Make financial and medical arrangements",
-          "desc": "Make plans for living expenses, travel, tuition, and international student health insurance."
-        },
-        {
-          "t": "step",
-          "step": 10,
-          "title": "Submit a student visa application",
-          "desc": "Prepare the necessary paperwork in accordance with the current Australian Department of Home Affairs regulations."
-        },
-        {
-          "t": "step",
-          "step": 11,
-          "title": "Make travel and lodging arrangements",
-          "desc": "Complete your enrollment, housing, travel, and university orientation arrangements."
-        }
-      ]
-    },
-    {
       "slot": "documents",
       "eyebrow": "Required Documents",
       "title": "Checklist of Documents",
@@ -479,12 +366,9 @@
             "A valid passport",
             "Marksheet and certificate for Class 10",
             "Marksheet and certificate for class 12",
-            "Test results in English, if needed",
-            "Certificates and academic transcripts",
-            "If asked, a personal statement",
-            "Academic citations, if necessary",
-            "Scholarship application materials, if any; offer letter from the university",
-            "Verification of Enrollment",
+            "Test results in English, if needed Certificates and academic transcripts",
+            "If asked, a personal statement Academic citations, if necessary",
+            "Scholarship application materials, if any; offer letter from the university Verification of Enrollment",
             "Evidence of finances for visa purposes",
             "Details of Overseas Student Health Coverage",
             "Any extra paperwork that the university or visa authority requests",
@@ -516,8 +400,7 @@
             "Verification of Enrollment",
             "Proof of adequate financial resources",
             "Authentic documentation of student requirements",
-            "Health Coverage for International Students",
-            "Identity documents",
+            "Health Coverage for International Students Identity documents",
             "Evidence in English, where appropriate",
             "Charge criteria, income thresholds, and health and character documents are subject to change. Consult the Australian Government directly to find out the most recent criteria."
           ]

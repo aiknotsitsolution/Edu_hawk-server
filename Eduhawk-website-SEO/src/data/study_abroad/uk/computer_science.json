@@ -133,8 +133,7 @@
           "items": [
             "Bachelor's degree in Computer Science",
             "Bachelor's degree in software engineering",
-            "Bachelor of Science in Artificial Intelligence",
-            "Bachelors in Data Science",
+            "Bachelor of Science in Artificial Intelligence Bachelors in Data Science",
             "Bachelor of Science for Cybersecurity",
             "Bachelor of Science in Computer Systems Engineering Bachelor of Science in Computer Networks",
             "Bachelor of Science in Robotics Bachelor of Science in Human-Computer Interaction Master of Engineering in Computer Science"
@@ -164,13 +163,10 @@
             "MSc in Computer Science",
             "Master of Science in Advanced Computer Science",
             "Master's degree in software engineering",
-            "Master of Science Artificial Intelligence",
-            "Master's in Data Science",
-            "Master's Degree in Security",
+            "Master of Science Artificial Intelligence Master's in Data Science Master's Degree in Security",
             "Masters Degree in Cloud Computing",
             "A master degree in computer networks",
-            "Master of Science in Human-Computer Interaction",
-            "MS in Robotics",
+            "Master of Science in Human-Computer Interaction MS in Robotics",
             "Master of Science in High-Performance Computing M.Res Computer Science",
             "Doctor of Philosophy: Computer Science"
           ]
@@ -190,22 +186,10 @@
         {
           "t": "ul",
           "items": [
-            "Programming and Software Development",
-            "Data Structures and Algorithms",
-            "Object oriented programming",
-            "Database Management System",
-            "The Design of Computers",
-            "Operating Systems",
-            "Computer Networks",
-            "Software engineering field",
-            "AI (Artificial intelligence)",
+            "Programming and Software Development Data Structures and Algorithms Object oriented programming Database Management System The Design of Computers Operating Systems Computer Networks Software engineering field AI (Artificial intelligence)",
             "The domain of machine learning",
-            "Data Science & Analytics Cyber Security",
-            "Cloud computer",
-            "Distributed Systems:",
-            "Web and Mobile Application Development",
-            "Human Computer Interaction",
-            "Research and Thesis Methodologies"
+            "Data Science & Analytics Cyber Security Cloud computer Distributed Systems:",
+            "Web and Mobile Application Development Human Computer Interaction Research and Thesis Methodologies"
           ]
         }
       ]
@@ -667,20 +651,8 @@
         {
           "t": "ul",
           "items": [
-            "Software Engineer",
-            "Software Engineer",
-            "Data Analyst",
-            "Data Scientist",
-            "Engineer for Artificial Intelligence",
-            "Engineer for Machine Learning",
-            "The Cybersecurity Analyst",
-            "Cloud Engineer",
-            "Network Engineer",
-            "The DevOps Engineer",
-            "The administrator of the database",
-            "Systems Analyst",
-            "The UX Engineer",
-            "Research Engineer"
+            "Software Engineer Software Engineer Data Analyst Data Scientist Engineer for Artificial Intelligence Engineer for Machine Learning The Cybersecurity Analyst Cloud Engineer Network Engineer The DevOps Engineer",
+            "The administrator of the database Systems Analyst The UX Engineer Research Engineer"
           ]
         },
         {

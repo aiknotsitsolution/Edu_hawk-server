@@ -55,7 +55,7 @@
   "overview": [
     "In educational systems that provide this degree title, a Master of Business Studies (MBS) is a postgraduate business qualification. It might concentrate on marketing, finance, organizational strategy, management, business administration, or other related business fields.",
     "Crucial: Not all Canadian universities offer MBS degrees. Similar postgraduate programs may be offered by Canadian universities under titles like Master of Management in Canada, Master of Business Administration (MBA), Master of Science in Management, or other specialized master's degrees. Before applying, students must verify their precise qualifications.",
-    "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey.."
+    "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey."
   ],
   "universities": [
     {
@@ -107,12 +107,8 @@
         {
           "t": "p",
           "items": [
-            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey.."
+            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey."
           ]
-        },
-        {
-          "t": "h4",
-          "text": "Key Advantages of Pursuing a Master's in Business in Canada"
         }
       ]
     },
@@ -162,49 +158,37 @@
           "desc": "Ottawa University is one of Canada's top recognized institutions offering advanced academic and research programs."
         }
       ],
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "The ability to analyze and solve problems",
-      "lead": "Students may gain knowledge on how to analyze business issues, analyze data, weigh options, and formulate recommendations based on solid facts.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Exposure to International Academic Settings",
-      "lead": "Students from various origins are brought together by Canadian universities, enabling them to examine business issues from a global viewpoint.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Pathways",
-      "title": "Opportunities for Specialization",
-      "lead": "Students may concentrate on management, finance, marketing, international business, business analytics, or entrepreneurship, depending on the specific curriculum.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Professional Growth",
-      "lead": "Research projects, case studies, group assignments, and presentations help improve communication, teamwork, and project management abilities.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Getting Ready for Additional Research",
-      "lead": "Depending on the requirements for admission to the next program and institution, certain business master's degrees may facilitate future academic advancement.",
-      "groups": []
-    },
-    {
-      "slot": "careers",
-      "eyebrow": "Career Opportunities",
-      "title": "Flexibility in Career",
-      "lead": "Numerous industries may benefit from a postgraduate business degree. The student's selected expertise, prior education, professional experience, and company requirements all influence career options.",
-      "groups": []
+      "groups": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "The ability to analyze and solve problems",
+              "desc": "Students may gain knowledge on how to analyze business issues, analyze data, weigh options, and formulate recommendations based on solid facts."
+            },
+            {
+              "title": "Exposure to International Academic Settings",
+              "desc": "Students from various origins are brought together by Canadian universities, enabling them to examine business issues from a global viewpoint."
+            },
+            {
+              "title": "Opportunities for Specialization",
+              "desc": "Students may concentrate on management, finance, marketing, international business, business analytics, or entrepreneurship, depending on the specific curriculum."
+            },
+            {
+              "title": "Professional Growth",
+              "desc": "Research projects, case studies, group assignments, and presentations help improve communication, teamwork, and project management abilities."
+            },
+            {
+              "title": "Getting Ready for Additional Research",
+              "desc": "Depending on the requirements for admission to the next program and institution, certain business master's degrees may facilitate future academic advancement."
+            },
+            {
+              "title": "Flexibility in Career",
+              "desc": "Numerous industries may benefit from a postgraduate business degree. The student's selected expertise, prior education, professional experience, and company requirements all influence career options."
+            }
+          ]
+        }
+      ]
     },
     {
       "slot": "programs",
@@ -222,18 +206,8 @@
           "t": "ul",
           "items": [
             "Students may study the following, depending on the program:",
-            "Fundamentals of Management Organizational Conduct",
-            "The Management of Strategy",
-            "Economics of Business",
-            "The Management of Finances",
-            "Accounting for Managers",
-            "Management of Marketing",
-            "Management of Human Resources",
-            "Management of Operations",
-            "Methods of Business Research Communication in Business Entrepreneurship",
-            "Analytics for Business",
-            "International Commerce",
-            "Corporate Governance"
+            "Fundamentals of Management Organizational Conduct The Management of Strategy Economics of Business The Management of Finances Accounting for Managers Management of Marketing Management of Human Resources Management of Operations",
+            "Methods of Business Research Communication in Business Entrepreneurship Analytics for Business International Commerce Corporate Governance"
           ]
         },
         {
@@ -243,76 +217,6 @@
           ]
         }
       ]
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Administration",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Money",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Promotion",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Global Trade",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Management of Human Resources",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Analytics for Business",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Innovation and Entrepreneurship",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Supply Chain and Operations Management",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Management of Projects",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Business Studies Focused on Research",
-      "lead": "",
-      "groups": []
     },
     {
       "slot": "programs",
@@ -461,32 +365,6 @@
       "lead": "",
       "groups": [
         {
-          "t": "table",
-          "headers": [
-            "Tuition for the entire program",
-            "CAD 20,000–65,000+"
-          ],
-          "rows": [
-            [
-              "Lodging",
-              "CAD 800–2,000+ per month"
-            ]
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Food and personal costs",
-            "CAD 300–700+ a month"
-          ],
-          "rows": [
-            [
-              "Local transportation",
-              "CAD 80–180+ per month"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "Books and school supplies | CAD 500–1,500+ annually | Health insurance | varies by province and institution"
@@ -586,17 +464,11 @@
         {
           "t": "ul",
           "items": [
-            "A business analyst An analyst of management",
-            "Coordinator of the Project",
-            "An analyst of marketing",
-            "Coordinator of Operations",
-            "An expert in human resources",
-            "Executive in Business Development",
+            "A business analyst An analyst of management Coordinator of the Project An analyst of marketing Coordinator of Operations",
+            "An expert in human resources Executive in Business Development",
             "When suitably qualified, a financial analyst",
             "An analyst of supply chains",
-            "When qualified, a research assistant",
-            "A trainee in management",
-            "An entrepreneur"
+            "When qualified, a research assistant A trainee in management An entrepreneur"
           ]
         },
         {
@@ -615,10 +487,7 @@
           "t": "ul",
           "items": [
             "Financial services and banking Consulting Technology",
-            "Retail and consumer products The supply chain and logistics Administration of healthcare",
-            "Manufacturing",
-            "Expert services",
-            "Research and education"
+            "Retail and consumer products The supply chain and logistics Administration of healthcare Manufacturing Expert services Research and education"
           ]
         },
         {
@@ -667,11 +536,9 @@
           "t": "ul",
           "items": [
             "A purpose statement",
-            "A curriculum vitae or resume",
-            "Recommendation letters",
+            "A curriculum vitae or resume Recommendation letters",
             "Test results in English, if necessary",
-            "Results from the GMAT or GRE, if necessary When appropriate, a research proposal Details of the passport - Receipt for the application fee",
-            "Immigration Records, If Relevant",
+            "Results from the GMAT or GRE, if necessary When appropriate, a research proposal Details of the passport - Receipt for the application fee Immigration Records, If Relevant",
             "A letter of acceptance Evidence of funds Examine the application materials for permits. Unless otherwise excepted, a provincial or territory attestation letter The IRCC has requested additional papers."
           ]
         }

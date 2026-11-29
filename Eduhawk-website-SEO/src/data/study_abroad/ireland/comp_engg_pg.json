@@ -171,12 +171,7 @@
         {
           "t": "ul",
           "items": [
-            "Signal Processing",
-            "Design of electronic circuits",
-            "Communications systems and networks",
-            "Robotics and control systems",
-            "Hardware and software integration",
-            "Connected devices and IoT",
+            "Signal Processing Design of electronic circuits Communications systems and networks Robotics and control systems Hardware and software integration Connected devices and IoT",
             "VLSI and semiconductor systems (where available)",
             "Design projects & engineering research"
           ]
@@ -373,10 +368,6 @@
           "items": [
             "Pay the application fee."
           ]
-        },
-        {
-          "t": "h4",
-          "text": "Other documents necessary for qualification evaluation."
         }
       ]
     },

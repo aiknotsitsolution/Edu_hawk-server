@@ -54,13 +54,8 @@
           "t": "p",
           "items": [
             "CHF 600 \\- 1,500 per year",
-            "Medical costs and health insurance",
-            "CHF 1,500-3,600 per annum",
-            "personal and study costs",
-            "CHF 1,200-3,000 per annum",
-            "Estimated total per year:",
-            "CHF 15,000-34,000+",
-            "swissuniversities",
+            "Medical costs and health insurance CHF 1,500-3,600 per annum personal and study costs CHF 1,200-3,000 per annum Estimated total per year:",
+            "CHF 15,000-34,000+ swissuniversities",
             "Students should also budget for financial evidence for visa, travel, initial accommodation deposits and other one-off costs. Please check the current requirements for a student visa and residence with the appropriate Swiss authorities.",
             "## 7\\. Biomedical Engineering Admissions Procedure In Switzerland",
             "Select your level of study. Determine if you want an undergraduate engineering degree, a specialized master’s program, or a related qualification that will lead to biomedical engineering.",
@@ -77,33 +72,19 @@
             "Design and development of medical devices",
             "Laboratory technology and biomedical research",
             "Image analysis and medical imaging;",
-            "Medical equipment Testing and Quality Assurance",
-            "Rehabilitation engineering and prosthetics",
-            "Implant and biomaterials development",
+            "Medical equipment Testing and Quality Assurance Rehabilitation engineering and prosthetics Implant and biomaterials development",
             "Medical robotics and computer-aided surgery",
             "Technical Support and Clinical Engineering",
-            "Regulatory Affairs & Medical Device Compliance",
-            "R\\&D for healthcare technology",
+            "Regulatory Affairs & Medical Device Compliance R\\&D for healthcare technology",
             "Recognition is not automatic for all purposes. Students intending to return to India should ensure the degree is recognized, what potential employers require and any professional or regulatory rules that apply. Biomedical engineering is not the same as becoming a doctor or some other licensed health care professional; the degree itself does not allow a graduate to practice medicine.",
             "## 9\\. Career Opportunities and Salary after a Biomedical Engineering Degree in Switzerland",
             "Graduates may find employment with medical technology companies, diagnostics, healthcare equipment, pharmaceutical research, medical imaging and biomedical product development.",
             "The following are examples of annual gross salary ranges in Switzerland and are not guarantyd starting salaries. The actual salary will depend on experience, employer, location, specialization and role.",
-            "Job title",
-            "Indicative gross annual salary",
-            "Biomedical Engineering",
-            "CHF 70 000-100 000",
-            "Medical Devices Engineer",
+            "Job title Indicative gross annual salary Biomedical Engineering CHF 70 000-100 000 Medical Devices Engineer",
             "CHF 75,000 – 110,000.",
-            "Research and Development Engineer",
-            "CHF 75 000–115 000",
-            "Specialist Clinical Engineering",
-            "CHF 65,000-85,000",
-            "Imaging Engineer \\- Medical",
+            "Research and Development Engineer CHF 75 000–115 000 Specialist Clinical Engineering CHF 65,000-85,000 Imaging Engineer \\- Medical",
             "CHF 75,000-110,000.",
-            "Engineer \\- Quality Assurance",
-            "CHF 70,000-105,000",
-            "Biomedical Research Scientist",
-            "CHF 70,000 \\- 110,000",
+            "Engineer \\- Quality Assurance CHF 70,000-105,000 Biomedical Research Scientist CHF 70,000 \\- 110,000",
             "Entry level candidates could earn less than experienced professionals. For research positions, a master’s degree or PhD may be required and some clinical, regulatory and technical positions may require additional qualifications or local language skills.",
             "International graduates should also refer to the relevant Swiss work authorization regulations. Completing a degree does not automatically mean a job or a long term work permit.",
             "## 10\\. Documents needed to apply",
@@ -112,8 +93,7 @@
             "Class 10 and Class 12 certificates and transcripts for undergraduate applications",
             "Bachelor’s degree certificate and transcripts for applications for post-graduate studies",
             "Detailed course descriptions (on request)",
-            "Results of language tests in English, German or French as applicable",
-            "Updated CV or resume",
+            "Results of language tests in English, German or French as applicable Updated CV or resume",
             "Letter of motivation Statement of purpose",
             "Letters of recommendation (if needed)",
             "GRE scores, if the program requires them",
@@ -172,40 +152,32 @@
           "desc": "Located near UN and WHO headquarters, world-famous for international relations, biomedical sciences, and multilateral diplomacy."
         }
       ],
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Are there any bachelor programs in Biomedical Engineering in Switzerland?",
-      "lead": "There are fewer options for specialized master’s degrees than for dedicated undergraduate programs. Students should research associated engineering degrees and check the exact qualification and specializations available with each university.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Is Biomedical Engineering taught in English at ETH Zurich?",
-      "lead": "ETH Zurich’s MSc in Biomedical Engineering is taught in English and consists of 120 ECTS credits. You must meet the academic and language entry requirements for the program.",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "What is the tuition fee for studying Biomedical Engineering in Switzerland?",
-      "lead": "Indicative budget: CHF 15,000-34,000 or more per year including tuition fees and living costs. The costs will depend on the university, city, accommodation and personal spending.",
-      "groups": []
+      "groups": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Are there any bachelor programs in Biomedical Engineering in Switzerland?",
+              "desc": "There are fewer options for specialized master’s degrees than for dedicated undergraduate programs. Students should research associated engineering degrees and check the exact qualification and specializations available with each university."
+            },
+            {
+              "title": "Is Biomedical Engineering taught in English at ETH Zurich?",
+              "desc": "ETH Zurich’s MSc in Biomedical Engineering is taught in English and consists of 120 ECTS credits. You must meet the academic and language entry requirements for the program."
+            },
+            {
+              "title": "What is the tuition fee for studying Biomedical Engineering in Switzerland?",
+              "desc": "Indicative budget: CHF 15,000-34,000 or more per year including tuition fees and living costs. The costs will depend on the university, city, accommodation and personal spending."
+            }
+          ]
+        }
+      ]
     },
     {
       "slot": "programs",
       "eyebrow": "Academic Guide",
       "title": "What to do after Biomedical Engineering in Switzerland?",
       "lead": "Graduates may find employment opportunities in medical device engineering, biomedical research, diagnostics, medical imaging, health care technology, quality assurance and research and development. Certain roles require further study or specialist skills or additional professional qualifications.",
-      "groups": [
-        {
-          "t": "p",
-          "items": []
-        }
-      ]
+      "groups": []
     }
   ],
   "faqs": [],

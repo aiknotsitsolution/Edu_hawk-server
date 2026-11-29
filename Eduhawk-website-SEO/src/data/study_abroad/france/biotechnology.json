@@ -110,8 +110,7 @@
           "t": "ul",
           "items": [
             "\\\\Molecular and cellular biology.",
-            "\\\\Genetics and genomics.\\\\",
-            "Microbial.",
+            "\\\\Genetics and genomics.\\\\ Microbial.",
             "\\\\Biochemistry\\\\",
             "Biological sciences and chemistry.",
             "Experimental techniques and laboratory methods.",
@@ -355,31 +354,6 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Degree Level",
-            "EU / National Fee",
-            "Differentiated International Fee"
-          ],
-          "rows": [
-            [
-              "Bachelor / Licence",
-              "€178 / year",
-              "€2,902 / year"
-            ],
-            [
-              "Master",
-              "€255 / year",
-              "€3,950 / year"
-            ],
-            [
-              "PhD / Doctorate",
-              "€398 / year",
-              "€398 / year"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "These figures are \\\\national reference registration fees\\\\ and not guaranteed total tuition cost for every biotechnology programme. Private institutions and some specialised programmes may charge different amounts and some institutions have exemptions or specific fee arrangements."
@@ -598,8 +572,7 @@
             "\\\\Quality Assurance Associate\\\\",
             "Expert in pharmaceutical or biotechnological production.",
             "Coordinator of clinical research.",
-            "\\\\Assistant in regulatory affairs\\\\",
-            "\\\\Laboratory specialist (molecular biology/microbiology)\\\\",
+            "\\\\Assistant in regulatory affairs\\\\ \\\\Laboratory specialist (molecular biology/microbiology)\\\\",
             "\\\\Bioinformatics analyst\\\\, with appropriate computational skills.",
             "\\\\Science project management."
           ]

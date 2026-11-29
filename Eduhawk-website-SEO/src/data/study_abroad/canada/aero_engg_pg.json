@@ -369,35 +369,6 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Tuition Costs",
-            "CAD 20,000–60,000+"
-          ],
-          "rows": [
-            [
-              "Lodging",
-              "CAD 8,000–18,000"
-            ],
-            [
-              "CAD 3,000–6,000",
-              "Food and groceries"
-            ],
-            [
-              "Transportation",
-              "800–2000 CAD"
-            ],
-            [
-              "Academic Supplies, Software, and Books",
-              "CAD 500–2,000"
-            ],
-            [
-              "Personal Expenses and Health Insurance",
-              "CAD 1,500–4,000"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "Total Annual Budget Estimate- CAD 33,800–92,000+"

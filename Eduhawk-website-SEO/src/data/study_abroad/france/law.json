@@ -37,20 +37,6 @@
   ],
   "sections": [
     {
-      "slot": "why-study",
-      "eyebrow": "Why France",
-      "title": "Choose a Degree: Decide whether to pursue a Licence en droit, a master's degree or a doctorate.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Pathways",
-      "title": "Select a Specialisation: Compare options such as business law, international law, European law and public law.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "eligibility",
       "eyebrow": "Admission Criteria",
       "title": "Check Eligibility: Review academic prerequisites, language requirements and accepted qualifications.",

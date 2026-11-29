@@ -343,20 +343,6 @@
       ]
     },
     {
-      "slot": "why-study",
-      "eyebrow": "Why France",
-      "title": "Choose Your Level: Select a beginner, intermediate or advanced course, or complete a placement assessment.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Pathways",
-      "title": "Research Institutions: Compare language schools, university centres and programmes with the Qualité FLE label.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "programs",
       "eyebrow": "Academic Pathways",
       "title": "Check Dates and Fees: Review course duration, weekly hours, accommodation options and total costs.",

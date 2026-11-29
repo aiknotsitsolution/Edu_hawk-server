@@ -560,61 +560,6 @@
       ]
     },
     {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Admission Process for Nursing in Italy",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Select your University Compare course language, location, tuition, admission criteria, clinical placements and available seats.",
-          "desc": "Select your University Compare course language, location, tuition, admission criteria, clinical placements and available seats."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Verify Eligibility Review academic qualifications, language requirements, entrance exam rules and applicant category.",
-          "desc": "Verify Eligibility Review academic qualifications, language requirements, entrance exam rules and applicant category."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Prepare for the Entrance Exam Study the topics and selection format stated in the official admission notice.",
-          "desc": "Prepare for the Entrance Exam Study the topics and selection format stated in the official admission notice."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Submit the Application Complete the university application and upload academic, identity and language documents.",
-          "desc": "Submit the Application Complete the university application and upload academic, identity and language documents."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Complete Pre-Enrolment If required, complete pre-enrolment through Universitaly and follow university instructions.",
-          "desc": "Complete Pre-Enrolment If required, complete pre-enrolment through Universitaly and follow university instructions."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Receive Admission Decision Follow instructions for acceptance, enrollment and fee payment.",
-          "desc": "Receive Admission Decision Follow instructions for acceptance, enrollment and fee payment."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Apply for a Student Visa Prepare documents and apply through the appropriate Italian embassy or consulate process.",
-          "desc": "Apply for a Student Visa Prepare documents and apply through the appropriate Italian embassy or consulate process."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Travel and Complete Enrollment After visa approval, travel as permitted, complete university enrollment and follow residence-permit instructions.",
-          "desc": "Travel and Complete Enrollment After visa approval, travel as permitted, complete university enrollment and follow residence-permit instructions."
-        }
-      ]
-    },
-    {
       "slot": "recognition",
       "eyebrow": "Degree Recognition & Accreditation",
       "title": "Nursing Licensing and Registration in Italy",

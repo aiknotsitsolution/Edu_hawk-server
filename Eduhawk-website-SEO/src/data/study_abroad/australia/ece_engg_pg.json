@@ -37,7 +37,7 @@
   },
   "overview": [
     "Electronic circuits, communication networks, signal processing, embedded systems, wireless technologies, and sophisticated electronic devices are the main topics of Australian postgraduate studies in electronics and communication engineering . These courses assist students in gaining the technical know-how needed for jobs in the automation, electronics, telecommunications, and technology sectors.",
-    "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey.."
+    "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey."
   ],
   "sections": [
     {
@@ -54,7 +54,7 @@
         {
           "t": "p",
           "items": [
-            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey.."
+            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey."
           ]
         }
       ]
@@ -75,8 +75,7 @@
           "items": [
             "Qualifications that are recognized globally",
             "Engineering projects and hands-on education",
-            "Availability of contemporary electronics and communication labs",
-            "exposure to digital and wireless communication tools",
+            "Availability of contemporary electronics and communication labs exposure to digital and wireless communication tools",
             "Possibilities for investigating innovation and research",
             "Career paths in embedded systems, telecommunications, and electronics"
           ]
@@ -90,13 +89,9 @@
         {
           "t": "ul",
           "items": [
-            "Electrical and Electronic Engineering Master's Program",
-            "Professional Engineering Master's",
-            "Master of Electronics and Master of Telecommunications Engineering",
-            "Communications Engineering Master's degree",
-            "Electrical Engineering Master's",
-            "Master of Engineering in Mechatronics",
-            "Engineering Science Master's"
+            "Electrical and Electronic Engineering Master's Program Professional Engineering Master's",
+            "Master of Electronics and Master of Telecommunications Engineering Communications Engineering Master's degree Electrical Engineering Master's",
+            "Master of Engineering in Mechatronics Engineering Science Master's"
           ]
         },
         {
@@ -178,10 +173,7 @@
         {
           "t": "ul",
           "items": [
-            "an accredited bachelor's degree in electrical engineering, electronics and communication engineering, or a similar field.",
-            "grades that satisfy the basic standards set by the university.",
-            "required courses that are pertinent, if applicable.",
-            "proof of English language ability, unless there is an exception.",
+            "an accredited bachelor's degree in electrical engineering, electronics and communication engineering, or a similar field. grades that satisfy the basic standards set by the university. required courses that are pertinent, if applicable. proof of English language ability, unless there is an exception.",
             "Extra credentials or experience for particular programs."
           ]
         },
@@ -201,10 +193,7 @@
         {
           "t": "ul",
           "items": [
-            "IELTS Academic",
-            "TOEFL iBT",
-            "PTE Academic",
-            "and other authorized tests may be accepted by universities."
+            "IELTS Academic TOEFL iBT PTE Academic and other authorized tests may be accepted by universities."
           ]
         },
         {
@@ -272,15 +261,7 @@
         {
           "t": "ul",
           "items": [
-            "High-Tech Electronic Circuits",
-            "Processing of Digital Signals",
-            "Systems for Communication",
-            "Wireless Networking",
-            "Designing Digital Systems",
-            "Systems Embedded",
-            "Systems of Computers",
-            "Controllers and Microprocessors",
-            "Systems and Signal Analysis",
+            "High-Tech Electronic Circuits Processing of Digital Signals Systems for Communication Wireless Networking Designing Digital Systems Systems Embedded Systems of Computers Controllers and Microprocessors Systems and Signal Analysis",
             "Research in Engineering or Capstone Project"
           ]
         },
@@ -343,9 +324,7 @@
         {
           "t": "ul",
           "items": [
-            "Merit grants for overseas students",
-            "Scholarships for academic excellence",
-            "Faculty fellowships in engineering",
+            "Merit grants for overseas students Scholarships for academic excellence Faculty fellowships in engineering",
             "Reductions in university tuition costs",
             "Opportunities for qualifying outside funds",
             "Institutions and funding providers differ in terms of scholarship eligibility, award value, deadlines, and renewal requirements."
@@ -373,8 +352,7 @@
         {
           "t": "ul",
           "items": [
-            "Design Engineer for Electronics",
-            "Engineer of Communication Systems",
+            "Design Engineer for Electronics Engineer of Communication Systems",
             "Engineers for Telecommunications and Signal Processing",
             "RF engineers, network engineers, hardware design engineers, embedded systems engineers, Internet of Things systems engineers, electronics testing engineers, research and development engineers, and systems integration engineers"
           ]
@@ -384,67 +362,6 @@
           "items": [
             "Specialization, experience, practical skills, workplace criteria, and relevant professional standards all influence career options."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "scope",
-      "eyebrow": "Details",
-      "title": "ACCREDITATION FOR PROFESSIONS",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Select an appropriate pathway for electronics and communication engineering.",
-          "desc": "Select an appropriate pathway for electronics and communication engineering."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Verify prerequisite subjects and academic eligibility.",
-          "desc": "Verify prerequisite subjects and academic eligibility."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Make a shortlist of colleges and evaluate their programs, costs, and scholarships.",
-          "desc": "Make a shortlist of colleges and evaluate their programs, costs, and scholarships."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Prepare English-language results, passport information, certificates, and academic transcripts.",
-          "desc": "Prepare English-language results, passport information, certificates, and academic transcripts."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Send in the application via an authorized education agent or the university's official website.",
-          "desc": "Send in the application via an authorized education agent or the university's official website."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Examine the terms, tuition, and offer letter.",
-          "desc": "Examine the terms, tuition, and offer letter."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Finish the enrollment criteria and, if necessary, get the Confirmation of Enrollment (CoE).",
-          "desc": "Finish the enrollment criteria and, if necessary, get the Confirmation of Enrollment (CoE)."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Complete and send in the application for an Australian student visa.",
-          "desc": "Complete and send in the application for an Australian student visa."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Make travel, lodging, health insurance, and pre-departure plans.",
-          "desc": "Make travel, lodging, health insurance, and pre-departure plans."
         }
       ]
     },
@@ -461,8 +378,7 @@
             "Certificate of bachelor's degree or temporary certificate",
             "Academic records, grades, and, if necessary, the results of English language tests",
             "A current curriculum vitae or resume",
-            "If asked, a statement of purpose",
-            "recommendation letters, if necessary",
+            "If asked, a statement of purpose recommendation letters, if necessary",
             "Certificates of employment or internship, if appropriate, and scholarship documentation",
             "The university has sought more documents."
           ]
@@ -501,14 +417,10 @@
         {
           "t": "ul",
           "items": [
-            "Shortlisting courses and universities",
-            "Assessment of academic eligibility",
-            "Comparing curricula and specialization",
+            "Shortlisting courses and universities Assessment of academic eligibility Comparing curricula and specialization",
             "Advice on scholarships and tuition costs",
-            "Preparation of applications and documents",
-            "Guidance in offer letters",
-            "Advice for applying for a student visa",
-            "Planning before departure"
+            "Preparation of applications and documents Guidance in offer letters",
+            "Advice for applying for a student visa Planning before departure"
           ]
         }
       ]

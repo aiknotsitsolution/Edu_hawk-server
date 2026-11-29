@@ -152,7 +152,21 @@
       "eyebrow": "Top Spanish Universities",
       "title": "Universities for Computer Engineering in Spain",
       "lead": "Students interested in Computer Engineering Universities in Spain can check out the below universities for postgraduate degrees in computer engineering, computer science and related technical areas. These Universities in Spain for Computer Engineering offer engineering and technology education across different postgraduate fields.",
-      "groups": [],
+      "groups": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Who Can Study a Master's in Computer Engineering in Spain?",
+              "desc": "Indian students, in general, have the following requirements for a Master's in Computer Engineering in Spain:"
+            },
+            {
+              "title": "How to Access Computer Engineering in Spain",
+              "desc": "On the following basis students can be assessed for Computer Engineering Admission in Spain:"
+            }
+          ]
+        }
+      ],
       "unis": [
         {
           "name": "Granada University",
@@ -179,20 +193,6 @@
           "desc": "Polytechnic University of Catalonia is a leader in engineering and technology education. Explore postgraduate programs for students in computing, information technology, telecommunications and software systems. Official website: https://www.upm.es/estudios/masteres"
         }
       ]
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Who Can Study a Master's in Computer Engineering in Spain?",
-      "lead": "Indian students, in general, have the following requirements for a Master's in Computer Engineering in Spain:",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "How to Access Computer Engineering in Spain",
-      "lead": "On the following basis students can be assessed for Computer Engineering Admission in Spain:",
-      "groups": []
     },
     {
       "slot": "tuition",

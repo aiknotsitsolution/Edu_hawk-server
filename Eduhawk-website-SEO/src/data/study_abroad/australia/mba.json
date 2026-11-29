@@ -76,14 +76,7 @@
         {
           "t": "ul",
           "items": [
-            "Master's degree in Business Administration",
-            "MBA program full-time",
-            "MBA for executives",
-            "Flexible or Online MBA",
-            "International MBA",
-            "MBA with a focus",
-            "MBA in Technology Management",
-            "MBA in International Business"
+            "Master's degree in Business Administration MBA program full-time MBA for executives Flexible or Online MBA International MBA MBA with a focus MBA in Technology Management MBA in International Business"
           ]
         },
         {
@@ -245,9 +238,7 @@
         {
           "t": "ul",
           "items": [
-            "Academic IELTS",
-            "iBT for the TOEFL",
-            "Academic PTE",
+            "Academic IELTS iBT for the TOEFL Academic PTE",
             "Additional assessments that the university has authorized"
           ]
         },
@@ -306,20 +297,9 @@
         {
           "t": "ul",
           "items": [
-            "Organizational Behavior and Leadership",
-            "Strategy for Business",
-            "Management of Finances",
-            "Management of Marketing",
-            "Economics of Management",
-            "Taking Decision-Making Into Account",
-            "Supply Chain Management and Operations",
-            "Management of Human Resources",
-            "Analytics for Business",
-            "Entrepreneurship and Innovation",
-            "Business Ethics and Corporate Governance",
-            "Global Commerce",
-            "Communication and Negotiation",
-            "Making Strategic Decisions",
+            "Organizational Behavior and Leadership Strategy for Business Management of Finances Management of Marketing Economics of Management Taking Decision-Making Into Account",
+            "Supply Chain Management and Operations Management of Human Resources Analytics for Business Entrepreneurship and Innovation",
+            "Business Ethics and Corporate Governance Global Commerce Communication and Negotiation Making Strategic Decisions",
             "Capstone Project or Consulting Project",
             "Industry projects, business simulations, consultancy assignments, and chances to work on actual business problems are some of the programs."
           ]
@@ -346,14 +326,10 @@
         {
           "t": "ul",
           "items": [
-            "The cost of tuition",
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transportation",
+            "The cost of tuition Lodging and utilities Food and groceries Public transportation",
             "Health Coverage for International Students (OSHC)",
             "Study resources, software, and books",
-            "Costs associated with applying for a student visa",
-            "Emergency and personal costs",
+            "Costs associated with applying for a student visa Emergency and personal costs",
             "The cost of an MBA can differ significantly amongst business schools and universities. The cost of executive programs may differ from that of regular full-time MBA programs."
           ]
         },
@@ -391,11 +367,8 @@
         {
           "t": "ul",
           "items": [
-            "Merit-based scholarships at universities",
-            "Scholarships for international students",
-            "Awards for academic excellence",
-            "Scholarships unique to business schools",
-            "prizes for diversity or women in leadership, if available",
+            "Merit-based scholarships at universities Scholarships for international students Awards for academic excellence",
+            "Scholarships unique to business schools prizes for diversity or women in leadership, if available",
             "Support for professional growth or sponsorship by the employer",
             "Scholarships from outside sources for qualified candidates"
           ]
@@ -433,19 +406,11 @@
         {
           "t": "ul",
           "items": [
-            "Manager of Business Development",
-            "Manager of Operations",
-            "Manager of Projects",
-            "Consultant for Management",
-            "Strategy Manager or Strategy Analyst",
-            "Manager of Marketing",
-            "Manager of Products",
-            "Manager of Human Resources",
+            "Manager of Business Development Manager of Operations Manager of Projects Consultant for Management",
+            "Strategy Manager or Strategy Analyst Manager of Marketing Manager of Products Manager of Human Resources",
             "Manager of Business Finance or Financial Planning",
             "Manager of the Supply Chain",
-            "Manager of Accounts or Client Relations",
-            "Roles in General Management",
-            "Entrepreneur or Company Owner",
+            "Manager of Accounts or Client Relations Roles in General Management Entrepreneur or Company Owner",
             "Certain jobs call for specialized training, technical expertise, or a number of years of relevant experience. Not all MBA graduates are eligible for top management positions."
           ]
         },
@@ -458,85 +423,8 @@
         {
           "t": "ul",
           "items": [
-            "Financial services and banking",
-            "Professional services and consulting",
-            "Technology for information",
-            "Management of healthcare",
-            "E-commerce and retail",
-            "Production",
-            "Supply chain and logistics",
-            "Communications",
-            "Learning",
-            "Tourism and hospitality",
-            "Entrepreneurship and startups"
+            "Financial services and banking Professional services and consulting Technology for information Management of healthcare E-commerce and retail Production Supply chain and logistics Communications Learning Tourism and hospitality Entrepreneurship and startups"
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Admission Procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Evaluation of the Profile",
-          "desc": "Examine your educational background, professional experience, English language skills, spending plan, and career objectives."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Shortlisting Universities",
-          "desc": "Examine MBA programs according to their curriculum, length, cost, location, admission requirements, and mode of delivery."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Verify Your Eligibility",
-          "desc": "Verify the necessary coursework, work experience, English language skills, and any GMAT/GRE prerequisites."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Prepare the Document",
-          "desc": "When necessary, prepare transcripts, degree certificates, passports, resumes, references, and application essays."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Submission of the Application",
-          "desc": "Apply via an approved method or the university's official application webpage."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Interview or Further Evaluation",
-          "desc": "Finish any written evaluation, interview, or additional application process that may be required."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Letter of Offer",
-          "desc": "Examine the terms of the offer, the tuition costs, the deposit, the deadlines, and the enrollment requirements."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Enrollment and Verification",
-          "desc": "Obtain the necessary enrollment paperwork and finish the necessary acceptance procedures."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Applying for a Student Visa",
-          "desc": "If applicable, prepare the necessary paperwork and submit an application for an Australian student visa (subclass 500)."
-        },
-        {
-          "t": "step",
-          "step": 10,
-          "title": "Getting Ready for Departure",
-          "desc": "Make travel, lodging, insurance, money, and orientation arrangements."
         }
       ]
     },
@@ -554,13 +442,10 @@
         {
           "t": "ul",
           "items": [
-            "A valid passport",
-            "Certificate of bachelor's degree",
-            "Marksheets and academic transcripts",
+            "A valid passport Certificate of bachelor's degree Marksheets and academic transcripts",
             "Current curriculum vitae or resume",
             "Work experience certificates or employment letters",
-            "Results of any appropriate English language tests",
-            "GMAT/GRE results, if necessary",
+            "Results of any appropriate English language tests GMAT/GRE results, if necessary",
             "Application essays or statements of purpose",
             "Letters of recommendation, if necessary",
             "Financial records in order to obtain a visa",
@@ -598,8 +483,7 @@
           "t": "ul",
           "items": [
             "Verification of Enrollment from a Qualified Educational Institution",
-            "Proof that satisfies the Genuine Student criterion",
-            "Evidence of financial capacity",
+            "Proof that satisfies the Genuine Student criterion Evidence of financial capacity",
             "Evidence in English, if applicable",
             "Health Coverage for International Students",
             "Requirements for character and health",

@@ -166,12 +166,10 @@
         {
           "t": "ul",
           "items": [
-            "Design of Medical Devices",
-            "Biomaterials and Biomechanics",
+            "Design of Medical Devices Biomaterials and Biomechanics",
             "Orthotics, prosthetics, rehabilitation engineering, and medical imaging.",
             "Biomedical Equipment",
-            "Robotics in Healthcare and Tissue Engineering",
-            "Engineering in Clinical"
+            "Robotics in Healthcare and Tissue Engineering Engineering in Clinical"
           ]
         },
         {
@@ -205,9 +203,7 @@
             "Obtaining a Class 12 diploma or a comparable credential.",
             "In general, mathematics is a crucial precondition for engineering.",
             "Physics, based on the program and university chosen.",
-            "Chemistry or biology, if necessary or advised.",
-            "academic standing that satisfies the requirements for admission to the institution.",
-            "proficiency in English, where necessary.",
+            "Chemistry or biology, if necessary or advised. academic standing that satisfies the requirements for admission to the institution. proficiency in English, where necessary.",
             "A current passport and the necessary paperwork for the application."
           ]
         }
@@ -319,14 +315,11 @@
         {
           "t": "ul",
           "items": [
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transportation",
+            "Lodging and utilities Food and groceries Public transportation",
             "Study guides, software, and books",
             "Project-related or laboratory costs, if applicable",
             "Health Coverage for International Students (OSHC)",
-            "Costs associated with applying for a visa",
-            "Emergency and personal costs"
+            "Costs associated with applying for a visa Emergency and personal costs"
           ]
         }
       ]
@@ -346,16 +339,13 @@
           "t": "ul",
           "items": [
             "Opportunities that could arise include:",
-            "Scholarships for international merit",
-            "Awards for academic excellence",
+            "Scholarships for international merit Awards for academic excellence",
             "Scholarships for international students tailored to a university",
             "Awards pertaining to engineering or faculty, when applicable",
             "Opportunities for qualified outside funding",
             "Academic achievement, nationality, the program chosen, intake, and application deadlines may all affect one's eligibility for a scholarship.",
             "Prior to applying, confirm:",
-            "Availability of scholarships for overseas students",
-            "Requirements for academic eligibility",
-            "Deadlines for applications",
+            "Availability of scholarships for overseas students Requirements for academic eligibility Deadlines for applications",
             "Documents that must be supported",
             "Conditions for academic advancement and renewal"
           ]
@@ -382,11 +372,8 @@
           "t": "ul",
           "items": [
             "Biomedical Engineer Graduate",
-            "Engineer for Medical Device Design",
-            "Engineer for Biomedical Systems",
-            "Graduate in clinical engineering, medical electronics, rehabilitation, biomedical testing, quality assurance, and validation",
-            "Biomedical Technology Research Assistant",
-            "Engineer for Product Development"
+            "Engineer for Medical Device Design Engineer for Biomedical Systems",
+            "Graduate in clinical engineering, medical electronics, rehabilitation, biomedical testing, quality assurance, and validation Biomedical Technology Research Assistant Engineer for Product Development"
           ]
         }
       ]
@@ -426,67 +413,6 @@
       ]
     },
     {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Indian Students Admission Procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Evaluation of Academic Profile",
-          "desc": "Examine your grades from Class 12, your background in science and math, your level of English, your budget, and your chosen study space."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Shortlisting courses and universities",
-          "desc": "Examine course designs, biomedical specializations, tuition costs, requirements for entrance, and accreditation."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Prepare the Document",
-          "desc": "Prepare academic credentials, passport information, the results of any necessary English tests, and any other supporting documentation."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Submission of the Application",
-          "desc": "Apply in accordance with the university's policies using the official application system or an authorized representative."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Letter of Offer",
-          "desc": "The university may make an unconditional or conditional offer to those who qualify. Examine each condition in detail."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Make an Acceptance Offer",
-          "desc": "Finish the necessary acceptance procedures and pay the tuition deposit or any additional fees the university specifies."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Enrollment Confirmation",
-          "desc": "Obtain the Confirmation of Enrollment (CoE) by fulfilling the provider's requirements."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Applying for a Student Visa",
-          "desc": "Submit the necessary supporting documentation along with your application for the relevant Australian student visa."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Getting Ready Before Departure",
-          "desc": "Before leaving, make travel, lodging, health insurance, and other practical arrangements. The university's evaluation and the relevant Australian Government regulations determine admissions and visa decisions."
-        }
-      ]
-    },
-    {
       "slot": "documents",
       "eyebrow": "Required Documents",
       "title": "Documents Needed",
@@ -501,13 +427,10 @@
           "t": "ul",
           "items": [
             "Marksheet and certificate for Class 10",
-            "Marksheet and certificate for class 12",
-            "A valid passport",
-            "Test results in English, if needed",
-            "Academic records and transcripts",
+            "Marksheet and certificate for class 12 A valid passport",
+            "Test results in English, if needed Academic records and transcripts",
             "If asked, a personal statement or additional documentation",
-            "When necessary, financial documentation and a letter of offer from the university",
-            "Verification of Enrollment",
+            "When necessary, financial documentation and a letter of offer from the university Verification of Enrollment",
             "Health of International Students Cover the evidence",
             "Application materials for a student visa",
             "Any further documentation that the university or other appropriate authorities seek",
@@ -569,13 +492,9 @@
           "items": [
             "Initial evaluation of academic profile",
             "University shortlisting and biomedical engineering courses",
-            "Guidelines for Indian Class 12 qualifying eligibility",
-            "Budgeting and tuition fees",
-            "Guidelines for application documents",
-            "assistance in the admission process for universities",
+            "Guidelines for Indian Class 12 qualifying eligibility Budgeting and tuition fees Guidelines for application documents assistance in the admission process for universities",
             "Offer letter with enrollment instructions",
-            "Guidance on student visa documentation",
-            "Planning prior to departure"
+            "Guidance on student visa documentation Planning prior to departure"
           ]
         }
       ]

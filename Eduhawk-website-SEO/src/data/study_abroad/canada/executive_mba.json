@@ -366,16 +366,9 @@
         {
           "t": "ul",
           "items": [
-            "Strategy and Executive Leadership",
-            "Corporate Strategy and Finance",
-            "Management of International Business",
-            "Innovation and Entrepreneurship",
-            "Digital Transformation and Technology",
-            "Customer strategy and marketing",
-            "Leadership in Operations and Supply Chains",
-            "Management of Healthcare",
-            "Organizational Development and Human Capital",
-            "Governance and Risk"
+            "Strategy and Executive Leadership Corporate Strategy and Finance Management of International Business Innovation and Entrepreneurship Digital Transformation and Technology Customer strategy and marketing",
+            "Leadership in Operations and Supply Chains Management of Healthcare",
+            "Organizational Development and Human Capital Governance and Risk"
           ]
         }
       ]
@@ -509,12 +502,8 @@
         {
           "t": "ul",
           "items": [
-            "Years of total job experience",
-            "Supervisory or management duties",
-            "The advancement of a career",
-            "Leadership of a team",
-            "Making business decisions",
-            "Achievements in the workplace",
+            "Years of total job experience Supervisory or management duties",
+            "The advancement of a career Leadership of a team Making business decisions Achievements in the workplace",
             "Experience in entrepreneurship or organizations"
           ]
         },
@@ -673,14 +662,6 @@
           "items": [
             "Program and Living Cost Indicators"
           ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Full program tuition for an executive MBA",
-            "CAD 40,000–150,000+"
-          ],
-          "rows": []
         },
         {
           "t": "p",

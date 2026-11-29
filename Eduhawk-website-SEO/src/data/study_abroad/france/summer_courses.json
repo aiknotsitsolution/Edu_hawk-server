@@ -119,12 +119,8 @@
         {
           "t": "ul",
           "items": [
-            "Language Classes for Beginners",
-            "French conversation course",
-            "French Grammar and Composition",
-            "French Language and Culture Immersion",
-            "French for Academic Purposes",
-            "Test Prep French"
+            "Language Classes for Beginners French conversation course French Grammar and Composition",
+            "French Language and Culture Immersion French for Academic Purposes Test Prep French"
           ]
         },
         {
@@ -148,14 +144,9 @@
         {
           "t": "ul",
           "items": [
-            "Management of Business",
-            "International Business",
-            "Entrepreneurial",
-            "Mktg Management",
-            "Internet Marketing- Accounting and Finance",
-            "Leadership and Management",
-            "Strategy & innovations- International Commerce",
-            "Brand Management in Luxury"
+            "Management of Business International Business Entrepreneurial Mktg Management",
+            "Internet Marketing- Accounting and Finance Leadership and Management",
+            "Strategy & innovations- International Commerce Brand Management in Luxury"
           ]
         },
         {
@@ -179,11 +170,7 @@
         {
           "t": "ul",
           "items": [
-            "AI",
-            "Computer Sciences",
-            "Green Engineering",
-            "Technology and Marine Science",
-            "Advanced Materials and Electronics"
+            "AI Computer Sciences Green Engineering Technology and Marine Science Advanced Materials and Electronics"
           ]
         },
         {
@@ -195,9 +182,7 @@
         {
           "t": "ul",
           "items": [
-            "Automation & Robotics",
-            "Data Science",
-            "Renewables"
+            "Automation & Robotics Data Science Renewables"
           ]
         },
         {
@@ -215,16 +200,7 @@
         {
           "t": "ul",
           "items": [
-            "Law of Nations",
-            "Private International Law",
-            "Community Law",
-            "Economics",
-            "Politics",
-            "Historical",
-            "Foreign relations",
-            "Studies in Europe",
-            "Derechos Humanos",
-            "World Governance"
+            "Law of Nations Private International Law Community Law Economics Politics Historical Foreign relations Studies in Europe Derechos Humanos World Governance"
           ]
         },
         {
@@ -248,14 +224,9 @@
         {
           "t": "ul",
           "items": [
-            "Arts & Design",
-            "Architectural",
-            "Performing Arts and Music",
+            "Arts & Design Architectural Performing Arts and Music",
             "History and Culture of France",
-            "Philosophy and Literature- Heritage and Museum Studies",
-            "Fashion and Creative Industries",
-            "Photography",
-            "Arts (Visual)",
+            "Philosophy and Literature- Heritage and Museum Studies Fashion and Creative Industries Photography Arts (Visual)",
             "Culture Studies"
           ]
         },
@@ -280,14 +251,7 @@
         {
           "t": "ul",
           "items": [
-            "Culinary Arts",
-            "Food & Beverage Management",
-            "Hotel Management- Tourism Management",
-            "Food & Beverage Management",
-            "La Cuisine Française",
-            "Culinary Heritage and Culture",
-            "Hospitality Management",
-            "Event Management"
+            "Culinary Arts Food & Beverage Management Hotel Management- Tourism Management Food & Beverage Management La Cuisine Française Culinary Heritage and Culture Hospitality Management Event Management"
           ]
         },
         {

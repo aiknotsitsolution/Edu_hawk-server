@@ -97,8 +97,7 @@
             "Possibilities for researching aviation and aerospace systems",
             "Availability of engineering labs and simulation facilities",
             "Opportunities for research in materials, propulsion, aerodynamics, and space technologies",
-            "Projects with an industry focus and technical education",
-            "exposure to the manufacturing, space, defense, and aviation industries",
+            "Projects with an industry focus and technical education exposure to the manufacturing, space, defense, and aviation industries",
             "Possibilities to investigate foreign professional paths, contingent on market conditions and individual eligibility"
           ]
         }
@@ -155,16 +154,10 @@
         {
           "t": "ul",
           "items": [
-            "Aerospace Engineering Master's degree",
-            "Aeronautical Engineering Master's degree",
-            "Engineering Master's degree",
-            "Professional Engineering Master's degree",
-            "Master of Science in Engineering",
-            "Mechanical Engineering Master's degree",
-            "Master of Space Engineering or similar programs with a space concentration",
-            "Advanced Manufacturing Master's degree",
-            "Master of Engineering in Mechatronics",
-            "Systems Engineering Master's degree"
+            "Aerospace Engineering Master's degree Aeronautical Engineering Master's degree Engineering Master's degree Professional Engineering Master's degree",
+            "Master of Science in Engineering Mechanical Engineering Master's degree",
+            "Master of Space Engineering or similar programs with a space concentration Advanced Manufacturing Master's degree",
+            "Master of Engineering in Mechatronics Systems Engineering Master's degree"
           ]
         },
         {
@@ -264,8 +257,7 @@
           "items": [
             "A valid bachelor's degree in mechanical engineering, aerospace engineering, aeronautical engineering, or another pertinent field",
             "Academic performance that is satisfactory",
-            "Essential concepts in engineering and mathematics",
-            "Proficiency in English",
+            "Essential concepts in engineering and mathematics Proficiency in English",
             "Degree certificates and academic records",
             "Additional documentation that the university requested"
           ]
@@ -304,9 +296,7 @@
         {
           "t": "ul",
           "items": [
-            "Academic IELTS",
-            "iBT for the TOEFL",
-            "Academic PTE",
+            "Academic IELTS iBT for the TOEFL Academic PTE",
             "While criteria vary by university and course, an IELTS Academic score of roughly 6.5 overall is a general reference for various postgraduate programs. There may also be minimum scores for different examinations or specific bands."
           ]
         },
@@ -363,14 +353,8 @@
           "t": "ul",
           "items": [
             "Advanced Aerodynamics",
-            "Materials and Structures for Aircraft",
-            "Mechanics of Flight",
-            "Propulsion in Aerospace",
-            "Fluid Dynamics Computation",
-            "Design and Performance of Aircraft",
-            "Systems of Control",
-            "Engineering for Aerospace Systems",
-            "Cutting-Edge Production",
+            "Materials and Structures for Aircraft Mechanics of Flight Propulsion in Aerospace Fluid Dynamics Computation",
+            "Design and Performance of Aircraft Systems of Control Engineering for Aerospace Systems Cutting-Edge Production",
             "Engineering Projects and Research Techniques",
             "Laboratory work, design projects, industry-based tasks, and research dissertations are all part of several curricula."
           ]
@@ -406,9 +390,7 @@
             "The cost of attending college",
             "Application fee for a student visa",
             "Health Coverage for International Students (OSHC)",
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transportation",
+            "Lodging and utilities Food and groceries Public transportation",
             "Study supplies and personal costs",
             "Travel and upfront settlement expenses",
             "Programs and institutions have different tuition costs. For the chosen course and intake, students should review the most recent international tuition charge schedule.",
@@ -437,8 +419,7 @@
         {
           "t": "ul",
           "items": [
-            "Scholarships for academic merit",
-            "Scholarships for international students",
+            "Scholarships for academic merit Scholarships for international students",
             "Engineering scholarships tailored to a certain faculty",
             "Scholarships for research degrees that qualify",
             "Opportunities that are financed by the government or unique to a nation, when available",
@@ -468,17 +449,8 @@
         {
           "t": "ul",
           "items": [
-            "Engineer for Aerospace",
-            "Engineer for aviation",
-            "Engineer for Aircraft Design",
-            "Engineer for Aerodynamics",
-            "Engineer for Structural Analysis",
-            "Engineer for Propulsion",
-            "Engineer for Flight Systems",
-            "Engineer for Systems",
-            "Engineer for Computational Fluid Dynamics",
-            "Engineer of Materials",
-            "Engineer for Manufacturing",
+            "Engineer for Aerospace Engineer for aviation Engineer for Aircraft Design Engineer for Aerodynamics Engineer for Structural Analysis Engineer for Propulsion Engineer for Flight Systems Engineer for Systems",
+            "Engineer for Computational Fluid Dynamics Engineer of Materials Engineer for Manufacturing",
             "Engineer for Research and Development"
           ]
         },
@@ -537,67 +509,6 @@
       ]
     },
     {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "ADMISSION PROCEDURE",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Evaluation of the Profile",
-          "desc": "Examine the student's engineering background, budget, professional goals, bachelor's degree, and academic performance."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Making a short list of courses",
-          "desc": "Find appropriate postgraduate engineering programs in mechanical, aeronautical, aerospace, or related fields."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Verification of Eligibility",
-          "desc": "Examine the course length, available specializations, English language proficiency criteria, and academic prerequisites."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Prepare the Document",
-          "desc": "Organize degree certificates, passport information, English test scores, academic transcripts, and supporting documentation."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Submission of the Application",
-          "desc": "Use the official application procedure of the university."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Proposal and Acceptance",
-          "desc": "Before accepting, go over the terms of the offer, the tuition costs, the deposit requirements, and the deadlines."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Enrollment Confirmation",
-          "desc": "If applicable, get the Confirmation of Enrollment (CoE) by completing the necessary acceptance and payment procedures."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Applying for a Student Visa",
-          "desc": "As required by the Australian government, prepare the visa application and accompanying documentation."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Getting Ready Before Departure",
-          "desc": "Make travel, lodging, insurance, and arrival plans."
-        }
-      ]
-    },
-    {
       "slot": "documents",
       "eyebrow": "Required Documents",
       "title": "REQUIRED DOCUMENTS",
@@ -612,8 +523,7 @@
           "t": "ul",
           "items": [
             "A valid passport",
-            "Certificate of bachelor's degree or temporary certificate",
-            "Marksheets and academic transcripts",
+            "Certificate of bachelor's degree or temporary certificate Marksheets and academic transcripts",
             "Updated resume or curriculum vitae",
             "If necessary, a statement of purpose",
             "Results of an English language test",
@@ -654,10 +564,8 @@
           "t": "ul",
           "items": [
             "Verification of Enrollment",
-            "Health Coverage for International Students",
-            "Capacity to pay",
-            "Evidence in English, when necessary",
-            "Requirement for genuine students",
+            "Health Coverage for International Students Capacity to pay",
+            "Evidence in English, when necessary Requirement for genuine students",
             "Requirements for character and health",
             "Application fees and identity papers",
             "Processing timelines, costs, and conditions for visas are subject to change. Always go to the official website of the Australian Department of Home Affairs."
@@ -693,13 +601,11 @@
           "items": [
             "Evaluation of academic eligibility and profile",
             "Shortlisting of courses in aerospace and associated engineering",
-            "Comparison of universities and specializations",
-            "Guidelines for application documents",
+            "Comparison of universities and specializations Guidelines for application documents",
             "Help with the application process",
             "Details about scholarships and tuition costs",
             "Advice on comprehending admission offers",
-            "Guidance on student visa documentation",
-            "Planning prior to departure",
+            "Guidance on student visa documentation Planning prior to departure",
             "The appropriate institutions and authorities continue to make decisions about course eligibility, admission, scholarships, and visas."
           ]
         }

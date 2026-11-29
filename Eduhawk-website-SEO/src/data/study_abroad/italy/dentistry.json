@@ -100,18 +100,8 @@
         {
           "t": "ul",
           "items": [
-            "Anatomy & Human Physiology",
-            "Biochemistry & Microbiology",
-            "Oral Biology and Oral Pathology",
-            "Dental Materials",
-            "Conservative Dental Practice",
-            "Root Canal Therapy",
-            "Periodontics",
-            "Orthodontics",
-            "Prosthodontics",
-            "Oral & Maxillofacial Surgery",
-            "Child Dentistry",
-            "Preventive Dentistry",
+            "Anatomy & Human Physiology Biochemistry & Microbiology",
+            "Oral Biology and Oral Pathology Dental Materials Conservative Dental Practice Root Canal Therapy Periodontics Orthodontics Prosthodontics Oral & Maxillofacial Surgery Child Dentistry Preventive Dentistry",
             "Clinical Dentistry and Patient Care"
           ]
         },
@@ -252,23 +242,6 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Type of University",
-            "Annual Tuition Fees (INR)"
-          ],
-          "rows": [
-            [
-              "State Universities",
-              "₹90,000 - ₹4,00,000"
-            ],
-            [
-              "Private Universities",
-              "₹6,00,000 - ₹20,00,000+"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "University fees at public universities may be subject to university regulations, income assessment, fee categories and applicable concessions.",
@@ -280,35 +253,6 @@
           "t": "h3",
           "items": [
             "Cost of Living"
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Cost",
-            "Monthly Cost (INR)"
-          ],
-          "rows": [
-            [
-              "Accommodations",
-              "₹30,000 - ₹60,000"
-            ],
-            [
-              "Food & Groceries",
-              "₹15,000 - ₹25,000"
-            ],
-            [
-              "Transport",
-              "₹3,000 - ₹8,000"
-            ],
-            [
-              "Personal expenditures",
-              "₹7,000 - ₹15,000"
-            ],
-            [
-              "Total Estimated",
-              "₹70,000 - ₹1,10,000"
-            ]
           ]
         },
         {
@@ -324,86 +268,10 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Cost",
-            "Estimated Price"
-          ],
-          "rows": [
-            [
-              "Public University Tuition - 6 Years",
-              "₹5.4 lakh - ₹24 lakh"
-            ],
-            [
-              "Living Expenses - 6 Years",
-              "₹50.40 Lakh - ₹79.20 Lakh"
-            ],
-            [
-              "Overall Estimated",
-              "₹55.80 lakh - ₹1.03 crore"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "These estimates do not include travel, visa charges, insurance, dental instruments, clinical materials and other additional expenses. Actual costs will vary depending on the university and city you choose."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Admission Process for Dentistry in Italy",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Select your University",
-          "desc": "Choose a university according to the language of instruction, tuition fees, location, admission requirements, and the number of seats available for international students."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Verify Eligibility",
-          "desc": "See the academic qualifications, subjects required, NEET requirements, language proficiency and entrance examination criteria."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Get ready for the Entrance Exam",
-          "desc": "Prepare for the relevant entrance exam or selection process depending on the university and academic year."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Apply",
-          "desc": "Complete the university application and submit your academic documents, ID documents and language certificates."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Finish Pre-Enrolment",
-          "desc": "International students might need to do pre-enrolment through the official Universitaly portal and follow the university's instructions."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Get Admission Confirmation",
-          "desc": "Upon meeting the admission requirements, the university sends students its admission decision and instructions on enrollment."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Apply for your Student Visa",
-          "desc": "Get the right documents together and apply for an Italian student visa at the relevant Italian embassy or consulate."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Go to Italy",
-          "desc": "Once they get the visa, students can travel to Italy, proceed with the university enrollment and follow the relevant residence permit procedures."
         }
       ]
     },
@@ -490,15 +358,7 @@
         {
           "t": "ul",
           "items": [
-            "General Dentist",
-            "Dental Surgeon",
-            "Specialist in Orthodontics",
-            "Endodontist",
-            "Specialist in Periodontics",
-            "Specialist in Prosthodontics",
-            "Pediatric Dentist",
-            "Dental Scientist",
-            "Dental Lecturer or Academic"
+            "General Dentist Dental Surgeon Specialist in Orthodontics Endodontist Specialist in Periodontics Specialist in Prosthodontics Pediatric Dentist Dental Scientist Dental Lecturer or Academic"
           ]
         },
         {
@@ -511,27 +371,6 @@
           "t": "h3",
           "items": [
             "Dentist Salary Estimates in Italy"
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Work Experience",
-            "Estimated yearly salary in INR"
-          ],
-          "rows": [
-            [
-              "Newly Qualified Dentist",
-              "₹25 lakh - ₹40 lakh"
-            ],
-            [
-              "Seasoned Dentist",
-              "₹40 lakh - ₹70 lakh"
-            ],
-            [
-              "Specialist / Senior Dental Practitioner",
-              "₹70 lakh - ₹1.20 crore+"
-            ]
           ]
         },
         {
@@ -556,12 +395,8 @@
         {
           "t": "ul",
           "items": [
-            "Private dental surgeries",
-            "Health centers and hospitals",
-            "Dental schools",
-            "Research institutes",
-            "Organizations for dental health care",
-            "Specialist post-graduate education"
+            "Private dental surgeries Health centers and hospitals Dental schools Research institutes",
+            "Organizations for dental health care Specialist post-graduate education"
           ]
         },
         {
@@ -594,9 +429,7 @@
           "items": [
             "Class 10 Marksheet and Certificate",
             "Class 12 Marksheet and Certificate",
-            "School Leaving Certificate, if any",
-            "NEET Scorecard, wherever applicable",
-            "Academic Records",
+            "School Leaving Certificate, if any NEET Scorecard, wherever applicable Academic Records",
             "Qualification Equivalence Documents (if required)"
           ]
         },
@@ -609,9 +442,7 @@
         {
           "t": "ul",
           "items": [
-            "Valid Passport",
-            "Passport-size Photographs",
-            "Birth Certificate (if needed)"
+            "Valid Passport Passport-size Photographs Birth Certificate (if needed)"
           ]
         },
         {
@@ -628,8 +459,7 @@
             "Certificate of English Language Proficiency",
             "Certificate of Italian Language (if necessary)",
             "Entrance Test Registration / Result",
-            "Letter of Admission to University",
-            "Pre-Enrolment Confirmation (if applicable)"
+            "Letter of Admission to University Pre-Enrolment Confirmation (if applicable)"
           ]
         },
         {
@@ -642,11 +472,8 @@
           "t": "ul",
           "items": [
             "Evidence of Financial Resources",
-            "Bank Statements or Sponsor Documents",
-            "Proof of Accommodation",
-            "Medical Insurance",
-            "Application Form for Student Visa",
-            "Documents for Visa Appointment",
+            "Bank Statements or Sponsor Documents Proof of Accommodation Medical Insurance",
+            "Application Form for Student Visa Documents for Visa Appointment",
             "Further documents requested by the Embassy or Consulate of Italy"
           ]
         },

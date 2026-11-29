@@ -108,17 +108,9 @@
         {
           "t": "ul",
           "items": [
-            "The Architecture of Computers",
-            "Design of Embedded Systems",
-            "Designing Digital Logic",
-            "Languages Used for Hardware Description",
-            "Microcontrollers and microprocessors",
-            "Systems of Computers",
-            "Operating Systems",
-            "Embedded System Programming",
-            "Integration of Hardware and Software",
-            "Networks of Computers",
-            "Methods of Research",
+            "The Architecture of Computers Design of Embedded Systems Designing Digital Logic",
+            "Languages Used for Hardware Description Microcontrollers and microprocessors Systems of Computers Operating Systems Embedded System Programming",
+            "Integration of Hardware and Software Networks of Computers Methods of Research",
             "A major engineering project or dissertation"
           ]
         },
@@ -151,14 +143,8 @@
           "items": [
             "The Architecture of Computer Systems",
             "Design of Very-Large-Scale Integration (VLSI)",
-            "Digital Systems",
-            "Programming for Embedded Systems",
-            "Software Development",
-            "Systems in Real Time",
-            "Electronic Communications",
-            "Integration of Hardware and Software",
-            "Design of Computer Systems",
-            "Work on Engineering Projects"
+            "Digital Systems Programming for Embedded Systems Software Development Systems in Real Time Electronic Communications",
+            "Integration of Hardware and Software Design of Computer Systems Work on Engineering Projects"
           ]
         },
         {
@@ -188,15 +174,8 @@
         {
           "t": "ul",
           "items": [
-            "Advanced Programming",
-            "Systems of Computers",
-            "The use of cloud computing",
-            "Cybersecurity",
-            "Artificial Intelligence",
-            "Software Development",
-            "Networks of Computers",
-            "The Engineering of Data",
-            "Machine Learning"
+            "Advanced Programming Systems of Computers",
+            "The use of cloud computing Cybersecurity Artificial Intelligence Software Development Networks of Computers The Engineering of Data Machine Learning"
           ]
         }
       ]
@@ -295,15 +274,8 @@
         {
           "t": "ul",
           "items": [
-            "Computer Science",
-            "Computer Science",
-            "Computer Systems Engineering",
-            "Communication and Electronics Engineering",
-            "Electrical and Electronic Technology",
-            "The field of electronics engineering",
-            "Engineering for Embedded Systems",
-            "Engineering for Mechatronics",
-            "Robotics Engineering",
+            "Computer Science Computer Science Computer Systems Engineering Communication and Electronics Engineering Electrical and Electronic Technology",
+            "The field of electronics engineering Engineering for Embedded Systems Engineering for Mechatronics Robotics Engineering",
             "Physics or a relevant technical field that the university has approved"
           ]
         },
@@ -326,9 +298,7 @@
         {
           "t": "ul",
           "items": [
-            "IELTS Academic",
-            "The TOEFL iBT",
-            "PTE Academic",
+            "IELTS Academic The TOEFL iBT PTE Academic",
             "Additional exams that the university accepts"
           ]
         }
@@ -477,13 +447,8 @@
         {
           "t": "ul",
           "items": [
-            "Accommodations and utilities",
-            "Food and groceries",
-            "Local transportation",
-            "Internet and mobile services",
-            "Books and study guides",
-            "A laptop and other technical devices",
-            "Personal costs",
+            "Accommodations and utilities Food and groceries Local transportation Internet and mobile services Books and study guides",
+            "A laptop and other technical devices Personal costs",
             "Extra materials for projects or labs, if needed"
           ]
         }
@@ -612,17 +577,8 @@
         {
           "t": "ul",
           "items": [
-            "A computer engineer",
-            "Engineer for Computer Systems",
-            "Engineer for Embedded Systems",
-            "Engineer for Hardware Design",
-            "Engineer for Firmware",
-            "Engineer for FPGA Design",
-            "Engineer in Electronics",
-            "Engineer for Systems Integration",
-            "A microprocessor or computer hardware engineer",
-            "Developer of Embedded Software",
-            "An analyst of systems",
+            "A computer engineer Engineer for Computer Systems Engineer for Embedded Systems Engineer for Hardware Design Engineer for Firmware Engineer for FPGA Design Engineer in Electronics Engineer for Systems Integration",
+            "A microprocessor or computer hardware engineer Developer of Embedded Software An analyst of systems",
             "A developer of software."
           ]
         },
@@ -672,17 +628,9 @@
           "t": "ul",
           "items": [
             "Hardware and electronics for computers",
-            "Development of semiconductors and microelectronics",
-            "Telecommunications",
-            "Smart gadgets and embedded systems",
-            "Automotive electronics",
-            "Engineering and aerospace",
-            "Robotics and industrial automation",
-            "Healthcare technologies and medical gadgets",
-            "Electronics for consumers",
-            "Manufacturing",
-            "Infrastructure for computing",
-            "Exploration and advancement"
+            "Development of semiconductors and microelectronics Telecommunications",
+            "Smart gadgets and embedded systems Automotive electronics Engineering and aerospace Robotics and industrial automation",
+            "Healthcare technologies and medical gadgets Electronics for consumers Manufacturing Infrastructure for computing Exploration and advancement"
           ]
         }
       ]
@@ -707,11 +655,8 @@
           "t": "ul",
           "items": [
             "A valid passport",
-            "A provisional or bachelor's degree certificate",
-            "Official transcripts from universities",
-            "The results of any necessary English language tests",
-            "A purpose statement",
-            "Scholarly references",
+            "A provisional or bachelor's degree certificate Official transcripts from universities",
+            "The results of any necessary English language tests A purpose statement Scholarly references",
             "When asked, a curriculum vitae or resume",
             "Details about pertinent technical projects or prior work experience",
             "When necessary, official translations of non-English documents",

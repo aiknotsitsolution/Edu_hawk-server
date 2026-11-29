@@ -52,8 +52,7 @@
         {
           "t": "p",
           "items": [
-            "### Bachelor's Degree Eligibility",
-            "Applicants generally need to:"
+            "### Bachelor's Degree Eligibility Applicants generally need to:"
           ]
         },
         {
@@ -69,8 +68,7 @@
         {
           "t": "p",
           "items": [
-            "### Master's Degree Eligibility",
-            "Applicants generally need to:"
+            "### Master's Degree Eligibility Applicants generally need to:"
           ]
         },
         {
@@ -115,53 +113,6 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "University and programme",
-            "Duration",
-            "Total tuition (SEK)",
-            "Approximate tuition (INR)"
-          ],
-          "rows": [
-            [
-              "",
-              "",
-              "",
-              ""
-            ],
-            [
-              "University of Gothenburg – BSc Business and Economics",
-              "3 years",
-              "SEK 291,000",
-              "₹27.65 lakh"
-            ],
-            [
-              "Stockholm School of Economics – Bachelor's in Business and Economics",
-              "3 years",
-              "SEK 360,000",
-              "₹34.20 lakh"
-            ],
-            [
-              "Uppsala University – Master's in Business and Management",
-              "2 years",
-              "SEK 228,000",
-              "₹21.66 lakh"
-            ],
-            [
-              "Linköping University – Master's in Business Administration",
-              "2 years",
-              "SEK 214,800",
-              "₹20.41 lakh"
-            ],
-            [
-              "Dalarna University – Master's in Business Studies with International Focus",
-              "1 year",
-              "SEK 96,000",
-              "₹9.12 lakh"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "Tuition fees are based on the selected programme figures provided and should be reconfirmed with the respective universities for the intended intake.",
@@ -170,98 +121,11 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Expense",
-            "Monthly cost (SEK)",
-            "Approximate monthly cost (INR)"
-          ],
-          "rows": [
-            [
-              "",
-              "",
-              ""
-            ],
-            [
-              "Accommodation",
-              "4,000–7,000",
-              "₹38,000–₹66,500"
-            ],
-            [
-              "Food and groceries",
-              "2,000–3,000",
-              "₹19,000–₹28,500"
-            ],
-            [
-              "Local transport",
-              "600–1,000",
-              "₹5,700–₹9,500"
-            ],
-            [
-              "Personal and study expenses",
-              "1,400–3,000",
-              "₹13,300–₹28,500"
-            ],
-            [
-              "Estimated total",
-              "10,000–14,000",
-              "₹95,000–₹1.33 lakh"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "These figures are planning estimates. Actual living expenses vary according to the city, accommodation type and lifestyle.",
             "### Estimated Total Cost: Tuition and Living Expenses",
             "The following estimates combine the selected tuition fees with indicative living costs for the complete programme duration."
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Study pathway",
-            "Tuition fee (SEK)",
-            "Estimated total including living expenses (SEK)",
-            "Approximate total (INR)"
-          ],
-          "rows": [
-            [
-              "",
-              "",
-              "",
-              ""
-            ],
-            [
-              "3-year bachelor's – Gothenburg",
-              "291,000",
-              "651,000–795,000",
-              "₹61.85–₹75.53 lakh"
-            ],
-            [
-              "3-year bachelor's – Stockholm School of Economics",
-              "360,000",
-              "720,000–864,000",
-              "₹68.40–₹82.08 lakh"
-            ],
-            [
-              "2-year master's – Uppsala",
-              "228,000",
-              "468,000–564,000",
-              "₹44.46–₹53.58 lakh"
-            ],
-            [
-              "2-year master's – Linköping",
-              "214,800",
-              "454,800–550,800",
-              "₹43.21–₹52.33 lakh"
-            ],
-            [
-              "1-year master's – Dalarna",
-              "96,000",
-              "216,000–264,000",
-              "₹20.52–₹25.08 lakh"
-            ]
           ]
         },
         {
@@ -290,13 +154,7 @@
         {
           "t": "list",
           "items": [
-            "Business Administration",
-            "International Business",
-            "Business and Management",
-            "Marketing",
-            "Accounting and Finance",
-            "Entrepreneurship and Innovation",
-            "Strategic Management and Organisation"
+            "Business Administration International Business Business and Management Marketing Accounting and Finance Entrepreneurship and Innovation Strategic Management and Organisation"
           ]
         },
         {
@@ -306,51 +164,6 @@
             "Developing practical skills in communication, teamwork, financial analysis and problem-solving can support future career development.",
             "## 9\\. Job Opportunities After Business Studies in Sweden",
             "Graduates can explore different career opportunities depending on their qualifications, specialisation, experience, language skills and employer requirements."
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Career option",
-            "Typical responsibilities"
-          ],
-          "rows": [
-            [
-              "",
-              ""
-            ],
-            [
-              "Business Analyst",
-              "Analysing business data and evaluating organisational performance."
-            ],
-            [
-              "Marketing Manager",
-              "Researching customer behaviour and planning marketing campaigns."
-            ],
-            [
-              "Business Development Executive",
-              "Supporting business growth, sales and partnerships."
-            ],
-            [
-              "Project Coordinator",
-              "Coordinating project activities, tasks and schedules."
-            ],
-            [
-              "Management Consultant",
-              "Helping organisations improve business strategies and operations."
-            ],
-            [
-              "Human Resources Coordinator",
-              "Supporting recruitment and employee-related processes."
-            ],
-            [
-              "Operations Analyst",
-              "Analysing workflows and improving operational efficiency."
-            ],
-            [
-              "Business Owner",
-              "Establishing, managing and developing a business."
-            ]
           ]
         },
         {

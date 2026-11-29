@@ -115,12 +115,9 @@
           "items": [
             "The field of mechanical engineering",
             "The field of civil and structural engineering",
-            "The field of electrical and electronic engineering",
-            "Chemical Engineering",
-            "The field of aerospace engineering",
-            "Automotive Engineering",
-            "The field of biomedical engineering",
-            "Automation and Robotics",
+            "The field of electrical and electronic engineering Chemical Engineering",
+            "The field of aerospace engineering Automotive Engineering",
+            "The field of biomedical engineering Automation and Robotics",
             "The engineering of renewable energy",
             "The field of materials engineering",
             "The field of manufacturing engineering",
@@ -186,18 +183,9 @@
         {
           "t": "ul",
           "items": [
-            "Artificial Intelligence in Engineering",
-            "Innovative Manufacturing",
-            "Sustainable Engineering",
-            "Intelligent Infrastructure",
-            "The Technology of Electric Vehicles",
-            "Systems of Energy",
-            "Autonomous Systems and Robotics",
-            "The field of digital engineering",
-            "Advanced Materials",
-            "Simulation of Engineering",
-            "Electronic and Semiconductor Systems",
-            "Technologies for Carbon Reduction"
+            "Artificial Intelligence in Engineering Innovative Manufacturing Sustainable Engineering Intelligent Infrastructure",
+            "The Technology of Electric Vehicles Systems of Energy Autonomous Systems and Robotics",
+            "The field of digital engineering Advanced Materials Simulation of Engineering Electronic and Semiconductor Systems Technologies for Carbon Reduction"
           ]
         }
       ]
@@ -264,9 +252,7 @@
         {
           "t": "ul",
           "items": [
-            "IELTS Academic",
-            "The TOEFL iBT",
-            "PTE Academic",
+            "IELTS Academic The TOEFL iBT PTE Academic",
             "Other English language assessments that the organization accepts"
           ]
         },

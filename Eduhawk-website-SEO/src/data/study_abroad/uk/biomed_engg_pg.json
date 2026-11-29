@@ -99,9 +99,7 @@
             "Biomedical Engineering Master of Science",
             "Master of Science in Medical Engineering",
             "Master of Science in Bioengineering",
-            "Master of Science in Imaging Medicine",
-            "Biomaterials Master of Science",
-            "Biomechanics Master of Science",
+            "Master of Science in Imaging Medicine Biomaterials Master of Science Biomechanics Master of Science",
             "Master of Science in Tissue Engineering",
             "Neural Engineering Master of Science",
             "Master of Science in Designing Medical Devices",
@@ -125,18 +123,12 @@
         {
           "t": "ul",
           "items": [
-            "Biomedical Equipment",
-            "Human Biomechanics",
-            "Image processing and medical imaging",
-            "Implant Design and Biomaterials",
-            "Regenerative medicine and tissue engineering",
-            "Signal Processing in Biomedicine",
-            "Design and Development of Medical Devices",
-            "Healthcare Computational Modeling",
-            "Engineering for Rehabilitation",
+            "Biomedical Equipment Human Biomechanics",
+            "Image processing and medical imaging Implant Design and Biomaterials",
+            "Regenerative medicine and tissue engineering Signal Processing in Biomedicine",
+            "Design and Development of Medical Devices Healthcare Computational Modeling Engineering for Rehabilitation",
             "The field of neural engineering",
-            "The field of clinical engineering",
-            "Evaluation of Healthcare Technology",
+            "The field of clinical engineering Evaluation of Healthcare Technology",
             "Methods of Research and Dissertation"
           ]
         }
@@ -279,22 +271,21 @@
             "Research proposals may be necessary for degrees in research.",
             "Interview | May be necessary for some classes or research jobs |"
           ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Requirements for English Language Proficiency",
+              "desc": "Universities in the UK have different English language requirements. On the official course page, applicants should review the minimum component scores, acceptable exams, necessary overall score, and any exemptions."
+            },
+            {
+              "title": "The cost of studying biomedical engineering in the United Kingdom",
+              "desc": "The university, program, city, and lifestyle of the student all affect the overall cost of postgraduate Biomedical Engineering in the UK. Tuition, housing, food, transportation, study materials, and personal expenses are all things that students should budget for."
+            }
+          ]
         }
       ]
-    },
-    {
-      "slot": "language",
-      "eyebrow": "Language Proficiency",
-      "title": "Requirements for English Language Proficiency",
-      "lead": "Universities in the UK have different English language requirements. On the official course page, applicants should review the minimum component scores, acceptable exams, necessary overall score, and any exemptions.",
-      "groups": []
-    },
-    {
-      "slot": "tuition",
-      "eyebrow": "Tuition & Living Costs",
-      "title": "The cost of studying biomedical engineering in the United Kingdom",
-      "lead": "The university, program, city, and lifestyle of the student all affect the overall cost of postgraduate Biomedical Engineering in the UK. Tuition, housing, food, transportation, study materials, and personal expenses are all things that students should budget for.",
-      "groups": []
     },
     {
       "slot": "tuition",
@@ -515,13 +506,7 @@
           "t": "ul",
           "items": [
             "Engineer in Biomedicine",
-            "Engineer for Medical Device Design",
-            "Clinical Engineer",
-            "Engineer for Biomedical Research",
-            "Engineer for Medical Imaging",
-            "Engineer in Biomechanics",
-            "Engineer for Biomaterials",
-            "Engineer for Rehabilitation",
+            "Engineer for Medical Device Design Clinical Engineer Engineer for Biomedical Research Engineer for Medical Imaging Engineer in Biomechanics Engineer for Biomaterials Engineer for Rehabilitation",
             "Engineer for Quality and Regulation",
             "Engineer for Research and Development"
           ]

@@ -45,20 +45,6 @@
   ],
   "sections": [
     {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "A recognised bachelor’s degree certificate.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Academic transcripts and mark sheets.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "universities",
       "eyebrow": "Top Mauritian Universities",
       "title": "Top Universities to Consider in Mauritius",
@@ -100,55 +86,6 @@
       "groups": []
     },
     {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "A detailed CV or résumé, if requested.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "A statement of purpose or motivation letter, if required.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "English-language proficiency evidence, where applicable.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "A valid passport for international applicants.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Letters of recommendation, if requested.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "A research proposal for research-based programmes, where applicable.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Application form and payment confirmation.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "admission",
       "eyebrow": "Application Checklist",
       "title": "Additional documents required by the university.",
@@ -164,65 +101,10 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Expense",
-            "Estimated monthly cost in MUR",
-            "Approximate cost in INR"
-          ],
-          "rows": [
-            [
-              "Accommodation and utilities",
-              "7,000–12,000",
-              "₹13,300–₹22,800"
-            ],
-            [
-              "Food and groceries",
-              "4,000–6,000",
-              "₹7,600–₹11,400"
-            ],
-            [
-              "Transport",
-              "1,000–2,500",
-              "₹1,900–₹4,750"
-            ],
-            [
-              "Personal and study expenses",
-              "3,000–4,500",
-              "₹5,700–₹8,550"
-            ],
-            [
-              "Estimated total",
-              "15,000–25,000",
-              "₹28,500–₹47,500"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "These are indicative budgeting ranges, not a guaranteed breakdown of university costs. Your expenses will depend on housing, lifestyle and location.",
             "Estimated living expenses by duration"
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Duration",
-            "Cost in MUR",
-            "Approximate cost in INR"
-          ],
-          "rows": [
-            [
-              "1 year",
-              "180,000–300,000",
-              "₹3.42–₹5.70 lakh"
-            ],
-            [
-              "2 years",
-              "360,000–600,000",
-              "₹6.84–₹11.40 lakh"
-            ]
           ]
         },
         {
@@ -245,55 +127,6 @@
           ]
         }
       ]
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Compare available courses: Review the official programme descriptions, modules and degree titles.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Check eligibility: Confirm that your bachelor’s degree and academic results meet the admission requirements.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Verify tuition and duration: Ask about international fees, programme mode and additional charges.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Application Checklist",
-      "title": "Prepare your application: Collect transcripts, certificates, passport details and other required documents.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Submit the application: Apply through the university’s official admissions portal.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Receive and review the offer: Confirm the course details, fee-payment deadlines and conditions.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Arrange travel and accommodation: Plan your finances, insurance and housing.",
-      "lead": "",
-      "groups": []
     },
     {
       "slot": "visa",

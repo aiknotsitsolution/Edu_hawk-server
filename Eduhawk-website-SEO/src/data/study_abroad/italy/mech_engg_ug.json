@@ -144,18 +144,8 @@
         {
           "t": "ul",
           "items": [
-            "Engineering Mathematics",
-            "Mechanics and Physics",
-            "Computer Aided Design and Engineering Drawing",
-            "Science of materials",
-            "Thermo-dynamics",
-            "Fluid Mechanics",
-            "Technology of Manufacture",
-            "Design of Machine",
-            "Measurements on Mechanical Equipment",
-            "Production Systems",
-            "Systems of Energy",
-            "Fundamental Control Systems"
+            "Engineering Mathematics Mechanics and Physics",
+            "Computer Aided Design and Engineering Drawing Science of materials Thermo-dynamics Fluid Mechanics Technology of Manufacture Design of Machine Measurements on Mechanical Equipment Production Systems Systems of Energy Fundamental Control Systems"
           ]
         },
         {
@@ -284,15 +274,12 @@
           "t": "ul",
           "items": [
             "Class 10 certificate and mark sheet",
-            "Marksheet and certificate of Class 12",
-            "Secondary school graduation certificate",
-            "Valid passport",
+            "Marksheet and certificate of Class 12 Secondary school graduation certificate Valid passport",
             "Entrance examination score, if applicable",
             "Knowledge of the Italian or the English language, where required",
             "Official translations of academic documents, if requested",
             "Documents to verify the foreign qualification",
-            "Online application form is available",
-            "Application Fee, if applicable",
+            "Online application form is available Application Fee, if applicable",
             "Other forms or declarations as required by the university"
           ]
         },
@@ -311,10 +298,7 @@
         {
           "t": "ul",
           "items": [
-            "Mathematics",
-            "Logical reasoning",
-            "Basic science knowledge",
-            "Troubleshooting skills",
+            "Mathematics Logical reasoning Basic science knowledge Troubleshooting skills",
             "Other topics included in the official examination syllabus"
           ]
         },
@@ -616,67 +600,6 @@
           "items": [
             "As a student calculating Mechanical Engineering fees in Italy, you'll need to factor in tuition fees, accommodation, food, transport, insurance, travel, visa fees and study materials."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Get Admission in Bachelors in Mechanical Engineering in Italy",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Choose Your Engineering Path",
-          "desc": "Pick a specific area of concentration such as mechanical design, manufacturing, automotive technology, energy systems or something else."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Selecting Universities",
-          "desc": "Compare universities by course structure, language of instruction, campus location, tuition fees, and admission requirements."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Check for Academic Eligibility",
-          "desc": "Ensure that your qualification and Class 12 subjects meet the university's entry requirements."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Get ready for entrance exams",
-          "desc": "Find out what entrance exam your university accepts. Check syllabus, registration process, examination dates and selection rules."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Have your application documents ready",
-          "desc": "Collect your academic certificates, marksheets, passport and language proficiency documents wherever required."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Application to the University",
-          "desc": "Fill out the official application form and provide all the required documentation. Adhere to the procedures for university entrance examinations and selection. 7. Decision Regarding Admission The university will inform you of its decision after considering your application. When you receive an offer, please follow the university's instructions on how to accept and enroll."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Complete International Pre-Enrollment Form",
-          "desc": "Students requiring an Italian study visa will generally follow the pre-enrollment procedure through Universitaly. How this is done varies from university to university, and student to student."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Apply for a Student Visa",
-          "desc": "Send the required documents to the appropriate Italian diplomatic representation (embassy or consulate). \"Getting accepted into a university doesn't mean you'll get a visa."
-        },
-        {
-          "t": "step",
-          "step": 10,
-          "title": "Get Ready for Arrival",
-          "desc": "Arrange for accommodation, insurance, travel and other necessary requirements prior to your relocation to Italy. Application procedures and deadlines vary by university, program and academic year. Students are advised to check the latest official university admission notifications and visa guidelines. Edu-Hawk Worldwide helps the undergraduates to comprehend the admission process, compare the suitable universities and arrange their application documents."
         }
       ]
     },

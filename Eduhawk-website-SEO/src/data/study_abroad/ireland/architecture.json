@@ -94,11 +94,8 @@
         {
           "t": "ul",
           "items": [
-            "\\\\B.Arch.\\\\",
-            "\\\\B.Arch (Honours)\\\\",
-            "\\\\Architecture and Built Environment degrees\\\\",
-            "Architectural Technology",
-            "Interior Design",
+            "\\\\B.Arch.\\\\ \\\\B.Arch (Honours)\\\\",
+            "\\\\Architecture and Built Environment degrees\\\\ Architectural Technology Interior Design",
             "\\\\Built Environment and Sustainable Design programmes\\\\"
           ]
         },
@@ -133,10 +130,7 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Postgraduate courses in Architecture and designing\\\\",
-            "\\\\Architecture for Sustainability\\\\",
-            "\\\\City Design and Planning\\\\",
-            "\\\\Preservation of Buildings\\\\",
+            "\\\\Postgraduate courses in Architecture and designing\\\\ \\\\Architecture for Sustainability\\\\ \\\\City Design and Planning\\\\ \\\\Preservation of Buildings\\\\",
             "\\\\Environmental Design and Building Performance\\\\"
           ]
         },
@@ -161,9 +155,7 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Design of sustainable and green buildings\\\\",
-            "\\\\Urban Planning/Urban Design\\\\",
-            "Landscape architecture"
+            "\\\\Design of sustainable and green buildings\\\\ \\\\Urban Planning/Urban Design\\\\ Landscape architecture"
           ]
         },
         {
@@ -175,10 +167,7 @@
         {
           "t": "ul",
           "items": [
-            "Building information modeling (BIM) and digital architecture",
-            "\\\\Structure technology\\\\",
-            "\\\\Interior design\\\\",
-            "\\\\Sustainable building design\\\\"
+            "Building information modeling (BIM) and digital architecture \\\\Structure technology\\\\ \\\\Interior design\\\\ \\\\Sustainable building design\\\\"
           ]
         }
       ]
@@ -385,12 +374,8 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Housing and utilities\\\\",
-            "Groceries and food",
-            "\\\\Public transport",
-            "\\\\Computer & software\\\\",
-            "Materials for drawing and model making",
-            "\\\\Printing and portfolio creation"
+            "\\\\Housing and utilities\\\\ Groceries and food \\\\Public transport \\\\Computer & software\\\\",
+            "Materials for drawing and model making \\\\Printing and portfolio creation"
           ]
         },
         {
@@ -495,13 +480,7 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Architectural Designer\\\\",
-            "\\\\BIM Technician or Coordinator\\\\",
-            "\\\\Architectural Technician\\\\",
-            "\\\\Urban Design Assistant\\\\",
-            "Consultant on Sustainable Design",
-            "\\\\Coordinator of Building Design\\\\",
-            "\\\\Project Coordinator, Architecture\\\\",
+            "\\\\Architectural Designer\\\\ \\\\BIM Technician or Coordinator\\\\ \\\\Architectural Technician\\\\ \\\\Urban Design Assistant\\\\ Consultant on Sustainable Design \\\\Coordinator of Building Design\\\\ \\\\Project Coordinator, Architecture\\\\",
             "\\\\Conservation / Heritage Design Assistant\\\\"
           ]
         },

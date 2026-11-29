@@ -123,13 +123,7 @@
         {
           "t": "ul",
           "items": [
-            "Software Development and Programming",
-            "Data Structures and Algorithms",
-            "Mathematics and Combinatorics",
-            "Architecture of Computers",
-            "System functionality",
-            "Information Systems and Databases",
-            "Computer networking",
+            "Software Development and Programming Data Structures and Algorithms Mathematics and Combinatorics Architecture of Computers System functionality Information Systems and Databases Computer networking",
             "Web Design & Software Engineering"
           ]
         },
@@ -161,8 +155,7 @@
           "t": "ul",
           "items": [
             "Artificial Intelligence and Machine Learning",
-            "Big Data and Data Science",
-            "Software Engineering",
+            "Big Data and Data Science Software Engineering",
             "Information Security & Cyber Security"
           ]
         },
@@ -300,11 +293,7 @@
         {
           "t": "ul",
           "items": [
-            "Algorithms and Programming",
-            "Data Structures",
-            "Math and linear geometry",
-            "Databases and Operating Systems",
-            "Computer Networking and Architecture",
+            "Algorithms and Programming Data Structures Math and linear geometry Databases and Operating Systems Computer Networking and Architecture",
             "Other subjects related to the selected specialization"
           ]
         }
@@ -512,12 +501,8 @@
           "t": "ul",
           "items": [
             "Software Developer (Junior)",
-            "Web Developer",
-            "Software Developer",
-            "Junior Software Tester / QA Engineer",
-            "Support technician IT",
-            "Junior Database/Systems Technician",
-            "Associate Technical Support"
+            "Web Developer Software Developer",
+            "Junior Software Tester / QA Engineer Support technician IT Junior Database/Systems Technician Associate Technical Support"
           ]
         },
         {
@@ -542,14 +527,9 @@
           "t": "ul",
           "items": [
             "Software Engineering",
-            "Data Engineer / Data Scientist",
-            "AI/Machine Learning Engineer",
-            "Engineer for cybersecurity",
-            "Distributed Systems or Cloud Engineer",
-            "Computer Vision Engineer",
-            "Relevant experience as a Software or Systems Architect",
-            "Research and Development Engineer",
-            "PhD Researcher"
+            "Data Engineer / Data Scientist AI/Machine Learning Engineer Engineer for cybersecurity",
+            "Distributed Systems or Cloud Engineer Computer Vision Engineer",
+            "Relevant experience as a Software or Systems Architect Research and Development Engineer PhD Researcher"
           ]
         },
         {

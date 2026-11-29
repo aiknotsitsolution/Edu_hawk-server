@@ -45,20 +45,6 @@
   ],
   "sections": [
     {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Select the appropriate bachelor or MBA program.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Check eligibility, work experience requirements, tuition and deadlines.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "universities",
       "eyebrow": "Top Danish Universities",
       "title": "Top Universities to Consider in Denmark",
@@ -100,41 +86,6 @@
       "groups": []
     },
     {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Prepare academic transcripts and English language test scores.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Complete and submit the online application with any required essays or references.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Complete any required entrance-test or interview requirements.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Accept and receive the offer of admission.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "Make any required tuition deposit or fees.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "visa",
       "eyebrow": "Visa & Regulations",
       "title": "Apply for the applicable Danish student residence permit and arrange accommodation.",
@@ -153,16 +104,8 @@
         {
           "t": "list",
           "items": [
-            "Business Development & Marketing",
-            "Consulting Management",
-            "Brand Strategy \\+ Marketing",
-            "Business and Financial Analyzes",
-            "Supply Chain Management & Operations",
-            "Human Resources",
-            "Project and Program Management",
-            "Self-employment",
-            "General Management",
-            "International Business"
+            "Business Development & Marketing Consulting Management Brand Strategy \\+ Marketing Business and Financial Analyzes",
+            "Supply Chain Management & Operations Human Resources Project and Program Management Self-employment General Management International Business"
           ]
         },
         {
@@ -177,8 +120,7 @@
           "t": "list",
           "items": [
             "Passports",
-            "Mark sheets of Class 10th, Class 12th",
-            "Leaving School Certificate",
+            "Mark sheets of Class 10th, Class 12th Leaving School Certificate",
             "Results of English language tests (if required)",
             "Letter of motivation (if needed)"
           ]
@@ -193,11 +135,9 @@
           "t": "list",
           "items": [
             "Passport",
-            "Copy of bachelor degree diploma and transcripts",
-            "Updated Resume",
+            "Copy of bachelor degree diploma and transcripts Updated Resume",
             "Proof of relevant working experience",
-            "Results of an English language test if required",
-            "GMAT/GRE score if required",
+            "Results of an English language test if required GMAT/GRE score if required",
             "Recommendation letters and essays, if required"
           ]
         },
@@ -218,60 +158,6 @@
             "Some institutions offer scholarships or financial assistance to eligible candidates, but these vary in availability and eligibility. Please check the official program website before applying.",
             "Students interested in pursuing an MBA in Denmark can connect with Edu-Hawk Worldwide for guidance on choosing suitable programs, understanding admission requirements and planning their study-abroad journey."
           ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Keyword",
-            "Type",
-            "Usage"
-          ],
-          "rows": [
-            [
-              "",
-              "",
-              ""
-            ],
-            [
-              "MBA in Denmark",
-              "Primary",
-              "4"
-            ],
-            [
-              "Bachelor's in Business in Denmark",
-              "Secondary",
-              "2"
-            ],
-            [
-              "",
-              "",
-              ""
-            ],
-            [
-              "",
-              "",
-              ""
-            ],
-            [
-              "",
-              "",
-              ""
-            ],
-            [
-              "",
-              "",
-              ""
-            ],
-            [
-              "Edu-Hawk Worldwide",
-              "Brand",
-              "2"
-            ]
-          ]
-        },
-        {
-          "t": "p",
-          "items": []
         }
       ]
     }

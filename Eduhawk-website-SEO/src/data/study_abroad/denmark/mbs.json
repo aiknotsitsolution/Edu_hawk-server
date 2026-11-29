@@ -45,20 +45,6 @@
   ],
   "sections": [
     {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Please specify the exact degree and the university where you obtained it.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Check the academic and language requirements.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "universities",
       "eyebrow": "Top Danish Universities",
       "title": "Top Universities to Consider in Denmark",
@@ -100,34 +86,6 @@
       "groups": []
     },
     {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Put your papers in order.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "File the application on time.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Complete any interview or further assessment.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "Accept the offer and arrange to pay the tuition.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "admission",
       "eyebrow": "Application Process",
       "title": "Complete the relevant student residence permit procedure.",
@@ -145,14 +103,7 @@
         {
           "t": "list",
           "items": [
-            "Management Consultant",
-            "Business Analyst 100%",
-            "Marketing Manager",
-            "Business Development Manager",
-            "Finance Analyst",
-            "Operations Manager",
-            "Human Resource Specialist",
-            "International Business Executive"
+            "Management Consultant Business Analyst 100% Marketing Manager Business Development Manager Finance Analyst Operations Manager Human Resource Specialist International Business Executive"
           ]
         },
         {
@@ -165,11 +116,7 @@
         {
           "t": "list",
           "items": [
-            "A valid passport",
-            "Bachelor’s Degree Certificate",
-            "Academic transcripts",
-            "CV/Resume",
-            "Letter of motivation",
+            "A valid passport Bachelor’s Degree Certificate Academic transcripts CV/Resume Letter of motivation",
             "English language test results, if applicable",
             "Letters of recommendation (if needed)",
             "Proof of work experience (if required)"

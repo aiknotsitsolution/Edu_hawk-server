@@ -109,18 +109,7 @@
         {
           "t": "ul",
           "items": [
-            "Mathematics for Engineering",
-            "Mechanical Engineering",
-            "Thermodynamics",
-            "Fluid Mechanics",
-            "Science of Materials",
-            "Designing Mechanical Systems",
-            "Manufacturing Procedures",
-            "Computer-Aided Design",
-            "Control and Dynamics",
-            "Analysis of Engineering",
-            "Product Creation",
-            "Engineering Design Initiatives"
+            "Mathematics for Engineering Mechanical Engineering Thermodynamics Fluid Mechanics Science of Materials Designing Mechanical Systems Manufacturing Procedures Computer-Aided Design Control and Dynamics Analysis of Engineering Product Creation Engineering Design Initiatives"
           ]
         }
       ]
@@ -232,9 +221,7 @@
         {
           "t": "ul",
           "items": [
-            "IELTS Academic",
-            "The TOEFL iBT",
-            "PTE Academic",
+            "IELTS Academic The TOEFL iBT PTE Academic",
             "Additional exams that the institution has approved"
           ]
         },
@@ -266,8 +253,7 @@
           "t": "ul",
           "items": [
             "Grades for Class 12",
-            "Preparing for physics and math",
-            "Equivalency of Indian qualifications",
+            "Preparing for physics and math Equivalency of Indian qualifications",
             "Any requirements for any other subjects",
             "Minimum grades for a particular course"
           ]
@@ -360,12 +346,7 @@
         {
           "t": "ul",
           "items": [
-            "Accommodations and utilities",
-            "Food and groceries",
-            "Local transportation",
-            "Internet and mobile services",
-            "Books and study guides",
-            "Personal costs",
+            "Accommodations and utilities Food and groceries Local transportation Internet and mobile services Books and study guides Personal costs",
             "When appropriate, engineering project supplies or machinery"
           ]
         }
@@ -386,9 +367,7 @@
         {
           "t": "ul",
           "items": [
-            "Scholarships for international students at universities",
-            "Awards for academic merit",
-            "Scholarships for engineering faculty",
+            "Scholarships for international students at universities Awards for academic merit Scholarships for engineering faculty",
             "Funding opportunities particular to a country",
             "Scholarships from outside sources for qualified pupils"
           ]
@@ -457,13 +436,6 @@
           ]
         }
       ]
-    },
-    {
-      "slot": "scope",
-      "eyebrow": "Accreditation & Recognition",
-      "title": "Accreditation and Professional Recognition for Mechanical Engineering in the United Kingdom",
-      "lead": "",
-      "groups": []
     },
     {
       "slot": "programs",
@@ -561,12 +533,9 @@
           "items": [
             "A valid passport",
             "Class 10 grade report and certificate",
-            "Class 12 grade report and certificate",
-            "Academic records",
+            "Class 12 grade report and certificate Academic records",
             "The results of any necessary English language tests",
-            "The university application form or UCAS application details",
-            "Reactions to personal statements",
-            "A scholarly source",
+            "The university application form or UCAS application details Reactions to personal statements A scholarly source",
             "Any other paperwork that the university requests"
           ]
         },

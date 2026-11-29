@@ -231,14 +231,8 @@
         {
           "t": "ul",
           "items": [
-            "Medicine, MBBS, and Allied Health Sciences",
-            "Nursing and Midwifery",
-            "Pharmacy and Pharmaceutical Sciences",
-            "Physiotherapy and Occupational Therapy",
-            "Dentistry and Oral Health",
-            "Biological Sciences, Biotechnology, and Biochemistry",
-            "Psychology and Behavioral Sciences",
-            "Environmental Sciences and Ecology",
+            "Medicine, MBBS, and Allied Health Sciences Nursing and Midwifery Pharmacy and Pharmaceutical Sciences Physiotherapy and Occupational Therapy Dentistry and Oral Health",
+            "Biological Sciences, Biotechnology, and Biochemistry Psychology and Behavioral Sciences Environmental Sciences and Ecology",
             "Health-related Social Sciences, Economics, and Statistics"
           ]
         },
@@ -276,9 +270,7 @@
           "items": [
             "Prior educational background",
             "Grade-point average or academic grades",
-            "Professional background or pertinent themes",
-            "Proficiency in English",
-            "Work experience, if necessary",
+            "Professional background or pertinent themes Proficiency in English Work experience, if necessary",
             "Academic references and research proposals for research degrees"
           ]
         },
@@ -382,94 +374,12 @@
         },
         {
           "t": "h4",
-          "text": "Estimated Annual Tuition Fees"
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Program Level",
-            "Estimated Annual Tuition (AUD)",
-            "Standard Course Duration"
-          ],
-          "rows": [
-            [
-              "Bachelor of Public Health",
-              "AUD 34,000 – AUD 42,000 / year",
-              "3 Years Full-Time"
-            ],
-            [
-              "Bachelor of Health Science",
-              "AUD 34,000 – AUD 42,000 / year",
-              "3 Years Full-Time"
-            ],
-            [
-              "Master of Public Health (MPH)",
-              "AUD 36,000 – AUD 46,000 / year",
-              "1.5 – 2 Years Full-Time"
-            ],
-            [
-              "Master of Global Health / Health Management",
-              "AUD 36,000 – AUD 45,000 / year",
-              "1.5 – 2 Years Full-Time"
-            ],
-            [
-              "Graduate Diploma in Public Health",
-              "AUD 32,000 – AUD 40,000 / year",
-              "1 Year Full-Time"
-            ],
-            [
-              "PhD in Public Health & Epidemiology",
-              "AUD 34,000 – AUD 44,000 / year",
-              "3 – 4 Years Full-Time"
-            ]
-          ]
-        },
-        {
-          "t": "h4",
           "text": "Estimated Living and Educational Expenses"
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Expense Category",
-            "Estimated Cost (AUD)",
-            "Details & Notes"
-          ],
-          "rows": [
-            [
-              "Living & Accommodation",
-              "AUD 20,000 – AUD 29,710 / year",
-              "Rental accommodation, utilities, groceries, and daily transit"
-            ],
-            [
-              "Overseas Student Health Cover (OSHC)",
-              "AUD 600 – AUD 850 / year",
-              "Mandatory medical and hospital insurance for student visa holders"
-            ],
-            [
-              "Study Guides, Software & Books",
-              "AUD 600 – AUD 1,200 / year",
-              "Statistical software (SPSS/R/Stata), public health textbooks, and journals"
-            ],
-            [
-              "Fieldwork & Practicum Clearances",
-              "AUD 200 – AUD 450",
-              "Community health placement verification, police checks & WWC check"
-            ],
-            [
-              "Daily Transit, Internet & Mobile",
-              "AUD 2,000 – AUD 3,500 / year",
-              "Public transport concessions, broadband internet, and phone connectivity"
-            ]
-          ]
         },
         {
           "t": "pills",
           "items": [
-            "Lodging and utilities",
-            "Food and meals",
-            "Public transportation",
-            "Internet and mobile phone",
+            "Lodging and utilities Food and meals Public transportation Internet and mobile phone",
             "Study guides, software, and books",
             "Health Coverage for International Students (OSHC)",
             "Fieldwork & practicum clearances",
@@ -488,10 +398,8 @@
           "items": [
             "The following financial options are available to Indian students:",
             "Merit-based scholarships at universities",
-            "Tuition-fee scholarships for international students",
-            "Faculty-specific honors",
-            "Scholarships for research for qualified postgraduate candidates",
-            "scholarships provided by the government, when appropriate",
+            "Tuition-fee scholarships for international students Faculty-specific honors",
+            "Scholarships for research for qualified postgraduate candidates scholarships provided by the government, when appropriate",
             "Opportunities for outside funding and sponsorship"
           ]
         },
@@ -524,21 +432,12 @@
           "t": "ul",
           "items": [
             "Officer of Public Health",
-            "Coordinator of Public Health Projects",
-            "Officer of Health Promotion",
-            "Research Assistant in Epidemiology",
+            "Coordinator of Public Health Projects Officer of Health Promotion Research Assistant in Epidemiology",
             "Research Assistant in Public Health",
-            "Officer of the Global Health Program",
-            "Analyst of Health Policy",
-            "Evaluator of Health Programs",
-            "Coordinator of Community Health",
-            "Coordinator of Research Projects",
+            "Officer of the Global Health Program Analyst of Health Policy Evaluator of Health Programs Coordinator of Community Health Coordinator of Research Projects",
             "Data Analyst for Public Health",
             "Project Officer for Health Services",
-            "Roles in the Environmental Health Program",
-            "Coordinator of Clinical Research",
-            "Officer of Health Education",
-            "roles in academia or research following more studies"
+            "Roles in the Environmental Health Program Coordinator of Clinical Research Officer of Health Education roles in academia or research following more studies"
           ]
         },
         {
@@ -546,79 +445,6 @@
           "items": [
             "Certain specialized jobs, such as those of biostatistician and epidemiologist, could call for further education, sophisticated quantitative abilities, or research experience."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Admission process",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Select Your Study Route",
-          "desc": "Choose from an undergraduate degree, a master's degree in public health, a global health program, a graduate diploma, or a research credential."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Make a shortlist of colleges",
-          "desc": "Examine the course material, length, location, cost of tuition, manner of delivery, and available specializations."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Verify Your Eligibility",
-          "desc": "Examine prerequisites, pertinent credentials, academic requirements, and English-language standards."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Examine the Course Structure",
-          "desc": "Verify if the program calls for a capstone project, internship, fieldwork, research project, or placement."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Get Your Documents Ready",
-          "desc": "Gather degree certificates, passport information, academic transcripts, English-language test scores, and any other materials needed."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Send in Your Application",
-          "desc": "Apply on the official university website or, if appropriate, through an authorized representative."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Examine Your Offer",
-          "desc": "Examine the course name, campus, cost of tuition, length, date of admission, terms, and deadline for acceptance."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Look into Scholarships",
-          "desc": "Examine the requirements and due dates for any scholarships that the university or other financing organizations offer."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Set Up Finances and Medical Coverage",
-          "desc": "Make plans for living expenses, travel, tuition, and the necessary overseas student health insurance."
-        },
-        {
-          "t": "step",
-          "step": 10,
-          "title": "Submit a student visa application",
-          "desc": "Provide the necessary paperwork and adhere to the current Australian Department of Home Affairs procedure."
-        },
-        {
-          "t": "step",
-          "step": 11,
-          "title": "Get Ready to Leave",
-          "desc": "Make plans for lodging, transportation, enrollment, and any orientation or placement needs unique to the university."
         }
       ]
     },
@@ -641,8 +467,7 @@
             "Academic transcripts and a bachelor's degree certificate",
             "Documents from a master's degree, if applicable",
             "Results of English language tests",
-            "If necessary, a personal statement or a statement of purpose",
-            "Curriculum vitae, upon request",
+            "If necessary, a personal statement or a statement of purpose Curriculum vitae, upon request",
             "References from academic or professional sources, if necessary",
             "Proof of relevant job experience, if relevant",
             "Research proposal for specific research initiatives",
@@ -676,12 +501,9 @@
         {
           "t": "ul",
           "items": [
-            "Verification of Enrollment",
-            "Proof of financial capability",
-            "Requirement for genuine students",
+            "Verification of Enrollment Proof of financial capability Requirement for genuine students",
             "Health Coverage for International Students",
-            "Evidence in English, where appropriate",
-            "Character and identity documents",
+            "Evidence in English, where appropriate Character and identity documents",
             "Exams for health, if requested"
           ]
         },
@@ -772,15 +594,12 @@
         {
           "t": "ul",
           "items": [
-            "Recognizing undergraduate and graduate programs",
-            "Examining academic eligibility",
+            "Recognizing undergraduate and graduate programs Examining academic eligibility",
             "Making a short list of appropriate universities",
             "Comparing projected prices and course structures",
-            "Recognizing the English language requirements",
-            "Examining potential scholarships",
+            "Recognizing the English language requirements Examining potential scholarships",
             "Putting application materials in order",
-            "Giving advice on the paperwork for student visas",
-            "assisting with pre-departure planning",
+            "Giving advice on the paperwork for student visas assisting with pre-departure planning",
             "Decisions about employment, scholarships, university entrance, and visas are still made by the appropriate organizations and authorities."
           ]
         },

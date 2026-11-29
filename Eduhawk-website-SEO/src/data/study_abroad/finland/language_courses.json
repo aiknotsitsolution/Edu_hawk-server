@@ -45,20 +45,6 @@
   ],
   "sections": [
     {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Language Courses in Finland",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Finnish Language Courses in Finland",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "universities",
       "eyebrow": "Top Finnish Universities",
       "title": "Top Universities to Consider in Finland",
@@ -98,39 +84,6 @@
         }
       ],
       "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Language Courses in Finland for Indian Students",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Learn Finnish in Finland",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Finnish Language Classes for International Students",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Edu-Hawk Worldwide Study Abroad",
-      "lead": "",
-      "groups": [
-        {
-          "t": "p",
-          "items": []
-        }
-      ]
     }
   ],
   "faqs": [],

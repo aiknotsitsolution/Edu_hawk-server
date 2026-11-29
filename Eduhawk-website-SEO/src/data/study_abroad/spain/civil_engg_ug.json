@@ -121,13 +121,8 @@
         {
           "t": "ul",
           "items": [
-            "Mathematics and Engineering Physics",
-            "Structural Mechanics and Analysis",
-            "Construction Materials",
-            "Soil Mechanics & Geotechnical Engineering",
-            "Geomatics and Surveying",
-            "Fluid Mechanics & Hydraulics",
-            "Civil Engineering: Transportation",
+            "Mathematics and Engineering Physics Structural Mechanics and Analysis Construction Materials",
+            "Soil Mechanics & Geotechnical Engineering Geomatics and Surveying Fluid Mechanics & Hydraulics Civil Engineering: Transportation",
             "Steel and Reinforced Concrete constructions",
             "Computer Aided Design (CAD) & BIM",
             "Construction Planning & Project Management"
@@ -309,9 +304,7 @@
           "items": [
             "If the university and the degree are accredited in Spain.",
             "Whether the program is an official bachelor degree.",
-            "If the qualification gives access to the intended master's program.",
-            "if the degree qualifies graduates for a specific regulated engineering profession.",
-            "whether they need any additional professional recognition in the country where they want to work."
+            "If the qualification gives access to the intended master's program. if the degree qualifies graduates for a specific regulated engineering profession. whether they need any additional professional recognition in the country where they want to work."
           ]
         },
         {

@@ -42,12 +42,6 @@
   ],
   "sections": [
     {
-      "slot": "overview",
-      "eyebrow": "Course Scope",
-      "title": "OVERVIEW OF THE COURSE",
-      "groups": []
-    },
-    {
       "slot": "why-study",
       "eyebrow": "Key Benefits",
       "title": "WHY STUDY AUSTRALIAN COMPUTER ENGINEERING?",
@@ -58,8 +52,7 @@
             "Australian credentials with international recognition",
             "Learning and engineering initiatives with an industry focus",
             "Access to cutting-edge research facilities and computer labs",
-            "Possibilities for investigating new technology",
-            "exposure to professional and academic settings abroad",
+            "Possibilities for investigating new technology exposure to professional and academic settings abroad",
             "Possible job paths in the engineering and technology fields"
           ]
         },
@@ -80,9 +73,7 @@
           "items": [
             "Computer engineering master's degree",
             "Master of Professional Engineering with a pertinent focus",
-            "Electrical and Electronic Engineering Master's degree",
-            "Mechatronic Engineering Master's",
-            "Information Technology Master's degree",
+            "Electrical and Electronic Engineering Master's degree Mechatronic Engineering Master's Information Technology Master's degree",
             "Master of Cybersecurity Master of Computer Science",
             "Master's degree in robotics and intelligent systems"
           ]
@@ -207,10 +198,7 @@
           "t": "ul",
           "items": [
             "Depending on the curriculum, a recognized bachelor's degree in computer science, computer engineering, electrical engineering, electronics, or a similar field.",
-            "The university's basic academic requirements.",
-            "requirements in engineering, programming, or mathematics as needed.",
-            "proof of English language competency, unless there is an exception.",
-            "extra professional or academic prerequisites for some programs.",
+            "The university's basic academic requirements. requirements in engineering, programming, or mathematics as needed. proof of English language competency, unless there is an exception. extra professional or academic prerequisites for some programs.",
             "Depending on the standards of the university, students with varied academic backgrounds might be qualified for some information technology or conversion programs."
           ]
         },
@@ -296,16 +284,9 @@
         {
           "t": "ul",
           "items": [
-            "Advanced Architecture for Computers",
-            "Design of Embedded Systems",
-            "Engineering of Digital Systems",
-            "Networks of Computers",
-            "Systems of Operations",
-            "Integration of Hardware and Software",
-            "Signal processing and electronics",
-            "Project management and engineering design",
-            "Methods of Research",
-            "Research Project or Capstone"
+            "Advanced Architecture for Computers Design of Embedded Systems Engineering of Digital Systems Networks of Computers Systems of Operations",
+            "Integration of Hardware and Software Signal processing and electronics",
+            "Project management and engineering design Methods of Research Research Project or Capstone"
           ]
         }
       ]
@@ -355,8 +336,7 @@
         {
           "t": "ul",
           "items": [
-            "Merit grants for international students",
-            "Scholarships for academic achievement",
+            "Merit grants for international students Scholarships for academic achievement",
             "Engineering scholarships tailored to a certain faculty",
             "Tuition fee reductions at universities",
             "Opportunities for qualified outside funding"
@@ -396,15 +376,9 @@
         {
           "t": "ul",
           "items": [
-            "Engineer for Computer Systems",
-            "Engineer for Embedded Systems",
-            "Engineer for Hardware Design",
-            "Network Engineer; Systems Integration Engineer; Electronics Engineer; Robotics Engineer",
-            "Engineer for Firmware",
-            "Engineer for Cybersecurity",
-            "Engineer for Research and Development",
-            "Engineer for Computer Architecture",
-            "Engineer for Technical Projects"
+            "Engineer for Computer Systems Engineer for Embedded Systems Engineer for Hardware Design",
+            "Network Engineer; Systems Integration Engineer; Electronics Engineer; Robotics Engineer Engineer for Firmware Engineer for Cybersecurity",
+            "Engineer for Research and Development Engineer for Computer Architecture Engineer for Technical Projects"
           ]
         },
         {
@@ -441,67 +415,6 @@
       ]
     },
     {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "The admission procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Select an appropriate postgraduate program in computer engineering.",
-          "desc": "Select an appropriate postgraduate program in computer engineering."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Examine prerequisite courses and academic eligibility.",
-          "desc": "Examine prerequisite courses and academic eligibility."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Evaluate scholarships, tuition costs, course offerings, and universities.",
-          "desc": "Evaluate scholarships, tuition costs, course offerings, and universities."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Prepare results in English, passport information, certifications, and academic transcripts.",
-          "desc": "Prepare results in English, passport information, certifications, and academic transcripts."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Use an authorized education agent or the university's official portal to submit the application.",
-          "desc": "Use an authorized education agent or the university's official portal to submit the application."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Examine the terms, costs, acceptance deadlines, and offer letter.",
-          "desc": "Examine the terms, costs, acceptance deadlines, and offer letter."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Finish the necessary payment and enrollment procedures.",
-          "desc": "Finish the necessary payment and enrollment procedures."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Prepare the student visa application and, if necessary, obtain the Confirmation of Enrollment (CoE).",
-          "desc": "Prepare the student visa application and, if necessary, obtain the Confirmation of Enrollment (CoE)."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Make travel, lodging, health insurance, and arrival arrangements.",
-          "desc": "Make travel, lodging, health insurance, and arrival arrangements."
-        }
-      ]
-    },
-    {
       "slot": "documents",
       "eyebrow": "Required Documents",
       "title": "NEEDED DOCUMENTS",
@@ -518,8 +431,7 @@
             "A valid passport",
             "Certificates for Classes 10 and 12, upon request",
             "Certificate of bachelor's degree or temporary certificate",
-            "Marksheets and transcripts from the university; results of any necessary English language tests",
-            "updated curriculum vitae or resume",
+            "Marksheets and transcripts from the university; results of any necessary English language tests updated curriculum vitae or resume",
             "If asked, a personal statement or a statement of purpose",
             "Letters of recommendation, if necessary",
             "Certificates of employment or internship, if applicable; portfolio or project information, if requested",
@@ -550,13 +462,10 @@
         {
           "t": "ul",
           "items": [
-            "Verification of Enrollment",
-            "Requirement for genuine students",
-            "Capacity to pay",
+            "Verification of Enrollment Requirement for genuine students Capacity to pay",
             "Evidence in English, where appropriate",
             "Health Coverage for International Students",
-            "Requirements for character and health",
-            "Identity and supporting documentation",
+            "Requirements for character and health Identity and supporting documentation",
             "The requirements for a visa are subject to change."
           ]
         },
@@ -581,14 +490,10 @@
         {
           "t": "ul",
           "items": [
-            "Shortlisting for courses and universities",
-            "Evaluation of academic eligibility",
+            "Shortlisting for courses and universities Evaluation of academic eligibility",
             "Comparison of courses and specializations",
-            "Advice on tuition and scholarships",
-            "Preparing applications and documents",
-            "Guidance on offer letters",
-            "Advice on applying for a student visa",
-            "Planning prior to departure",
+            "Advice on tuition and scholarships Preparing applications and documents Guidance on offer letters",
+            "Advice on applying for a student visa Planning prior to departure",
             "Universities decide who gets admitted, and the Australian government decides who gets a visa."
           ]
         }

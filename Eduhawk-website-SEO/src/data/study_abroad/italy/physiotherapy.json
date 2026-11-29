@@ -90,53 +90,6 @@
         {
           "t": "h3",
           "items": [
-            "Bachelor’s Degree in Physiotherapy"
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Programme detail",
-            "Typical information"
-          ],
-          "rows": [
-            [
-              "Degree",
-              "Bachelor’s degree in Physiotherapy"
-            ],
-            [
-              "Italian title",
-              "Laurea in Fisioterapia"
-            ],
-            [
-              "Duration",
-              "3 years"
-            ],
-            [
-              "Academic credits",
-              "180 ECTS"
-            ],
-            [
-              "Study format",
-              "Full-time, in person"
-            ],
-            [
-              "Teaching language",
-              "Generally Italian"
-            ],
-            [
-              "Clinical training",
-              "Supervised placements and practical activities"
-            ],
-            [
-              "Admission",
-              "Limited places and a selection process"
-            ]
-          ]
-        },
-        {
-          "t": "h3",
-          "items": [
             "Subjects Covered"
           ]
         },
@@ -149,17 +102,8 @@
         {
           "t": "ul",
           "items": [
-            "Human anatomy",
-            "Physiology, Human",
-            "Biochemistry and biology",
-            "Physics and biomechanics",
-            "Kinesiology and the science of movement",
-            "Rehabilitation principles",
-            "Physiotherapy Musculoskeletal",
-            "Neurorehabilitation",
-            "Rehabilitation cardiorespiratory",
-            "CLINICAL EVALUATION AND PATHOLOGY",
-            "Therapeutic Exercises",
+            "Human anatomy Physiology, Human Biochemistry and biology Physics and biomechanics",
+            "Kinesiology and the science of movement Rehabilitation principles Physiotherapy Musculoskeletal Neurorehabilitation Rehabilitation cardiorespiratory CLINICAL EVALUATION AND PATHOLOGY Therapeutic Exercises",
             "Patient communication and medical ethics",
             "Supervised practice and clinical placements"
           ]
@@ -389,43 +333,6 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Annual tuition example",
-            "Approximate cost in INR"
-          ],
-          "rows": [
-            [
-              "€0",
-              "₹0"
-            ],
-            [
-              "€500",
-              "₹54,300"
-            ],
-            [
-              "€1,000",
-              "₹1,08,600"
-            ],
-            [
-              "€1,500",
-              "₹1,62,900"
-            ],
-            [
-              "€2,000",
-              "₹2,17,200"
-            ],
-            [
-              "€2,500",
-              "₹2,71,500"
-            ],
-            [
-              "€3,000",
-              "₹3,25,800"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "These amounts are examples for budgeting, not guaranteed tuition fees for every university. A fee exemption or a zero-tuition outcome is not automatic. Students should confirm the fee category and applicable conditions directly with the institution."
@@ -447,10 +354,8 @@
           "t": "ul",
           "items": [
             "Accommodation and utilities.",
-            "Groceries and food",
-            "Local transport",
-            "Administration costs and health insurance costs",
-            "Books & Study Material",
+            "Groceries and food Local transport",
+            "Administration costs and health insurance costs Books & Study Material",
             "Visa and residence fees, where applicable.",
             "Flights & Personal Costs"
           ]
@@ -575,16 +480,7 @@
         {
           "t": "ul",
           "items": [
-            "Hospital physiotherapy",
-            "Rehabilitation centres",
-            "Private physiotherapy clinics",
-            "Musculoskeletal rehabilitation",
-            "Sports rehabilitation",
-            "Neurological rehabilitation",
-            "Geriatric and elderly care",
-            "Paediatric rehabilitation",
-            "Community healthcare",
-            "Research and further education"
+            "Hospital physiotherapy Rehabilitation centres Private physiotherapy clinics Musculoskeletal rehabilitation Sports rehabilitation Neurological rehabilitation Geriatric and elderly care Paediatric rehabilitation Community healthcare Research and further education"
           ]
         },
         {

@@ -110,10 +110,7 @@
         {
           "t": "ul",
           "items": [
-            "Cell Biology",
-            "Molecular Bio",
-            "Genetics and Genomics",
-            "Biochemistry Microbiology",
+            "Cell Biology Molecular Bio Genetics and Genomics Biochemistry Microbiology",
             "The application of genetic engineering",
             "Immunology Bioinformatics Bioprocess Technology Laboratory Techniques and Research Methodologies"
           ]
@@ -173,12 +170,10 @@
         {
           "t": "ul",
           "items": [
-            "Master of Science in Biotechnology",
-            "Master's in Molecular Biotechnology",
+            "Master of Science in Biotechnology Master's in Molecular Biotechnology",
             "Master's degree in Medical Biotechnologies",
             "Master Program in Industrial Biotechnology",
-            "Master of Science in Pharmaceutical Biotechnology",
-            "Master of Applied Biotechnology",
+            "Master of Science in Pharmaceutical Biotechnology Master of Applied Biotechnology",
             "Master of Science in Bioinformatics",
             "Master's degree in molecular biology",
             "Molecular Biology and Genetic Engineering Master's degree in Genomics",
@@ -209,11 +204,9 @@
         {
           "t": "ul",
           "items": [
-            "Research Master in Biotechnology",
-            "PhD in Biotechnology",
+            "Research Master in Biotechnology PhD in Biotechnology",
             "Doctor of Philosophy in Molecular Biology",
-            "Ph.D. in Genomics and Genetics",
-            "PhD in Synthetic Biology",
+            "Ph.D. in Genomics and Genetics PhD in Synthetic Biology",
             "Doctor of Philosophy in Microbiology",
             "Doctor of Philosophy in Biomedical Sciences",
             "Doctor of Philosophy in Bioengineering",
@@ -445,35 +438,6 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Expense Category",
-            "Estimated Monthly Cost"
-          ],
-          "rows": [
-            [
-              "Accommodation / Lodging",
-              "£600 – £1,200"
-            ],
-            [
-              "Groceries and food",
-              "£180 – £300"
-            ],
-            [
-              "Local transportation",
-              "£60 – £160"
-            ],
-            [
-              "Internet and mobile",
-              "£20 – £50"
-            ],
-            [
-              "Study materials and personal expenses",
-              "£100 – £250"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "C. Extra Costs"
@@ -618,17 +582,8 @@
         {
           "t": "ul",
           "items": [
-            "Research Assistant in Biotechnology",
-            "A research scientist",
-            "A technician in molecular biology",
-            "Analyst for Quality Control",
-            "Associate in Quality Assurance",
-            "Associate in Bioprocessing",
-            "Associate in Pharmaceutical Research",
-            "Assistant for Clinical Research",
-            "Analyst in Bioinformatics",
-            "Assistant for Genomics Research",
-            "Associate in Regulatory Affairs",
+            "Research Assistant in Biotechnology A research scientist",
+            "A technician in molecular biology Analyst for Quality Control Associate in Quality Assurance Associate in Bioprocessing Associate in Pharmaceutical Research Assistant for Clinical Research Analyst in Bioinformatics Assistant for Genomics Research Associate in Regulatory Affairs",
             "Technical Sales or Application Expert",
             "A professional in academia or research"
           ]

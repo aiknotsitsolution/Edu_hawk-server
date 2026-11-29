@@ -50,12 +50,10 @@
           "t": "ul",
           "items": [
             "Structural and Civil Engineering",
-            "Electrical and Electronic Engineering Mechanical Engineering",
-            "Computer engineering and software",
+            "Electrical and Electronic Engineering Mechanical Engineering Computer engineering and software",
             "Robotics and Mechatronics Aerospace Engineering Chemical Engineering",
             "Environmental engineering, mining and petroleum engineering, biomedical engineering, and renewable energy engineering",
-            "Industrial and Manufacturing Engineering Telecommunications Engineering",
-            "Automation and Artificial Intelligence"
+            "Industrial and Manufacturing Engineering Telecommunications Engineering Automation and Artificial Intelligence"
           ]
         }
       ]
@@ -189,8 +187,7 @@
           "t": "ul",
           "items": [
             "Make a short list of colleges and courses.",
-            "Verify the qualifications for math and academics.",
-            "fulfilll the English language requirements.",
+            "Verify the qualifications for math and academics. fulfilll the English language requirements.",
             "Get your passport and academic paperwork ready.",
             "Send in your application to the university.",
             "Examine the tuition costs and the offer.",
@@ -212,10 +209,8 @@
           "items": [
             "A valid passport",
             "Marksheets for Classes 10 and 12",
-            "Transcripts of the bachelor's degree and, if relevant, the results of the English language exam",
-            "Curriculum vitae, if necessary",
-            "If necessary, a statement of purpose",
-            "Academic citations, if necessary",
+            "Transcripts of the bachelor's degree and, if relevant, the results of the English language exam Curriculum vitae, if necessary",
+            "If necessary, a statement of purpose Academic citations, if necessary",
             "Research proposal for degrees in related fields",
             "Financial records in order to obtain a visa",
             "Offer letter and enrollment confirmation",

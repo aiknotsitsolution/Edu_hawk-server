@@ -101,8 +101,7 @@
             "Master's degree in project management engineering",
             "Master of Science in Sustainable Infrastructure",
             "Master's degree in building information modeling",
-            "The \"Doctor of Philosophy in Civil Engineering",
-            "Master of Philosophy program"
+            "The \"Doctor of Philosophy in Civil Engineering Master of Philosophy program"
           ]
         },
         {
@@ -120,16 +119,12 @@
         {
           "t": "ul",
           "items": [
-            "Advanced Analysis and Design of Structures",
-            "Finite element analysis",
-            "Advanced Geotechnical Engineering",
-            "Project Management and Planning",
+            "Advanced Analysis and Design of Structures Finite element analysis Advanced Geotechnical Engineering Project Management and Planning",
             "The creation of environmentally friendly infrastructure",
             "Transportation systems and highway engineering",
             "Water resources and environmental engineering",
             "Building information modeling and digital construction",
-            "Engineering Economics and Risk Assessment",
-            "Research and Dissertation Methods"
+            "Engineering Economics and Risk Assessment Research and Dissertation Methods"
           ]
         }
       ]
@@ -243,12 +238,8 @@
             "Academic transcripts - Official transcripts and undergraduate grades",
             "Proficiency in English - When necessary, IELTS, TOEFL, PTE or a recognized substitute",
             "The purpose statement - explains course selection, academic background and job goals.",
-            "Recommendation letters - If necessary, one or more scholarly or professional references",
-            "Curriculum vitae",
-            "Frequently asked for research applications and pertinent courses",
-            "Experience in the workplace",
-            "A proposal for research",
-            "may be necessary for certain research-based programs or research degree",
+            "Recommendation letters - If necessary, one or more scholarly or professional references Curriculum vitae",
+            "Frequently asked for research applications and pertinent courses Experience in the workplace A proposal for research may be necessary for certain research-based programs or research degree",
             "The interview - may be necessary for specific research or specialized programs."
           ]
         },
@@ -267,22 +258,21 @@
           "items": [
             "Universities and even programs within the same university may have different necessary scores. For the pertinent intake, students should visit the official course page."
           ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "The cost of studying civil engineering in the United Kingdom",
+              "desc": "The length of the course, the location, the student's lifestyle, and the university all affect the price of postgraduate Civil Engineering in the UK. Budgeting for tuition fees, lodging, food, transportation, study materials, and personal expenses is important for international students."
+            },
+            {
+              "title": "The cost of tuition",
+              "desc": "The cost of international tuition for postgraduate Civil Engineering programs can differ significantly. For a one-year master's program, students can budget roughly £20,000–£40,000 or more as a general planning estimate. Leading colleges may charge more for some specialized courses."
+            }
+          ]
         }
       ]
-    },
-    {
-      "slot": "tuition",
-      "eyebrow": "Tuition & Living Costs",
-      "title": "The cost of studying civil engineering in the United Kingdom",
-      "lead": "The length of the course, the location, the student's lifestyle, and the university all affect the price of postgraduate Civil Engineering in the UK. Budgeting for tuition fees, lodging, food, transportation, study materials, and personal expenses is important for international students.",
-      "groups": []
-    },
-    {
-      "slot": "tuition",
-      "eyebrow": "Tuition & Living Costs",
-      "title": "The cost of tuition",
-      "lead": "The cost of international tuition for postgraduate Civil Engineering programs can differ significantly. For a one-year master's program, students can budget roughly £20,000–£40,000 or more as a general planning estimate. Leading colleges may charge more for some specialized courses.",
-      "groups": []
     },
     {
       "slot": "tuition",
@@ -458,16 +448,7 @@
         {
           "t": "ul",
           "items": [
-            "Civil Engineer",
-            "A structural engineer",
-            "Geotechnical Engineer",
-            "Transportation Engineer",
-            "Project Manager for Construction",
-            "Environmental Engineer",
-            "The BIM Engineer",
-            "Water Resources Engineer",
-            "Infrastructure Consultant",
-            "Consultant for Engineering Design"
+            "Civil Engineer A structural engineer Geotechnical Engineer Transportation Engineer Project Manager for Construction Environmental Engineer The BIM Engineer Water Resources Engineer Infrastructure Consultant Consultant for Engineering Design"
           ]
         },
         {
@@ -506,13 +487,9 @@
         {
           "t": "ul",
           "items": [
-            "Infrastructure and construction firms",
-            "Consultancies for engineering design",
-            "Transportation and railroad companies",
+            "Infrastructure and construction firms Consultancies for engineering design Transportation and railroad companies",
             "Water and environmental engineering firms",
-            "Building contractors and property developers",
-            "Local and governmental authorities",
-            "Utility and energy companies",
+            "Building contractors and property developers Local and governmental authorities Utility and energy companies",
             "Engineering consulting firms and project management"
           ]
         }

@@ -374,10 +374,7 @@
         {
           "t": "ul",
           "items": [
-            "Mathematics",
-            "Physics or scientific reasoning",
-            "Logic and problem-solving",
-            "Basic quantitative skills",
+            "Mathematics Physics or scientific reasoning Logic and problem-solving Basic quantitative skills",
             "Other topics specified in the official test syllabus"
           ]
         },
@@ -596,9 +593,7 @@
           "t": "ul",
           "items": [
             "University merit-based scholarships",
-            "Regional scholarships and student benefits",
-            "Tuition reductions or exemptions",
-            "Need-based assistance, where available",
+            "Regional scholarships and student benefits Tuition reductions or exemptions Need-based assistance, where available",
             "Other funding schemes for eligible international students"
           ]
         },
@@ -613,73 +608,6 @@
           "items": [
             "When calculating the cost of undergraduate engineering in Italy, students should consider tuition fees, accommodation, food, transport, insurance, visa fees, travel and study materials."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Admission Process for Undergraduate Engineering in Italy",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Choose your engineering specialisation. Decide whether you want to study mechanical, civil, electrical, electronics, computer, aerospace, chemical or another engineering field.",
-          "desc": "Choose your engineering specialisation. Decide whether you want to study mechanical, civil, electrical, electronics, computer, aerospace, chemical or another engineering field."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Shortlist universities. Compare courses, teaching language, location, fees and eligibility criteria.",
-          "desc": "Shortlist universities. Compare courses, teaching language, location, fees and eligibility criteria."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Check your academic eligibility. Confirm that your Class 12 qualification and school subjects meet the requirements for the selected programme.",
-          "desc": "Check your academic eligibility. Confirm that your Class 12 qualification and school subjects meet the requirements for the selected programme."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Check entrance tests. Review the official test requirements, syllabus, accepted alternatives and registration deadlines.",
-          "desc": "Check entrance tests. Review the official test requirements, syllabus, accepted alternatives and registration deadlines."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Prepare your documents. Organise school transcripts, certificates, passport and language-test evidence, as applicable.",
-          "desc": "Prepare your documents. Organise school transcripts, certificates, passport and language-test evidence, as applicable."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Submit your application. Apply through the university's official portal and complete the required tests or selection procedures.",
-          "desc": "Submit your application. Apply through the university's official portal and complete the required tests or selection procedures."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Receive the admission decision. Follow the university's instructions for acceptance, enrolment and tuition payments.",
-          "desc": "Receive the admission decision. Follow the university's instructions for acceptance, enrolment and tuition payments."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Complete international pre-enrolment, if required. Applicants who need a study visa generally follow the applicable procedure through Universitaly.",
-          "desc": "Complete international pre-enrolment, if required. Applicants who need a study visa generally follow the applicable procedure through Universitaly."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Apply for a student visa. Submit the required documents to the competent Italian diplomatic mission. University admission or pre-enrolment does not guarantee visa approval.",
-          "desc": "Apply for a student visa. Submit the required documents to the competent Italian diplomatic mission. University admission or pre-enrolment does not guarantee visa approval."
-        },
-        {
-          "t": "step",
-          "step": 10,
-          "title": "Prepare for arrival. Arrange accommodation, insurance and other practical requirements before travelling.",
-          "desc": "The exact process and deadlines depend on the institution, programme and academic year. Always follow the latest official university and visa instructions. Edu-Hawk Worldwide can help students understand the steps involved and prepare an organised application plan."
         }
       ]
     },
@@ -732,18 +660,8 @@
         {
           "t": "ul",
           "items": [
-            "Junior Mechanical Engineer",
-            "Graduate Civil Engineer",
-            "Electrical Engineering Trainee",
-            "Electronics Engineer",
-            "Junior Software or Computer Engineering Role",
-            "Production or Manufacturing Engineer",
-            "Quality Assurance Engineer",
-            "Automation and Robotics Trainee",
-            "CAD or Design Engineer",
-            "Technical Project Assistant",
-            "Energy Systems Assistant",
-            "Research or Laboratory Assistant"
+            "Junior Mechanical Engineer Graduate Civil Engineer Electrical Engineering Trainee Electronics Engineer",
+            "Junior Software or Computer Engineering Role Production or Manufacturing Engineer Quality Assurance Engineer Automation and Robotics Trainee CAD or Design Engineer Technical Project Assistant Energy Systems Assistant Research or Laboratory Assistant"
           ]
         },
         {
@@ -768,10 +686,8 @@
           "t": "ul",
           "items": [
             "Mathematics and analytical problem-solving",
-            "Computer-aided design and simulation skills, where relevant",
-            "Programming and computational skills",
-            "Laboratory and technical project experience",
-            "Communication and teamwork",
+            "Computer-aided design and simulation skills, where relevant Programming and computational skills",
+            "Laboratory and technical project experience Communication and teamwork",
             "Knowledge of engineering safety and quality standards",
             "Italian language proficiency for relevant local opportunities"
           ]

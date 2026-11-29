@@ -102,12 +102,8 @@
           "t": "ul",
           "items": [
             "Software development and programming",
-            "Computer architecture and digital logic",
-            "Embedded systems and microprocessors",
-            "Electronics and Instrumentation",
-            "Computer networks and operating systems",
-            "Signal Processing and Communications",
-            "Control engineering and robotics",
+            "Computer architecture and digital logic Embedded systems and microprocessors Electronics and Instrumentation",
+            "Computer networks and operating systems Signal Processing and Communications Control engineering and robotics",
             "Engineering Mathematics & Project Planning"
           ]
         }
@@ -197,12 +193,8 @@
         {
           "t": "ul",
           "items": [
-            "Accommodation and services",
-            "Groceries and food",
-            "Transport public",
-            "Study material, books, laptop",
-            "Immigration & Health Insurance Related Costs",
-            "personal expenses, contingency funds."
+            "Accommodation and services Groceries and food Transport public Study material, books, laptop",
+            "Immigration & Health Insurance Related Costs personal expenses, contingency funds."
           ]
         },
         {

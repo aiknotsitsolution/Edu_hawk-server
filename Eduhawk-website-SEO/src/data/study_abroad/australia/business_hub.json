@@ -76,12 +76,8 @@
           "t": "ul",
           "items": [
             "Master's degree in Business Management",
-            "Master's degree in Business Administration",
-            "Master of Management",
-            "Master of Project Management",
-            "Master of International Business",
-            "Master of Business and Management",
-            "Master of Global Business",
+            "Master's degree in Business Administration Master of Management Master of Project Management Master of International Business",
+            "Master of Business and Management Master of Global Business",
             "Master of Human Resource Management"
           ]
         }
@@ -110,8 +106,7 @@
             "Australian credentials with international recognition",
             "Case-based learning and industry-focused instruction",
             "Possibilities to develop communication and leadership abilities",
-            "International networking and multicultural classrooms",
-            "specializations in strategy, marketing, finance, and management",
+            "International networking and multicultural classrooms specializations in strategy, marketing, finance, and management",
             "Opportunities to investigate industrial projects or internships as they become available",
             "Career paths in government, nonprofit, private, and consultancy organizations"
           ]
@@ -125,7 +120,7 @@
         {
           "t": "p",
           "items": [
-            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey.."
+            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey."
           ]
         }
       ],
@@ -202,13 +197,8 @@
         {
           "t": "ul",
           "items": [
-            "Management of Strategy",
-            "Global Commerce",
-            "Management of Marketing",
-            "Management of Human Resources",
-            "Innovation and Entrepreneurship",
-            "Supply Chain and Operations Management Project Management",
-            "Analytics for Business",
+            "Management of Strategy Global Commerce Management of Marketing Management of Human Resources Innovation and Entrepreneurship",
+            "Supply Chain and Operations Management Project Management Analytics for Business",
             "Accounting and Finance Organizational Leadership",
             "Corporate Responsibility and Sustainability in Digital Business"
           ]
@@ -308,9 +298,7 @@
         {
           "t": "ul",
           "items": [
-            "TOEFL",
-            "iBT IELTS",
-            "Academic PTE Academic",
+            "TOEFL iBT IELTS Academic PTE Academic",
             "Additional exams that the particular university accepts"
           ]
         },
@@ -381,19 +369,8 @@
         {
           "t": "ul",
           "items": [
-            "Fundamentals of Management",
-            "Strategy for Business",
-            "Organizational Conduct",
-            "Decision-Making and Leadership",
-            "Management of Marketing",
-            "Management of Finances",
-            "Management of Human Resources",
-            "Economics of Business",
-            "Supply Chain Management and Operations",
-            "Research and Business Analytics",
-            "Entrepreneurship and Innovation",
-            "Global Commerce",
-            "Ethics and Corporate Governance",
+            "Fundamentals of Management Strategy for Business Organizational Conduct Decision-Making and Leadership Management of Marketing Management of Finances Management of Human Resources Economics of Business",
+            "Supply Chain Management and Operations Research and Business Analytics Entrepreneurship and Innovation Global Commerce Ethics and Corporate Governance",
             "Industry Based Project or Capstone Project"
           ]
         },
@@ -425,14 +402,10 @@
         {
           "t": "ul",
           "items": [
-            "The cost of tuition",
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transportation",
+            "The cost of tuition Lodging and utilities Food and groceries Public transportation",
             "Health Coverage for International Students (OSHC)",
             "Books, study guides, and tools",
-            "Applying for a visa and associated expenses",
-            "Emergency and personal costs"
+            "Applying for a visa and associated expenses Emergency and personal costs"
           ]
         },
         {
@@ -470,10 +443,8 @@
           "t": "ul",
           "items": [
             "Merit-based scholarships at universities",
-            "Grants for tuition fees for international students",
-            "Awards for academic excellence",
-            "Scholarships for faculty or courses",
-            "External scholarships, if available",
+            "Grants for tuition fees for international students Awards for academic excellence",
+            "Scholarships for faculty or courses External scholarships, if available",
             "Awards from the government are available to eligible candidates."
           ]
         },
@@ -511,13 +482,10 @@
         {
           "t": "ul",
           "items": [
-            "Analyst of Business",
-            "Consultant for Management",
+            "Analyst of Business Consultant for Management",
             "Manager or Executive in Business Development",
-            "Manager or Coordinator of Operations",
-            "Project Manager or Coordinator",
-            "Manager of Marketing, Human Resources, or Manager",
-            "Analyst of Strategy",
+            "Manager or Coordinator of Operations Project Manager or Coordinator",
+            "Manager of Marketing, Human Resources, or Manager Analyst of Strategy",
             "Account Manager, Supply Chain Coordinator, Customer Relations Manager, Entrepreneur, or Company Owner"
           ]
         },
@@ -542,16 +510,7 @@
         {
           "t": "ul",
           "items": [
-            "Financial services and banking",
-            "Professional services and consulting",
-            "E-commerce and retail",
-            "Technology for information",
-            "Administration of healthcare",
-            "Production",
-            "Supply chain and logistics",
-            "Learning",
-            "Tourism and hospitality",
-            "Entrepreneurship and startups"
+            "Financial services and banking Professional services and consulting E-commerce and retail Technology for information Administration of healthcare Production Supply chain and logistics Learning Tourism and hospitality Entrepreneurship and startups"
           ]
         },
         {
@@ -559,67 +518,6 @@
           "items": [
             "The candidate's credentials, real-world experience, communication abilities, employer demands, and the state of the labor market all play a role in employment."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Indian Students Admission Procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Evaluation of the Profile",
-          "desc": "Examine the student's bachelor's degree, academic standing, level of English proficiency, financial situation, and professional aspirations."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Choosing a Course",
-          "desc": "Examine pertinent management programs according to their curriculum, length, cost, location, prerequisites for admission, and career goals."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Verify Your Eligibility",
-          "desc": "Verify any extra qualifications, job experience requirements, English language proficiency requirements, and academic prerequisites."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Prepare the Document",
-          "desc": "Prepare your resume, supporting statements, passport, certifications, academic records, and any necessary English test results."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Applying to Universities",
-          "desc": "Use an approved application channel or the university's official portal to submit your application."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Letter of Offer",
-          "desc": "Examine the offer thoroughly, taking note of any deadlines, tuition deposits, academic prerequisites, and other details."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Confirmation and Fee Payment",
-          "desc": "To acquire the necessary enrollment paperwork, fulfilll the university's acceptance and payment requirements."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Applying for a Student Visa",
-          "desc": "Prepare and submit the application for a subclass 500 Australian student visa along with the necessary supporting documentation."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Getting Ready Before Departure",
-          "desc": "Prior to departure, make arrangements for lodging, transportation, insurance, financial planning, and orientation."
         }
       ]
     },
@@ -638,13 +536,11 @@
           "t": "ul",
           "items": [
             "A valid passport",
-            "Certificate of bachelor's degree or temporary certificate",
-            "Marksheets and academic transcripts",
+            "Certificate of bachelor's degree or temporary certificate Marksheets and academic transcripts",
             "Results of any appropriate English language tests",
             "Current curriculum vitae or resume",
             "If necessary, a personal statement or a statement of purpose",
-            "Letters of recommendation, if necessary",
-            "Work credentials, if applicable",
+            "Letters of recommendation, if necessary Work credentials, if applicable",
             "Financial records in order to obtain a visa",
             "When necessary for the visa application, Confirmation of Enrollment (CoE)",
             "Evidence of overseas student health coverage",
@@ -687,11 +583,9 @@
           "items": [
             "Verification of Enrollment from a Qualified Educational Institution",
             "Proof that satisfies the Genuine Student criterion",
-            "Evidence in English, if applicable",
-            "Evidence of financial capacity",
+            "Evidence in English, if applicable Evidence of financial capacity",
             "Health Coverage for International Students",
-            "Requirements for character and health",
-            "Identity and supporting documentation"
+            "Requirements for character and health Identity and supporting documentation"
           ]
         },
         {

@@ -283,10 +283,7 @@
         {
           "t": "pills",
           "items": [
-            "IELTS Academic",
-            "PTE Academic",
-            "TOEFL iBT",
-            "Other Officially Approved Exams"
+            "IELTS Academic PTE Academic TOEFL iBT Other Officially Approved Exams"
           ]
         },
         {
@@ -355,50 +352,6 @@
         },
         {
           "t": "h4",
-          "text": "Estimated Annual Tuition and Living Expenses"
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Cost Category",
-            "Estimated Cost (AUD)",
-            "Approximate Cost (INR)"
-          ],
-          "rows": [
-            [
-              "Annual International Tuition Fee",
-              "AUD 70,000 - AUD 100,000+",
-              "₹38,50,000 - ₹55,00,000+"
-            ],
-            [
-              "Accommodations & Utilities",
-              "AUD 14,000 - AUD 26,000 / year",
-              "₹7,70,000 - ₹14,30,000 / year"
-            ],
-            [
-              "Food & Groceries",
-              "AUD 5,000 - AUD 9,000 / year",
-              "₹2,75,000 - ₹4,95,000 / year"
-            ],
-            [
-              "Overseas Student Health Cover (OSHC)",
-              "AUD 600 - AUD 900 / year",
-              "₹33,000 - ₹49,500 / year"
-            ],
-            [
-              "Clinical Supplies, Tools & Textbooks",
-              "AUD 2,000 - AUD 5,000 / year",
-              "₹1,10,000 - ₹2,75,000 / year"
-            ],
-            [
-              "Total Estimated Annual Outlay",
-              "AUD 91,600 - AUD 140,900+",
-              "₹50,38,000 - ₹77,49,500+"
-            ]
-          ]
-        },
-        {
-          "t": "h4",
           "text": "Extra Living and Educational Costs"
         },
         {
@@ -410,13 +363,10 @@
         {
           "t": "ul",
           "items": [
-            "Accommodations and utilities",
-            "Food and groceries",
-            "Public transportation",
+            "Accommodations and utilities Food and groceries Public transportation",
             "Overseas Student Health Coverage (OSHC)",
             "Study guides and textbooks",
-            "Clinical supplies, clothing, and dental instruments",
-            "Health screenings and immunizations",
+            "Clinical supplies, clothing, and dental instruments Health screenings and immunizations",
             "Verifications and approvals for clinical placement",
             "Travel expenses and the application for a visa",
             "Funds for emergencies and personal expenses"

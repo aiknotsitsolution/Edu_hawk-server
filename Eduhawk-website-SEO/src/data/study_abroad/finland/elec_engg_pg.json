@@ -45,20 +45,6 @@
   ],
   "sections": [
     {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Master's in Electrical Engineering in Finland",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Electrical Engineering in Finland for Indian Students",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "universities",
       "eyebrow": "Top Finnish Universities",
       "title": "Top Universities to Consider in Finland",
@@ -98,39 +84,6 @@
         }
       ],
       "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Study Electrical Engineering in Finland",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Electrical Engineering Universities in Finland",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Master's in Electrical Engineering Admission in Finland",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Edu-Hawk Worldwide Study Abroad",
-      "lead": "",
-      "groups": [
-        {
-          "t": "p",
-          "items": []
-        }
-      ]
     }
   ],
   "faqs": [],

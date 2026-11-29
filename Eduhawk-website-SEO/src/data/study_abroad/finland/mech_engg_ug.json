@@ -47,13 +47,6 @@
     {
       "slot": "programs",
       "eyebrow": "Programs & Specializations",
-      "title": "Shortlist universities: Compare available programmes, tuition fees, language requirements, and course content.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
       "title": "Check eligibility: Confirm that your Class 12 qualification and subjects meet the programme's admission criteria.",
       "lead": "",
       "groups": [
@@ -108,34 +101,6 @@
       "groups": []
     },
     {
-      "slot": "admission",
-      "eyebrow": "Application Checklist",
-      "title": "Complete additional requirements: Take any required entrance tests or provide further documents.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "Receive the admission decision: Review the offer, fee payment instructions, and acceptance deadline.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "Arrange funding and accommodation: Plan tuition payments and living expenses.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "visa",
-      "eyebrow": "Visa & Regulations",
-      "title": "Apply for a residence permit: Follow the current Finnish immigration requirements for international students.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "programs",
       "eyebrow": "Academic Guide",
       "title": "Prepare for departure: Complete enrollment and travel preparations.",
@@ -156,15 +121,7 @@
         {
           "t": "list",
           "items": [
-            "Mechanical Design Engineer",
-            "Production Engineer",
-            "Manufacturing Engineer",
-            "CAD Engineer",
-            "Quality Control Engineer",
-            "Robotics or Mechatronics Engineer",
-            "Product Development Engineer",
-            "Maintenance Engineer",
-            "Research or Development Assistant"
+            "Mechanical Design Engineer Production Engineer Manufacturing Engineer CAD Engineer Quality Control Engineer Robotics or Mechatronics Engineer Product Development Engineer Maintenance Engineer Research or Development Assistant"
           ]
         },
         {
@@ -219,27 +176,6 @@
       ]
     },
     {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Mechanical Engineering in Finland After 12th",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Study Mechanical Engineering in Finland",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "Mechanical Engineering Fees in Finland",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "eligibility",
       "eyebrow": "Admission Criteria",
       "title": "Eligibility for Mechanical Engineering in Finland",
@@ -250,10 +186,6 @@
           "items": [
             "6. Bachelor’s in Mechanical Engineering in Finland for Indian Students"
           ]
-        },
-        {
-          "t": "p",
-          "items": []
         }
       ]
     }

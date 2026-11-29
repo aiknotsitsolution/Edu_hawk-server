@@ -520,49 +520,37 @@
       "eyebrow": "Academic Pathways",
       "title": "Popular Questions About Summer Courses in Spain",
       "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Pathways",
-      "title": "Can Indian students apply for summer courses in Spain?",
-      "lead": "Sure. Indian students are eligible to apply for suitable short-term programs offered by Spanish universities and educational institutions, subject to the admission requirements of the program and the applicable visa regulations.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Pathways",
-      "title": "How long are summer courses in Spain?",
-      "lead": "The majority of programs last from two to eight weeks but some are shorter or may last several months. How long that takes varies by subject and institution.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Pathways",
-      "title": "What is the price of summer courses in Spain?",
-      "lead": "The price will vary depending on the institution, the subject and the length of the course. Short programs might cost in the region of €300-€1,500, while specialized university summer schools can be in the region of €1,000-€3,500 or more. There may be additional living expenses not included in the program fee.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Pathways",
-      "title": "Will I need IELTS to join a summer course in Spain?",
-      "lead": "Not always. IELTS might not be required for all short-term programs. Some institutions will accept alternative evidence of English proficiency and others may not require a formal language test. Students must check the requirements for the specific course.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Pathways",
-      "title": "Can I get college credit for a summer school course in Spain?",
-      "lead": "Some programs grant academic credits, while others just a certificate of completion. Students should check the credit structure with the Spanish institution and their home university before enrolling.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Pathways",
-      "title": "Can high school students apply for summer programs in Spain?",
-      "lead": "Some summer programs are for high school students, while others are only for university students or graduates. There may be age restrictions, parental consents and supervision arrangements.",
-      "groups": []
+      "groups": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Can Indian students apply for summer courses in Spain?",
+              "desc": "Sure. Indian students are eligible to apply for suitable short-term programs offered by Spanish universities and educational institutions, subject to the admission requirements of the program and the applicable visa regulations."
+            },
+            {
+              "title": "How long are summer courses in Spain?",
+              "desc": "The majority of programs last from two to eight weeks but some are shorter or may last several months. How long that takes varies by subject and institution."
+            },
+            {
+              "title": "What is the price of summer courses in Spain?",
+              "desc": "The price will vary depending on the institution, the subject and the length of the course. Short programs might cost in the region of €300-€1,500, while specialized university summer schools can be in the region of €1,000-€3,500 or more. There may be additional living expenses not included in the program fee."
+            },
+            {
+              "title": "Will I need IELTS to join a summer course in Spain?",
+              "desc": "Not always. IELTS might not be required for all short-term programs. Some institutions will accept alternative evidence of English proficiency and others may not require a formal language test. Students must check the requirements for the specific course."
+            },
+            {
+              "title": "Can I get college credit for a summer school course in Spain?",
+              "desc": "Some programs grant academic credits, while others just a certificate of completion. Students should check the credit structure with the Spanish institution and their home university before enrolling."
+            },
+            {
+              "title": "Can high school students apply for summer programs in Spain?",
+              "desc": "Some summer programs are for high school students, while others are only for university students or graduates. There may be age restrictions, parental consents and supervision arrangements."
+            }
+          ]
+        }
+      ]
     },
     {
       "slot": "overview",

@@ -307,27 +307,9 @@
         {
           "t": "ul",
           "items": [
-            "Architectural Design",
-            "The Architecture of Home",
-            "Commercial Building DesigN",
-            "Eco-Friendly Architecture",
-            "Architecture of the Landscape",
-            "Urban Planning",
-            "Interior Design",
-            "Construction Technology",
-            "Building and Material Research",
-            "The Architecture of Digital",
-            "BIM, or building information modeling",
-            "CAD, or computer-aided design",
-            "3D Visualization and Modeling",
-            "Conservation of Heritage",
-            "The Design of the Environment",
-            "Climate-Adaptive Design",
-            "Planning Urban Areas",
-            "Community Design and Housing",
-            "Design of Public Spaces",
-            "Architectural Theory and History",
-            "The Management of Construction",
+            "Architectural Design The Architecture of Home Commercial Building DesigN Eco-Friendly Architecture Architecture of the Landscape Urban Planning Interior Design Construction Technology Building and Material Research The Architecture of Digital",
+            "BIM, or building information modeling CAD, or computer-aided design 3D Visualization and Modeling Conservation of Heritage",
+            "The Design of the Environment Climate-Adaptive Design Planning Urban Areas Community Design and Housing Design of Public Spaces Architectural Theory and History The Management of Construction",
             "Intelligent Structures and Building Efficiency"
           ]
         },
@@ -432,9 +414,7 @@
         {
           "t": "ul",
           "items": [
-            "IELTS Academic",
-            "The TOEFL iBT",
-            "PTE Academic",
+            "IELTS Academic The TOEFL iBT PTE Academic",
             "Other English language assessments that the organization accepts"
           ]
         },
@@ -561,16 +541,12 @@
         {
           "t": "ul",
           "items": [
-            "The cost of tuition",
-            "Accommodations and utilities",
-            "Food and groceries",
-            "Public transportation",
+            "The cost of tuition Accommodations and utilities Food and groceries Public transportation",
             "Overseas Student Health Coverage (OSHC)",
             "Materials for architectural drawings and model-making",
             "Design software and a laptop",
             "Project costs, studio supplies, and printing",
-            "The cost of applying for a visa",
-            "Emergency and personal costs"
+            "The cost of applying for a visa Emergency and personal costs"
           ]
         },
         {
@@ -613,8 +589,7 @@
         {
           "t": "ul",
           "items": [
-            "Merit grants for international students",
-            "Awards for academic excellence",
+            "Merit grants for international students Awards for academic excellence",
             "Scholarships tailored to a particular faculty",
             "Scholarships in architecture or design, if offered",
             "Reductions in tuition fees specific to courses",
@@ -657,19 +632,10 @@
           "t": "ul",
           "items": [
             "Architectural Assistant",
-            "When the position and title are suitable, a graduate architect",
-            "Architectural Designer",
-            "Assistant for Building Design",
-            "A CAD specialist",
+            "When the position and title are suitable, a graduate architect Architectural Designer Assistant for Building Design A CAD specialist",
             "Technician for Building Information Modeling (BIM)",
-            "A specialist in 3D visualization",
-            "Architectural Drafting Expert",
-            "Assistant for Urban Design",
-            "Assistant for Landscape Design",
-            "Consultant for Sustainable Design",
-            "Analyst of Building Performance",
-            "Coordinator of the Design Project",
-            "Coordinator of Construction Projects",
+            "A specialist in 3D visualization Architectural Drafting Expert Assistant for Urban Design Assistant for Landscape Design Consultant for Sustainable Design Analyst of Building Performance",
+            "Coordinator of the Design Project Coordinator of Construction Projects",
             "Assistant for Heritage and Conservation",
             "When suitably qualified, an interior architect"
           ]
@@ -690,17 +656,13 @@
           "t": "ul",
           "items": [
             "Design and architecture firms",
-            "Building and real estate development",
-            "Urban development and planning",
+            "Building and real estate development Urban development and planning",
             "Consultancies for engineering and design",
             "Design of interiors and landscapes",
             "Designing sustainable structures and environments",
-            "Planning departments of the government",
-            "Infrastructure and real estate",
-            "Conservation of cultural heritage",
+            "Planning departments of the government Infrastructure and real estate Conservation of cultural heritage",
             "Digital design and building technologies",
-            "Construction consultancy and project management",
-            "Higher education and research"
+            "Construction consultancy and project management Higher education and research"
           ]
         },
         {
@@ -708,73 +670,6 @@
           "items": [
             "Qualifications, real-world experience, portfolio quality, software proficiency, communication, employer demands, and labor market conditions all affect career prospects. Obtaining a degree does not ensure employment, professional registration, or successful immigration."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Admission Procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Determine Your Learning Objectives",
-          "desc": "Choose whether you wish to specialize in a related topic like urban design or sustainable architecture, seek a professional architecture degree after graduation, or continue studying architecture after Class 12."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Choose the Correct Qualification",
-          "desc": "Based on your educational background and professional goals, compare undergraduate architecture degrees, graduate architecture programs, and relevant built-environment courses."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Make a University Shortlist",
-          "desc": "Examine professional accreditation, tuition costs, campus locations, studio amenities, design specializations, and course format."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Verify Your Qualifications",
-          "desc": "Examine postgraduate admission standards, portfolio requirements, English language proficiency requirements, and academic prerequisites."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Get Your Documents Ready",
-          "desc": "Gather academic credentials, transcripts, passport information, English test scores, portfolio materials, and any other supporting documentation that the university requests."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Send in Your Application",
-          "desc": "Apply via an approved application channel or the university's official application portal."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Examine the Offer",
-          "desc": "Verify the terms of admission, the start date of the course, the cost of tuition, the due dates for payments, and the qualifications for enrollment."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Fulfill Enrollment Conditions",
-          "desc": "Accept the offer and finish the necessary paperwork and payment processes."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "If necessary, apply for a student visa",
-          "desc": "Prepare the required supporting documentation and adhere to the current Australian Government visa application procedure."
-        },
-        {
-          "t": "step",
-          "step": 10,
-          "title": "Make a Study and Career Plan",
-          "desc": "Plan your trip, lodging, health insurance, money, and pre-departure needs. Before enrolling in the course, confirm the accreditation and registration process if your objective is to become a registered architect."
         }
       ]
     },
@@ -794,12 +689,10 @@
           "items": [
             "A valid passport",
             "Certificates in Classes 10 and 12 for undergraduate programs",
-            "Certificate of bachelor's degree for postgraduate applications",
-            "Academic records",
+            "Certificate of bachelor's degree for postgraduate applications Academic records",
             "The results of any necessary English language tests",
             "If necessary, a design portfolio",
-            "A personal statement or a declaration of intent, if requested",
-            "a curriculum vitae or resume, if appropriate",
+            "A personal statement or a declaration of intent, if requested a curriculum vitae or resume, if appropriate",
             "If necessary, proof of relevant work experience",
             "Financial records in order to obtain a visa",
             "When necessary for a student visa, Confirmation of Enrollment (CoE)",
@@ -836,8 +729,7 @@
           "t": "ul",
           "items": [
             "Verification of Enrollment Records",
-            "Proof that satisfies the Genuine Student criterion",
-            "Proof of financial capability",
+            "Proof that satisfies the Genuine Student criterion Proof of financial capability",
             "Evidence in the English language, if applicable",
             "Health Coverage for International Students",
             "Requirements for character and health",

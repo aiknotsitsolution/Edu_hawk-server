@@ -283,24 +283,7 @@
         {
           "t": "ul",
           "items": [
-            "Online Advertising",
-            "Management of Brands",
-            "Strategy for Marketing",
-            "Promotion and Advertising",
-            "Consumer Conduct",
-            "Market Analysis and Perspectives",
-            "Marketing on Social Media",
-            "Marketing with Content",
-            "Optimization for Search Engines",
-            "Analytics for Marketing",
-            "Public Relations",
-            "Relationship management with customers",
-            "Management of Products",
-            "Global Promotion",
-            "Marketing in Retail",
-            "E-commerce Promotion",
-            "Communications for Integrated Marketing",
-            "Management of Sales"
+            "Online Advertising Management of Brands Strategy for Marketing Promotion and Advertising Consumer Conduct Market Analysis and Perspectives Marketing on Social Media Marketing with Content Optimization for Search Engines Analytics for Marketing Public Relations Relationship management with customers Management of Products Global Promotion Marketing in Retail E-commerce Promotion Communications for Integrated Marketing Management of Sales"
           ]
         },
         {
@@ -399,9 +382,7 @@
         {
           "t": "ul",
           "items": [
-            "TOEFL",
-            "iBT IELTS Academic",
-            "PTE Academic",
+            "TOEFL iBT IELTS Academic PTE Academic",
             "Additional exams that the organization accepts"
           ]
         },
@@ -502,14 +483,9 @@
         {
           "t": "ul",
           "items": [
-            "The cost of tuition",
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transportation",
-            "Health Coverage for International Students",
-            "Books and study guides",
-            "The cost of applying for a visa",
-            "Emergency and personal costs"
+            "The cost of tuition Lodging and utilities Food and groceries Public transportation",
+            "Health Coverage for International Students Books and study guides",
+            "The cost of applying for a visa Emergency and personal costs"
           ]
         },
         {
@@ -546,9 +522,7 @@
         {
           "t": "ul",
           "items": [
-            "Merit grants for international students",
-            "Awards for academic excellence",
-            "Scholarships specific to faculty",
+            "Merit grants for international students Awards for academic excellence Scholarships specific to faculty",
             "Tuition cost reductions related to a course",
             "Scholarships from outside sources for qualified pupils"
           ]
@@ -587,17 +561,9 @@
         {
           "t": "ul",
           "items": [
-            "Executive in Marketing",
-            "Expert in Digital Marketing",
-            "Coordinator of Brands",
-            "Coordinator of Marketing",
-            "Manager of Social Media",
-            "Executive in Content Marketing",
-            "Analyst for Market Research",
-            "Coordinator of Advertising",
+            "Executive in Marketing Expert in Digital Marketing Coordinator of Brands Coordinator of Marketing Manager of Social Media Executive in Content Marketing Analyst for Market Research Coordinator of Advertising",
             "Expert in Search Engine Optimization",
-            "Executive in Customer Relationship Management",
-            "Officer of Marketing Communications",
+            "Executive in Customer Relationship Management Officer of Marketing Communications",
             "Coordinator of Product Marketing and Business Development",
             "Account Executive and Marketing Analyst",
             "Senior positions could call for more work experience, specialized knowledge, or proven leadership skills."
@@ -612,18 +578,7 @@
         {
           "t": "ul",
           "items": [
-            "Media and advertising",
-            "Digital marketing firms",
-            "E-commerce and retail",
-            "Financial services and banking",
-            "Technology for information",
-            "Products for consumers",
-            "Medical care",
-            "Learning",
-            "Tourism and hospitality",
-            "Expert services",
-            "Production",
-            "Communications"
+            "Media and advertising Digital marketing firms E-commerce and retail Financial services and banking Technology for information Products for consumers Medical care Learning Tourism and hospitality Expert services Production Communications"
           ]
         },
         {
@@ -631,67 +586,6 @@
           "items": [
             "Individual skills, real-world experience, market conditions, and employer demands all influence employment outcomes. Migration or employment outcomes are not guaranteed by a qualification."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Indian Students Admission Procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Establish Your Study Objectives",
-          "desc": "Choose between an undergraduate degree, a master's degree, or a specialized marketing certification."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Courses on the Shortlist",
-          "desc": "Examine the course material, specializations, length, cost of tuition, and relevance to your career."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Verify Your Eligibility",
-          "desc": "Examine prerequisites for academic admission, subject requirements, English language proficiency requirements, and, if relevant, work experience requirements."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Get the paperwork ready",
-          "desc": "Gather academic credentials, transcripts, passport information, English test scores, and supporting documentation."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Send in Your Application",
-          "desc": "Apply via an approved application method or the university's official website."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Accept and Examine the Offer",
-          "desc": "Verify the requirements for enrollment, tuition costs, deadlines for payments, and admission conditions."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Finish Enrollment",
-          "desc": "fulfill the terms of the offer and finish the necessary payment and acceptance procedures."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "If necessary, apply for a student visa",
-          "desc": "Prepare the necessary paperwork and adhere to the current Australian Government visa procedure."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Get Ready to Leave",
-          "desc": "Make travel, lodging, health insurance, money, and other pre-departure arrangements."
         }
       ]
     },
@@ -711,12 +605,10 @@
           "items": [
             "A valid passport",
             "Certificates for admission to undergraduate programs in Classes 10 and 12",
-            "Certificate of bachelor's degree for entry to postgraduate programs",
-            "Transcripts of academic work",
+            "Certificate of bachelor's degree for entry to postgraduate programs Transcripts of academic work",
             "Results of any necessary English language tests",
             "A personal declaration or statement of purpose",
-            "Curriculum vitae or resume, if appropriate",
-            "Employment documentation, if necessary",
+            "Curriculum vitae or resume, if appropriate Employment documentation, if necessary",
             "Financial records in order to obtain a visa",
             "Verification of Enrollment, if necessary for a student visa",
             "Evidence of overseas student health coverage",
@@ -752,8 +644,7 @@
           "t": "ul",
           "items": [
             "Enrollment records",
-            "Proof that satisfies the Genuine Student criterion",
-            "Evidence of financial capacity",
+            "Proof that satisfies the Genuine Student criterion Evidence of financial capacity",
             "Evidence in English, if applicable",
             "Health Coverage for International Students",
             "Requirements for character and health",

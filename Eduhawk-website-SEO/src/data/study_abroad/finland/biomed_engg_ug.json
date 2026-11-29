@@ -68,17 +68,14 @@
         {
           "t": "p",
           "items": [
-            "### English Language Requirements",
-            "### Additional Requirements",
+            "### English Language Requirements ### Additional Requirements",
             "Depending on the programme, students may also need:"
           ]
         },
         {
           "t": "list",
           "items": [
-            "Completed online application",
-            "Academic certificates and transcripts",
-            "Valid passport",
+            "Completed online application Academic certificates and transcripts Valid passport",
             "Motivation letter or personal statement, if required",
             "Additional supporting documents requested by the university"
           ]
@@ -95,44 +92,17 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Degree",
-            "Annual Tuition Fee"
-          ],
-          "rows": [
-            [
-              "",
-              ""
-            ],
-            [
-              "Bachelor’s",
-              "€10,000 (Approx. ₹10,50,000)"
-            ],
-            [
-              "Master’s",
-              "€12,000 (Approx. ₹12,60,000)"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "These fees apply to the specified programme and may differ from those at other universities.",
             "INR amounts are approximate, calculated at an indicative exchange rate of €1 \\= ₹105. Actual costs may vary depending on exchange rates and university fee updates.",
-            "### Living Expenses",
-            "Students should plan for:"
+            "### Living Expenses Students should plan for:"
           ]
         },
         {
           "t": "list",
           "items": [
-            "Accommodation",
-            "Food and groceries",
-            "Transportation",
-            "Health insurance",
-            "Study materials",
-            "Personal expenses"
+            "Accommodation Food and groceries Transportation Health insurance Study materials Personal expenses"
           ]
         },
         {
@@ -172,14 +142,7 @@
         {
           "t": "list",
           "items": [
-            "Medical device development",
-            "Healthcare technology",
-            "Biomedical research",
-            "Diagnostics",
-            "Laboratory technology",
-            "Medical equipment",
-            "Product development",
-            "Quality assurance"
+            "Medical device development Healthcare technology Biomedical research Diagnostics Laboratory technology Medical equipment Product development Quality assurance"
           ]
         },
         {
@@ -199,15 +162,7 @@
         {
           "t": "list",
           "items": [
-            "Biomedical Engineer",
-            "Medical Device Engineer",
-            "Healthcare Technology Engineer",
-            "Research Assistant",
-            "Clinical Engineering Support",
-            "Medical Equipment Specialist",
-            "Quality Assurance Engineer",
-            "Product Development Engineer",
-            "Laboratory Technologist"
+            "Biomedical Engineer Medical Device Engineer Healthcare Technology Engineer Research Assistant Clinical Engineering Support Medical Equipment Specialist Quality Assurance Engineer Product Development Engineer Laboratory Technologist"
           ]
         },
         {
@@ -220,14 +175,8 @@
         {
           "t": "list",
           "items": [
-            "Medical device companies",
-            "Healthcare technology",
-            "Hospitals and medical equipment services",
-            "Biomedical research",
-            "Diagnostics",
-            "Biotechnology",
-            "Pharmaceutical technology",
-            "Engineering and product development"
+            "Medical device companies Healthcare technology",
+            "Hospitals and medical equipment services Biomedical research Diagnostics Biotechnology Pharmaceutical technology Engineering and product development"
           ]
         },
         {
@@ -246,8 +195,7 @@
           "t": "list",
           "items": [
             "Class 10 marksheet and certificate",
-            "Class 12 marksheet and certificate",
-            "Academic transcripts",
+            "Class 12 marksheet and certificate Academic transcripts",
             "Additional academic documents, if requested"
           ]
         },
@@ -260,8 +208,7 @@
         {
           "t": "list",
           "items": [
-            "Valid passport",
-            "Passport-size photograph, if required"
+            "Valid passport Passport-size photograph, if required"
           ]
         },
         {
@@ -302,11 +249,7 @@
           "t": "list",
           "items": [
             "Admission letter",
-            "Proof of tuition payment or scholarship, as applicable",
-            "Proof of funds",
-            "Required insurance documents",
-            "Residence permit application documents",
-            "Accommodation details, if requested"
+            "Proof of tuition payment or scholarship, as applicable Proof of funds Required insurance documents Residence permit application documents Accommodation details, if requested"
           ]
         },
         {
@@ -339,13 +282,8 @@
             "Bachelor’s in Biomedical Engineering in Finland",
             "Biomedical Engineering in Finland for Indian Students",
             "Biomedical Engineering Universities in Finland",
-            "Study Biomedical Engineering in Finland",
-            "Edu-Hawk Worldwide Study Abroad"
+            "Study Biomedical Engineering in Finland Edu-Hawk Worldwide Study Abroad"
           ]
-        },
-        {
-          "t": "p",
-          "items": []
         }
       ]
     },

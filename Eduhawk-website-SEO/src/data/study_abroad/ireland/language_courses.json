@@ -561,11 +561,7 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Accommodation and utilities",
-            "Groceries and food",
-            "\\\\Public transit\\\\",
-            "\\\\Books and study materials",
-            "\\\\Examination fee\\\\ (if any)",
+            "\\\\Accommodation and utilities Groceries and food \\\\Public transit\\\\ \\\\Books and study materials \\\\Examination fee\\\\ (if any)",
             "\\\\Health insurance\\\\ (where applicable)",
             "\\\\Individual costs\\\\",
             "\\\\Visa and immigration related fees\\\\, where applicable"
@@ -742,13 +738,8 @@
           "t": "ul",
           "items": [
             "\\\\Translator\\\\",
-            "\\\\Language Teacher\\\\, as per applicable requirements",
-            "Localization Expert",
-            "\\\\Customer Support Specialist – Multi Lingual\\\\",
-            "\\\\International Sales Executive\\\\",
-            "\\\\Travel & Tourism Coordinator\\\\",
-            "Communication Assistant",
-            "\\\\Research Assistant in Language\\\\"
+            "\\\\Language Teacher\\\\, as per applicable requirements Localization Expert",
+            "\\\\Customer Support Specialist – Multi Lingual\\\\ \\\\International Sales Executive\\\\ \\\\Travel & Tourism Coordinator\\\\ Communication Assistant \\\\Research Assistant in Language\\\\"
           ]
         },
         {
@@ -790,17 +781,14 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Passport (valid)\\\\",
-            "\\\\Application form filled out\\\\",
+            "\\\\Passport (valid)\\\\ \\\\Application form filled out\\\\",
             "University program academic transcripts and certificates",
             "\\\\English language test results\\\\, if required",
             "Evidence of \\\\prior language study\\\\, if applicable",
             "\\\\Letter of acceptance/registration in the course",
             "Proof of payment if required",
             "Proof of funds for immigration purposes, where applicable",
-            "\\\\Health insurance papers\\\\, if applicable",
-            "\\\\Accommodation information\\\\ if requested",
-            "any other documents requested by the relevant immigration authority."
+            "\\\\Health insurance papers\\\\, if applicable \\\\Accommodation information\\\\ if requested any other documents requested by the relevant immigration authority."
           ]
         }
       ]

@@ -116,13 +116,7 @@
         {
           "t": "ul",
           "items": [
-            "Master of Professional Engineering Master of Civil Engineering",
-            "Structural Engineering Master's degree",
-            "Construction Management Master's Program",
-            "Geotechnical Engineering Master's degree",
-            "Environmental Engineering Master's degree",
-            "Water Engineering Master's degree",
-            "Infrastructure Engineering Master's degree",
+            "Master of Professional Engineering Master of Civil Engineering Structural Engineering Master's degree Construction Management Master's Program Geotechnical Engineering Master's degree Environmental Engineering Master's degree Water Engineering Master's degree Infrastructure Engineering Master's degree",
             "Each university has different course titles and availability."
           ]
         }
@@ -241,10 +235,7 @@
         {
           "t": "ul",
           "items": [
-            "a valid bachelor's degree in civil engineering or a related field.",
-            "academic standing that satisfies the basic standards set by the university.",
-            "prerequisite courses that are pertinent, if any.",
-            "proof of English language competency, unless there is an exception.",
+            "a valid bachelor's degree in civil engineering or a related field. academic standing that satisfies the basic standards set by the university. prerequisite courses that are pertinent, if any. proof of English language competency, unless there is an exception.",
             "For many programs, additional credentials or work experience are required."
           ]
         },
@@ -263,10 +254,7 @@
         {
           "t": "ul",
           "items": [
-            "IELTS Academic",
-            "TOEFL iBT",
-            "PTE Academic",
-            "and other authorized English language assessments may be accepted by universities."
+            "IELTS Academic TOEFL iBT PTE Academic and other authorized English language assessments may be accepted by universities."
           ]
         },
         {
@@ -321,16 +309,7 @@
         {
           "t": "ul",
           "items": [
-            "Advanced Analysis of Structures",
-            "Building Supplies",
-            "Engineering Geotechnical",
-            "Engineering for Transportation",
-            "Engineering of Water Resources",
-            "Engineering for the Environment",
-            "Planning for Infrastructure",
-            "Management of Construction Projects",
-            "Methods of Engineering Research",
-            "Research Project or Capstone"
+            "Advanced Analysis of Structures Building Supplies Engineering Geotechnical Engineering for Transportation Engineering of Water Resources Engineering for the Environment Planning for Infrastructure Management of Construction Projects Methods of Engineering Research Research Project or Capstone"
           ]
         },
         {
@@ -382,9 +361,7 @@
         {
           "t": "ul",
           "items": [
-            "Merit grants for international students",
-            "Scholarships for academic achievement",
-            "Scholarships for engineering faculty",
+            "Merit grants for international students Scholarships for academic achievement Scholarships for engineering faculty",
             "Tuition fee reductions at universities",
             "Opportunities for qualified outside funding"
           ]
@@ -417,13 +394,8 @@
         {
           "t": "ul",
           "items": [
-            "Engineer in Civil Engineering",
-            "Engineer of Structure",
-            "Engineer in Geotechnical",
-            "Engineer for Transportation",
-            "Engineer for Water Resources",
-            "Infrastructure Engineer, Site Engineer, Environmental Engineer, and Construction Project Engineer",
-            "Engineer for Design",
+            "Engineer in Civil Engineering Engineer of Structure Engineer in Geotechnical Engineer for Transportation Engineer for Water Resources",
+            "Infrastructure Engineer, Site Engineer, Environmental Engineer, and Construction Project Engineer Engineer for Design",
             "Engineering Consultant and Project Coordinator"
           ]
         },
@@ -432,67 +404,6 @@
           "items": [
             "Specialization, experience, employer needs, professional reputation, and local employment conditions all influence career success."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "scope",
-      "eyebrow": "Details",
-      "title": "ACCREDITATION AS A PROFESSION",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Select a specialty in civil engineering.",
-          "desc": "Select a specialty in civil engineering."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Verify prerequisite courses and academic eligibility.",
-          "desc": "Verify prerequisite courses and academic eligibility."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Make a short list of colleges and evaluate their programs, costs, and financial aid.",
-          "desc": "Make a short list of colleges and evaluate their programs, costs, and financial aid."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Prepare results in English, passport information, certifications, and academic transcripts.",
-          "desc": "Prepare results in English, passport information, certifications, and academic transcripts."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Use an authorized education agent or the university's official portal to submit the application.",
-          "desc": "Use an authorized education agent or the university's official portal to submit the application."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Examine the terms, tuition costs, and offer letter.",
-          "desc": "Examine the terms, tuition costs, and offer letter."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Finish the enrollment criteria and, if necessary, acquire the Confirmation of Enrollment (CoE).",
-          "desc": "Finish the enrollment criteria and, if necessary, acquire the Confirmation of Enrollment (CoE)."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Get the Australian student visa application ready and submit it.",
-          "desc": "Get the Australian student visa application ready and submit it."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Make travel, lodging, health insurance, and pre-departure arrangements.",
-          "desc": "Make travel, lodging, health insurance, and pre-departure arrangements."
         }
       ]
     },
@@ -507,8 +418,7 @@
             "A valid passport",
             "Certificates for Classes 10 and 12, upon request",
             "Certificate of bachelor's degree or temporary certificate",
-            "Marksheets and academic transcripts English language test scores, if necessary",
-            "updated curriculum vitae or resume",
+            "Marksheets and academic transcripts English language test scores, if necessary updated curriculum vitae or resume",
             "If requested, a statement of purpose",
             "Letters of recommendation, if necessary",
             "Certificates of employment or internship, if applicable Scholarship documentation",
@@ -549,14 +459,9 @@
         {
           "t": "ul",
           "items": [
-            "Shortlisting for courses and universities",
-            "Evaluation of academic eligibility",
-            "Curriculum comparison and specialization",
-            "Advice on tuition and scholarships",
-            "Preparing applications and documents",
-            "Guidance on offer letters",
-            "Advice on applying for a student visa",
-            "Planning prior to departure",
+            "Shortlisting for courses and universities Evaluation of academic eligibility Curriculum comparison and specialization",
+            "Advice on tuition and scholarships Preparing applications and documents Guidance on offer letters",
+            "Advice on applying for a student visa Planning prior to departure",
             "Universities decide who gets admitted, and the Australian government decides who gets a visa."
           ]
         }

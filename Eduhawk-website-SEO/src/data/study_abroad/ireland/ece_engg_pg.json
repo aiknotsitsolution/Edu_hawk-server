@@ -115,11 +115,9 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Digital Signal Processing",
-            "\\\\Microcontrollers and embedded systems\\\\",
+            "\\\\Digital Signal Processing \\\\Microcontrollers and embedded systems\\\\",
             "\\\\Electronic circuits and semiconductor devices\\\\",
-            "\\\\Internet of Things (IoT) technology\\\\",
-            "\\\\Instrumentation and control systems\\\\",
+            "\\\\Internet of Things (IoT) technology\\\\ \\\\Instrumentation and control systems\\\\",
             "Engineering design and research methods"
           ]
         },
@@ -279,8 +277,7 @@
         {
           "t": "ul",
           "items": [
-            "Public transportation",
-            "\\\\Medical insurance\\\\",
+            "Public transportation \\\\Medical insurance\\\\",
             "\\\\Visa and immigration fees\\\\, if applicable",
             "Books, equipment and personal expenses"
           ]
@@ -432,12 +429,8 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Embedded Software Engineer\\\\",
-            "\\\\Engineer in Signal Processing\\\\",
-            "\\\\Hardware Development Engineer\\\\",
-            "Test & Validation Engineer",
-            "\\\\Wireless or RF Systems Engineer\\\\",
-            "\\\\Research & Development Engineer\\\\",
+            "\\\\Embedded Software Engineer\\\\ \\\\Engineer in Signal Processing\\\\ \\\\Hardware Development Engineer\\\\ Test & Validation Engineer",
+            "\\\\Wireless or RF Systems Engineer\\\\ \\\\Research & Development Engineer\\\\",
             "\\\\Semiconductor or Electronics Systems Engineer\\\\"
           ]
         },

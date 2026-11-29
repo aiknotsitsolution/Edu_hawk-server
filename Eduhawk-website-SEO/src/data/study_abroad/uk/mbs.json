@@ -85,16 +85,11 @@
         {
           "t": "ul",
           "items": [
-            "An associated MSc",
-            "An associated postgraduate program",
-            "The Master of Business Studies (MBS) program",
-            "MSc Management",
-            "Master of Management",
+            "An associated MSc An associated postgraduate program",
+            "The Master of Business Studies (MBS) program MSc Management Master of Management",
             "The Master of Science in International Business",
-            "MSc in Management and Business",
-            "MSc Marketing",
-            "MSc in Human Resource Management",
-            "MSc in Business Analytics",
+            "MSc in Management and Business MSc Marketing",
+            "MSc in Human Resource Management MSc in Business Analytics",
             "MSc in Innovation and Entrepreneurship",
             "MSc in Management and Finance"
           ]
@@ -109,15 +104,9 @@
           "t": "ul",
           "items": [
             "The field of business management",
-            "The field of international business",
-            "Strategic Management",
-            "The management of marketing",
-            "The management of human resources",
-            "Business strategy and finance",
-            "Business Analytics",
-            "Innovation and Entrepreneurship",
-            "Supply Chain Management and Operations",
-            "The management of projects"
+            "The field of international business Strategic Management The management of marketing",
+            "The management of human resources Business strategy and finance Business Analytics Innovation and Entrepreneurship",
+            "Supply Chain Management and Operations The management of projects"
           ]
         }
       ]
@@ -219,8 +208,7 @@
         {
           "t": "ul",
           "items": [
-            "IELTS Academic",
-            "The TOEFL iBT",
+            "IELTS Academic The TOEFL iBT",
             "The Pearson Academic English Test (PTE Academic)"
           ]
         }
@@ -291,8 +279,7 @@
           "items": [
             "A curriculum vitae or resume",
             "Details about work experience, if relevant",
-            "A sample of academic writing, upon request",
-            "Interview, if necessary",
+            "A sample of academic writing, upon request Interview, if necessary",
             "Extra documents that the university specifies"
           ]
         }
@@ -378,10 +365,7 @@
         {
           "t": "ul",
           "items": [
-            "When appropriate, the Immigration Health Surcharge",
-            "Travel-related costs",
-            "Deposits for lodging",
-            "Books and educational resources",
+            "When appropriate, the Immigration Health Surcharge Travel-related costs Deposits for lodging Books and educational resources",
             "The expense of an English language test if necessary",
             "Any applicable university application or deposit fees"
           ]
@@ -468,22 +452,21 @@
           "items": [
             "Things Students Need to Confirm"
           ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Degree-Granting Organization",
+              "desc": "Verify the institution's authority to grant the certification. Verify the precise degree and the institution's official recognition status."
+            },
+            {
+              "title": "Program Acknowledgment",
+              "desc": "Verify the exact credit requirements, course structure, award title, and evaluation techniques. A MBS, MSc Management, and MBA are not the same."
+            }
+          ]
         }
       ]
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Pathways",
-      "title": "Degree-Granting Organization",
-      "lead": "Verify the institution's authority to grant the certification. Verify the precise degree and the institution's official recognition status.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Pathways",
-      "title": "Program Acknowledgment",
-      "lead": "Verify the exact credit requirements, course structure, award title, and evaluation techniques. A MBS, MSc Management, and MBA are not the same.",
-      "groups": []
     },
     {
       "slot": "careers",
@@ -498,16 +481,7 @@
         {
           "t": "ul",
           "items": [
-            "Analyst of Business",
-            "Executive in Business Development",
-            "Marketing Executive",
-            "Operations Coordinator",
-            "HR Officer",
-            "Project Coordinator",
-            "Management Consultant",
-            "Supply Chain Coordinator",
-            "Business Manager",
-            "Entrepreneur"
+            "Analyst of Business Executive in Business Development Marketing Executive Operations Coordinator HR Officer Project Coordinator Management Consultant Supply Chain Coordinator Business Manager Entrepreneur"
           ]
         },
         {
@@ -553,15 +527,7 @@
         {
           "t": "ul",
           "items": [
-            "Financial services and banking",
-            "Professional services and consulting",
-            "Consumer goods and retail",
-            "Digital business and technology",
-            "Production and transportation",
-            "Administration of healthcare",
-            "Advertising and marketing",
-            "Human resources",
-            "Entrepreneurship and startups"
+            "Financial services and banking Professional services and consulting Consumer goods and retail Digital business and technology Production and transportation Administration of healthcare Advertising and marketing Human resources Entrepreneurship and startups"
           ]
         }
       ]
@@ -647,10 +613,6 @@
           "items": [
             "Evidence of work experience, if relevant"
           ]
-        },
-        {
-          "t": "h4",
-          "text": "Extra documents that the university has specified"
         },
         {
           "t": "h4",

@@ -48,28 +48,14 @@
       "eyebrow": "Academic Guide",
       "title": "Luleå University of Technology",
       "lead": "The university offers a qualification pathway for a degree in Automotive Engineering. Engineering education within this field is listed as Swedish-taught. International applicants should check the current program and language requirements.",
-      "groups": [
-        {
-          "t": "p",
-          "items": [
-            "![][image1]"
-          ]
-        }
-      ]
+      "groups": []
     },
     {
       "slot": "programs",
       "eyebrow": "Academic Guide",
       "title": "KTH Royal Institute of Technology",
       "lead": "KTH offers a five-year program in Vehicle Engineering. The first three years leads to a technology bachelor’s degree, but the initial years are mainly taught in Swedish. So it’s an option for students who meet the language requirements, and want a longer pathway into vehicle engineering.",
-      "groups": [
-        {
-          "t": "p",
-          "items": [
-            "![][image2]"
-          ]
-        }
-      ]
+      "groups": []
     },
     {
       "slot": "universities",
@@ -121,7 +107,6 @@
         {
           "t": "p",
           "items": [
-            "![][image3]",
             "Important: Program availability and language of instruction may differ between intakes. Please check the exact course title and eligibility before applying. Students comparing Automobile Engineering Universities in Sweden should confirm whether the selected program is specifically in automobile engineering or a related engineering discipline.",
             "## 4\\. Who can study Automobile Engineering in Sweden",
             "The requirements for students applying for a bachelor’s program in automobile, vehicle or mechanical engineering are generally as follows. Understanding Automobile Engineering Eligibility in Sweden can help students identify suitable programs.",
@@ -138,51 +123,6 @@
             "## 6\\. Automobile Engineering Course Fees in Sweden",
             "The total cost will depend on the university, program, and nationality of the student. Students from outside the EU/EEA and Switzerland usually pay tuition fees unless they are exempt. Automobile Engineering Fees in Sweden can therefore vary according to the university and the selected engineering program.",
             "### Cost of Studying in Sweden"
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Cost",
-            "Estimated price in SEK",
-            "Approx. price in INR"
-          ],
-          "rows": [
-            [
-              "",
-              "",
-              ""
-            ],
-            [
-              "Tuition fees (per year)",
-              "SEK 80,000–295,000",
-              "₹7,20,000–₹26,55,000"
-            ],
-            [
-              "Application fee (one-time)",
-              "SEK 900",
-              "₹8,100"
-            ],
-            [
-              "Accommodation (per month)",
-              "SEK 3,500–7,000",
-              "₹31,500–₹63,000"
-            ],
-            [
-              "Food and day-to-day costs (per month)",
-              "SEK 2,700–3,200",
-              "₹24,300–₹28,800"
-            ],
-            [
-              "Local transportation (per month)",
-              "SEK 550–1,000",
-              "₹4,950–₹9,000"
-            ],
-            [
-              "Educational materials (per month)",
-              "SEK 500–1,000",
-              "₹4,500–₹9,000"
-            ]
           ]
         },
         {
@@ -207,32 +147,45 @@
             "Graduates earning a bachelor's degree in automobile or mechanical engineering can pursue advanced study in fields such as:",
             "Automotive and Vehicle Engineering Electric and Hybrid Vehicle Technologies",
             "Mechanical Engineering.",
-            "Robotics and Mechatronics",
-            "Automotive Design & Manufacturing",
-            "Sustainable Transport",
+            "Robotics and Mechatronics Automotive Design & Manufacturing Sustainable Transport",
             "Vehicle Control and Safety Systems",
             "A master’s degree can help students specialize in electric mobility, autonomous vehicles, advanced vehicle design or automotive research and development. Students should check the entry requirements of each master program. These options can also help students who Study Automobile Engineering in Sweden plan their future academic and professional development.",
             "## 9\\. Salary and Career Opportunities",
             "Graduates possessing the relevant engineering knowledge may pursue a career in automotive, manufacturing, transport and mobility sectors. Possible careers include:",
-            "Automotive Design Engineer",
-            "Vehicle Systems Engineer",
-            "Mechanical Design Engineering",
-            "Automotive Test Engineer",
-            "Manufacturing Engineer Electric Vehicle Systems Engineer Quality and Production Engineer",
-            "R\\&D Engineer",
+            "Automotive Design Engineer Vehicle Systems Engineer Mechanical Design Engineering Automotive Test Engineer",
+            "Manufacturing Engineer Electric Vehicle Systems Engineer Quality and Production Engineer R\\&D Engineer",
             "The amount you earn and the type of job you get will depend on your experience, your technical and language skills, the employer and the location. Learning Swedish could open up some local opportunities, particularly if you have to communicate with manufacturing teams or customers.",
             "## 10\\. Documents Needed for Enrollment",
             "According to the university’s checklist, students have to prepare the following documents:",
-            "Marksheets and certificates of Class 10 and Class 12",
-            "Passport. Valid passport",
+            "Marksheets and certificates of Class 10 and Class 12 Passport. Valid passport",
             "Proof of English language proficiency where required",
-            "Swedish-taught programs: evidence of Swedish proficiency",
-            "Academic records, subject specific",
+            "Swedish-taught programs: evidence of Swedish proficiency Academic records, subject specific",
             "Certified translations of documents not submitted in the original language",
             "Confirmation of application and fee receipt, if applicable",
             "Other forms or program specific documents requested by the university",
             "Students may also be required to have financial documentation and other supporting documents for residence permit formalities after receiving an offer.",
             "## 11\\. Automobile Engineering in Sweden \\- FAQs"
+          ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Can I do automobile engineering in Sweden after 12th?",
+              "desc": "Yes. If you meet the academic and language requirements, you can apply for a suitable bachelor’s program. See if the university has a specific automobile engineering degree or a mechanical or vehicle engineering program. Indian students planning Automobile Engineering in Sweden should compare the available options before choosing a course."
+            },
+            {
+              "title": "Are bachelor's programs in automobile engineering in Sweden taught in English?",
+              "desc": "There are some related engineering programs taught in English, but dedicated automotive or vehicle engineering programs might be Swedish taught. Check the language of instruction for your selected intake."
+            },
+            {
+              "title": "How long does it take to earn a bachelor’s degree in automotive engineering?",
+              "desc": "A typical bachelor’s degree is normally 3 years or 180 ECTS credits. Some integrated engineering courses are of 5 years duration."
+            },
+            {
+              "title": "What subjects should I take in class 12?",
+              "desc": "Mathematics and physics are of special importance. Some universities will also require other subject specific qualifications such as chemistry."
+            }
           ]
         }
       ]
@@ -240,42 +193,9 @@
     {
       "slot": "programs",
       "eyebrow": "Academic Guide",
-      "title": "Can I do automobile engineering in Sweden after 12th?",
-      "lead": "Yes. If you meet the academic and language requirements, you can apply for a suitable bachelor’s program. See if the university has a specific automobile engineering degree or a mechanical or vehicle engineering program. Indian students planning Automobile Engineering in Sweden should compare the available options before choosing a course.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Are bachelor's programs in automobile engineering in Sweden taught in English?",
-      "lead": "There are some related engineering programs taught in English, but dedicated automotive or vehicle engineering programs might be Swedish taught. Check the language of instruction for your selected intake.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "How long does it take to earn a bachelor’s degree in automotive engineering?",
-      "lead": "A typical bachelor’s degree is normally 3 years or 180 ECTS credits. Some integrated engineering courses are of 5 years duration.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "What subjects should I take in class 12?",
-      "lead": "Mathematics and physics are of special importance. Some universities will also require other subject specific qualifications such as chemistry.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
       "title": "What can I do after studying automobile engineering in Sweden?",
       "lead": "There are opportunities in vehicle design, testing, manufacturing, electric vehicle technology, quality control and research and development. You can also take a relevant master’s to go even more specialized.",
-      "groups": [
-        {
-          "t": "p",
-          "items": []
-        }
-      ]
+      "groups": []
     }
   ],
   "faqs": [],

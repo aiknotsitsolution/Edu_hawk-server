@@ -78,15 +78,9 @@
         {
           "t": "ul",
           "items": [
-            "Bachelor's degree in Business Administration",
-            "Bachelor's degree in Business",
-            "Bachelor's in Commerce",
-            "Bachelor's degree in Management",
-            "Bachelor's degree in International Business",
-            "Bachelor's degree in Marketing",
-            "Bachelor's degree in Accounting",
-            "Bachelor's degree in Business Analytics",
-            "Bachelor's degree in Entrepreneurship",
+            "Bachelor's degree in Business Administration Bachelor's degree in Business Bachelor's in Commerce Bachelor's degree in Management",
+            "Bachelor's degree in International Business Bachelor's degree in Marketing Bachelor's degree in Accounting",
+            "Bachelor's degree in Business Analytics Bachelor's degree in Entrepreneurship",
             "Bachelor's degree in Human Resource Management"
           ]
         },
@@ -214,16 +208,10 @@
         {
           "t": "ul",
           "items": [
-            "Management of Businesses",
-            "Finance and Accounting",
-            "Management of Human Resources",
-            "Global Commerce",
-            "Innovation and Entrepreneurship",
-            "Economics and Business Analytics",
+            "Management of Businesses Finance and Accounting Management of Human Resources Global Commerce Innovation and Entrepreneurship Economics and Business Analytics",
             "Logistics and Supply Chain Project Management",
             "Information Systems for Digital Business",
-            "Management of Tourism and Hospitality",
-            "Management of Strategy"
+            "Management of Tourism and Hospitality Management of Strategy"
           ]
         },
         {
@@ -396,14 +384,10 @@
         {
           "t": "ul",
           "items": [
-            "The cost of tuition",
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transportation",
+            "The cost of tuition Lodging and utilities Food and groceries Public transportation",
             "Health Coverage for International Students (OSHC)",
             "Books and study guides",
-            "The cost of applying for a student visa",
-            "Emergency and personal costs"
+            "The cost of applying for a student visa Emergency and personal costs"
           ]
         },
         {
@@ -440,11 +424,7 @@
         {
           "t": "ul",
           "items": [
-            "Merit-based scholarships at universities",
-            "Scholarships for international students",
-            "Awards for academic excellence",
-            "Scholarships specific to faculty",
-            "tuition grants specific to a course",
+            "Merit-based scholarships at universities Scholarships for international students Awards for academic excellence Scholarships specific to faculty tuition grants specific to a course",
             "Scholarships from outside sources for qualified candidates"
           ]
         },
@@ -482,16 +462,10 @@
         {
           "t": "ul",
           "items": [
-            "Executive in Business Development",
-            "Executive in Marketing",
-            "Executive in Sales",
-            "Coordinator or Assistant for Human Resources",
-            "Assistant for Business Operations",
-            "Coordinator of Administration",
-            "Executive in Customer Relations",
+            "Executive in Business Development Executive in Marketing Executive in Sales",
+            "Coordinator or Assistant for Human Resources Assistant for Business Operations Coordinator of Administration Executive in Customer Relations",
             "Junior Accounts Assistant and Business Analyst",
-            "Assistant for Market Research and Project Coordinator",
-            "Assistant for Supply Chains",
+            "Assistant for Market Research and Project Coordinator Assistant for Supply Chains",
             "Owner of a small business or entrepreneur"
           ]
         },
@@ -510,16 +484,7 @@
         {
           "t": "ul",
           "items": [
-            "Financial services and banking",
-            "E-commerce and retail",
-            "Technology for information",
-            "Professional services and consulting",
-            "Production",
-            "Supply chain and logistics",
-            "Administration of healthcare",
-            "Learning",
-            "Tourism and hospitality",
-            "Digital marketing and advertising"
+            "Financial services and banking E-commerce and retail Technology for information Professional services and consulting Production Supply chain and logistics Administration of healthcare Learning Tourism and hospitality Digital marketing and advertising"
           ]
         },
         {
@@ -527,67 +492,6 @@
           "items": [
             "In order to gain specialized expertise, graduates may also think about pursuing professional certifications or postgraduate studies."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Indian Students Admission Procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Evaluation of the Profile",
-          "desc": "Examine your budget, career aspirations, academic path, English proficiency, and Class 12 scores."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Making a short list of courses",
-          "desc": "Determine which undergraduate business degrees are appropriate based on location, duration, specializations, and curriculum."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Verify Your Eligibility",
-          "desc": "Verify the prerequisites for subjects, English language proficiency, approved Indian board qualifications, and academic entry requirements."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Prepare the Document",
-          "desc": "Prepare your passport, academic credentials, transcripts, and, if necessary, your English test results."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Applying to Universities",
-          "desc": "Apply via an approved application method or the university's official website."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Letter of Offer",
-          "desc": "Examine the enrollment requirements, deadlines, tuition deposit, and terms of the offer."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Verification of Enrollment",
-          "desc": "Obtain the necessary enrollment paperwork and finish the necessary acceptance procedures."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Applying for a Student Visa",
-          "desc": "If applicable, prepare the necessary documentation and submit an application for an Australian student visa (subclass 500)."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Getting Ready Before Departure",
-          "desc": "Make travel, lodging, insurance, money, and orientation arrangements."
         }
       ]
     },
@@ -650,8 +554,7 @@
           "t": "ul",
           "items": [
             "Verification of Enrollment from a Qualified Educational Institution",
-            "Proof that satisfies the Genuine Student criterion",
-            "Evidence of financial capacity",
+            "Proof that satisfies the Genuine Student criterion Evidence of financial capacity",
             "Evidence in English, if applicable",
             "Health Coverage for International Students",
             "Requirements for character and health",

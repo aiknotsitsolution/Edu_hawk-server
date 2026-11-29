@@ -83,13 +83,9 @@
         {
           "t": "ul",
           "items": [
-            "\\\\LLB (Bachelor of Law)\\\\",
-            "\\\\BCL (Canon Law)\\\\",
-            "\\\\BCL Law & Business\\\\",
+            "\\\\LLB (Bachelor of Law)\\\\ \\\\BCL (Canon Law)\\\\ \\\\BCL Law & Business\\\\",
             "\\\\French or other language with Law\\\\",
-            "\\\\Law with History, Politics or Philosophy",
-            "\\\\Human Rights & Law\\\\",
-            "\\\\Law & Criminal Justice\\\\"
+            "\\\\Law with History, Politics or Philosophy \\\\Human Rights & Law\\\\ \\\\Law & Criminal Justice\\\\"
           ]
         },
         {
@@ -119,13 +115,9 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Master of Laws (LLM)\\\\",
-            "\\\\International Human Rights LLM\\\\",
-            "\\\\LLM International Business Law",
+            "\\\\Master of Laws (LLM)\\\\ \\\\International Human Rights LLM\\\\ \\\\LLM International Business Law",
             "Master of Laws in Corporate Law",
-            "\\\\LLM Intellectual Property Law and Information Technology",
-            "LLM in Environmental Laws",
-            "\\\\LL.M. in Maritime Law\\\\",
+            "\\\\LLM Intellectual Property Law and Information Technology LLM in Environmental Laws \\\\LL.M. in Maritime Law\\\\",
             "\\\\LLM Law of Technology and Innovation\\\\",
             "\\\\Postgraduate Diploma in Legal Studies\\\\ or legal specialization"
           ]
@@ -378,12 +370,8 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Housing and utilities\\\\",
-            "Groceries and food",
-            "\\\\Public transport",
-            "Books and materials for legal studies",
-            "\\\\Medical insurance\\\\, if applicable",
-            "\\\\Costs to yourself\\\\",
+            "\\\\Housing and utilities\\\\ Groceries and food \\\\Public transport",
+            "Books and materials for legal studies \\\\Medical insurance\\\\, if applicable \\\\Costs to yourself\\\\",
             "\\\\Visa and immigration costs\\\\ (where applicable)"
           ]
         },
@@ -467,9 +455,7 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Legal Secretary\\\\",
-            "\\\\Legal assistant\\\\",
-            "Law Researcher"
+            "\\\\Legal Secretary\\\\ \\\\Legal assistant\\\\ Law Researcher"
           ]
         },
         {
@@ -481,10 +467,7 @@
         {
           "t": "ul",
           "items": [
-            "Contract Administrator",
-            "\\\\Corporate Governance Assistant\\\\",
-            "\\\\Legal Executive",
-            "\\\\Researcher in Policy\\\\",
+            "Contract Administrator \\\\Corporate Governance Assistant\\\\ \\\\Legal Executive \\\\Researcher in Policy\\\\",
             "\\\\Solicitor\\\\ - meets professional requirements",
             "\\\\Barrister\\\\, if professional requirements are satisfied",
             "\\\\In-house Legal Counsel\\\\ with relevant qualifications and experience"

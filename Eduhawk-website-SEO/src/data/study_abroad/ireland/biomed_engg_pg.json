@@ -119,12 +119,9 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Tissue engineering and biomaterials\\\\",
-            "\\\\Bioinstrumentation and medical electronics\\\\",
-            "\\\\Medical imaging and signal processing\\\\",
-            "Medical Device Manufacturing",
-            "\\\\Numerical modeling and finite element analysis\\\\",
-            "\\\\Healthcare technology & innovation\\\\",
+            "\\\\Tissue engineering and biomaterials\\\\ \\\\Bioinstrumentation and medical electronics\\\\",
+            "\\\\Medical imaging and signal processing\\\\ Medical Device Manufacturing",
+            "\\\\Numerical modeling and finite element analysis\\\\ \\\\Healthcare technology & innovation\\\\",
             "Research methods and projects of biomedical engineering"
           ]
         },
@@ -364,8 +361,7 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Public transit\\\\",
-            "\\\\Medical insurance\\\\",
+            "\\\\Public transit\\\\ \\\\Medical insurance\\\\",
             "\\\\Visa and immigration expenses\\\\, where applicable",
             "\\\\Books equipment and personal expenses"
           ]
@@ -517,15 +513,8 @@
         {
           "t": "ul",
           "items": [
-            "Medical Devices\\\\",
-            "\\\\Research and Development Engineer\\\\",
-            "\\\\Medical Devices Electronics Engineer\\\\",
-            "\\\\Bio-mechanical engineer\\\\",
-            "\\\\Manufacturing Engineer\\\\",
-            "\\\\Quality Assurance (QA) Engineer\\\\",
-            "\\\\Design Assurance Engineer\\\\",
-            "Regulatory Affairs Associate / Specialist",
-            "\\\\Biomedical R\\&D Engineer"
+            "Medical Devices\\\\ \\\\Research and Development Engineer\\\\ \\\\Medical Devices Electronics Engineer\\\\ \\\\Bio-mechanical engineer\\\\ \\\\Manufacturing Engineer\\\\ \\\\Quality Assurance (QA) Engineer\\\\ \\\\Design Assurance Engineer\\\\",
+            "Regulatory Affairs Associate / Specialist \\\\Biomedical R\\&D Engineer"
           ]
         },
         {

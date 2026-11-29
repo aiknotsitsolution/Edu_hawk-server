@@ -95,31 +95,6 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Program",
-            "Estimated yearly cost"
-          ],
-          "rows": [
-            [
-              "",
-              ""
-            ],
-            [
-              "B.Arch",
-              "Rs 1 lakh-Rs 15 lakh"
-            ],
-            [
-              "M. Arch.",
-              "₹1 lakh-₹18 lakh"
-            ],
-            [
-              "Architecture programs at private institutions",
-              "Can be substantially higher"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "Swiss public universities may have comparatively moderate tuition fees, but fees can vary significantly between institutions and student categories. Some universities have different fee structures for international students, so applicants should check the current schedule before applying."
@@ -133,43 +108,6 @@
       "title": "Cost of Living In Switzerland",
       "lead": "Students may need around ₹12 lakh-₹30 lakh or more per year for tuition and living expenses combined. Costs may be higher in expensive cities or at institutions that charge higher international tuition fees.",
       "groups": [
-        {
-          "t": "table",
-          "headers": [
-            "Cost",
-            "Monthly cost estimate"
-          ],
-          "rows": [
-            [
-              "",
-              ""
-            ],
-            [
-              "Accommodation",
-              "₹60,000-₹1,30,000"
-            ],
-            [
-              "Food & Groceries",
-              "₹25,000-₹45,000"
-            ],
-            [
-              "Local transport",
-              "5,000-12,000 Rs."
-            ],
-            [
-              "Health Insurance",
-              "₹15,000-₹35,000"
-            ],
-            [
-              "Personal expenses",
-              "Rs. 10,000- Rs 25,000"
-            ],
-            [
-              "Books, printing and designing material",
-              "5,000-15,000"
-            ]
-          ]
-        },
         {
           "t": "p",
           "items": [
@@ -295,64 +233,45 @@
             "If you have a qualification in architecture, it can help you to pursue a career in design, planning, construction, research and the built environment. Your options for a career will depend on your degree, practical experience, local legislation, language skills and professional recognition.",
             "Popular Career Choices"
           ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Designer",
+              "desc": "Develop building concepts, make design proposals, coordinate technical requirements, and liaise with clients and construction teams."
+            },
+            {
+              "title": "Architectural Design",
+              "desc": "Create building concepts, drawings, layouts, visual presentations and design proposals."
+            },
+            {
+              "title": "Sustainability Design Consultant",
+              "desc": "Backing projects that promote energy efficiency, sustainable materials and the design of environmentally responsible buildings."
+            },
+            {
+              "title": "Planner \\- City",
+              "desc": "Engage in urban development projects, transport networks, public spaces and land-use planning."
+            },
+            {
+              "title": "BIM Specialist",
+              "desc": "Coordinate building information and enhance project collaboration with Building Information Modeling tools."
+            },
+            {
+              "title": "Interior Architect or Space Planner",
+              "desc": "Design interior spaces, layouts, materials, lighting and functional environments as required by the relevant role."
+            },
+            {
+              "title": "Architectural Visualization Expert",
+              "desc": "Develop 3D models, renderings, animations and digital presentations for design projects."
+            },
+            {
+              "title": "Construction Project Co-ordinator",
+              "desc": "Assist in planning, documentation, scheduling and coordination between design and construction teams."
+            }
+          ]
         }
       ]
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Designer",
-      "lead": "Develop building concepts, make design proposals, coordinate technical requirements, and liaise with clients and construction teams.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Architectural Design",
-      "lead": "Create building concepts, drawings, layouts, visual presentations and design proposals.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Sustainability Design Consultant",
-      "lead": "Backing projects that promote energy efficiency, sustainable materials and the design of environmentally responsible buildings.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Planner \\- City",
-      "lead": "Engage in urban development projects, transport networks, public spaces and land-use planning.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "BIM Specialist",
-      "lead": "Coordinate building information and enhance project collaboration with Building Information Modeling tools.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Interior Architect or Space Planner",
-      "lead": "Design interior spaces, layouts, materials, lighting and functional environments as required by the relevant role.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Architectural Visualization Expert",
-      "lead": "Develop 3D models, renderings, animations and digital presentations for design projects.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Construction Project Co-ordinator",
-      "lead": "Assist in planning, documentation, scheduling and coordination between design and construction teams.",
-      "groups": []
     },
     {
       "slot": "programs",
@@ -367,47 +286,6 @@
             "### 9\\. Salary and Career Opportunities after Studying Architecture in Switzerland",
             "The construction and design world in Switzerland is niche, and salaries depend on the employer, location, qualifications, experience, language skills and the job’s duties.",
             "The following figures are indicative gross annual salary ranges for planning purposes, converted approximately into Indian rupees. They don’t have guarantyd salaries or confirmed offers."
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Job title",
-            "Average annual salary (INR)"
-          ],
-          "rows": [
-            [
-              "",
-              ""
-            ],
-            [
-              "Junior Architectural Designer",
-              "45 Lakh – 65 Lakh"
-            ],
-            [
-              "Architect",
-              "₹60 lakh-₹95 lakh"
-            ],
-            [
-              "Sr. Architect",
-              "85 lakh-1.30 crore"
-            ],
-            [
-              "BIM Specialist",
-              "55 lakh- 95 lakh"
-            ],
-            [
-              "City Planner",
-              "₹55 lakh-₹90 lakh"
-            ],
-            [
-              "Sustainable Design Consultant",
-              "₹60Lakh-₹1Crore"
-            ],
-            [
-              "Architectural Project Manager",
-              "₹80 lakh-₹1.40 crore"
-            ]
           ]
         },
         {
@@ -434,8 +312,7 @@
             "Valid passport.",
             "Recent passport size photographs if required.",
             "Current CV / resume.",
-            "Contact and personal details",
-            "Application Materials",
+            "Contact and personal details Application Materials",
             "Online application form completed.",
             "Letter of motivation or statement of purpose.",
             "Letters of recommendation (if any)",
@@ -446,8 +323,7 @@
             "Proof of funds to cover tuition and living costs.",
             "Scholarship or sponsorship documents, if any.",
             "Student Visa Required Documents (Financial)",
-            "Visa & Accommodation Documents",
-            "University Admission Letter",
+            "Visa & Accommodation Documents University Admission Letter",
             "Forms and supporting documents for application.",
             "As requested accommodation details.",
             "Proof of health insurance (if applicable).",
@@ -455,48 +331,36 @@
             "Students should refer to the official university checklist and to the most recent Swiss visa guidance as the final source of reference for their applications.",
             "### 11\\. Common Questions About Architecture in Switzerland"
           ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Switzerland – is this a good place to study Architecture?",
+              "desc": "Yes. Switzerland is recognized for its strong technical education, architectural research, sustainable construction and innovative design culture. Students should compare program structure, language requirements, costs and professional recognition before choosing a university."
+            },
+            {
+              "title": "How much does it cost to study Architecture in Switzerland for Indian students?",
+              "desc": "Tuition fees for many public-university routes can range from ₹1 lakh to ₹18 lakh a year; some private courses could be much more expensive. Students should budget to spend around ₹12 lakh-₹30 lakh or more annually, including living expenses, depending on the institution and city."
+            },
+            {
+              "title": "Can I study Architecture in Switzerland after 12th grade?",
+              "desc": "Yes, Indian students can look at bachelor’s programs but admission is not automatic. Some universities require certain academic subjects, extra qualifications or exams, language proficiency and portfolio materials."
+            },
+            {
+              "title": "Does Switzerland require IELTS for Architecture?",
+              "desc": "Not everyone has to do IELTS. English language programs may require IELTS, TOEFL or other evidence of proficiency. German, French or Italian language programs may require proficiency in the language concerned. Requirements differ by institution."
+            }
+          ]
         }
       ]
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Switzerland – is this a good place to study Architecture?",
-      "lead": "Yes. Switzerland is recognized for its strong technical education, architectural research, sustainable construction and innovative design culture. Students should compare program structure, language requirements, costs and professional recognition before choosing a university.",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "How much does it cost to study Architecture in Switzerland for Indian students?",
-      "lead": "Tuition fees for many public-university routes can range from ₹1 lakh to ₹18 lakh a year; some private courses could be much more expensive. Students should budget to spend around ₹12 lakh-₹30 lakh or more annually, including living expenses, depending on the institution and city.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Can I study Architecture in Switzerland after 12th grade?",
-      "lead": "Yes, Indian students can look at bachelor’s programs but admission is not automatic. Some universities require certain academic subjects, extra qualifications or exams, language proficiency and portfolio materials.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Does Switzerland require IELTS for Architecture?",
-      "lead": "Not everyone has to do IELTS. English language programs may require IELTS, TOEFL or other evidence of proficiency. German, French or Italian language programs may require proficiency in the language concerned. Requirements differ by institution.",
-      "groups": []
     },
     {
       "slot": "programs",
       "eyebrow": "Academic Guide",
       "title": "Can I practice as an architect in Switzerland after graduation?",
       "lead": "Maybe, but just because you graduate from a university does not mean you will find a job, a work permit or the right to work freely in a profession. Applicants should check work authorization, employer requirements, language expectations and applicable professional recognition rules.",
-      "groups": [
-        {
-          "t": "p",
-          "items": []
-        }
-      ]
+      "groups": []
     }
   ],
   "faqs": [],

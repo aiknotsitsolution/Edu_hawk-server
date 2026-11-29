@@ -188,8 +188,7 @@
           "t": "ul",
           "items": [
             "Master of Biotechnology Philosophy",
-            "Master of Molecular Biology Philosophy",
-            "Biotechnology Doctor of Philosophy",
+            "Master of Molecular Biology Philosophy Biotechnology Doctor of Philosophy",
             "Biomedical Science Doctor of Philosophy",
             "Doctor of Philosophy in Genetics",
             "Molecular Biology Doctor of Philosophy",
@@ -256,19 +255,9 @@
         {
           "t": "ul",
           "items": [
-            "Biotechnology in Medicine",
-            "Molecular Biotechnology",
-            "Bioinformatics, Genomics, and Genetic Engineering",
-            "Pharmaceutical Biotechnology",
-            "Biotechnology in Industry",
-            "Biotechnology in Agriculture",
-            "Plant Biotechnology",
-            "Animal Biotechnology",
-            "Biotechnology in the Environment",
-            "Biotechnology in Food",
-            "Artificial Biology",
-            "Research on Stem Cells and Regenerative Medicine",
-            "Drug Development and Discovery"
+            "Biotechnology in Medicine Molecular Biotechnology",
+            "Bioinformatics, Genomics, and Genetic Engineering Pharmaceutical Biotechnology Biotechnology in Industry Biotechnology in Agriculture Plant Biotechnology Animal Biotechnology Biotechnology in the Environment Biotechnology in Food Artificial Biology",
+            "Research on Stem Cells and Regenerative Medicine Drug Development and Discovery"
           ]
         },
         {
@@ -299,11 +288,8 @@
         {
           "t": "ul",
           "items": [
-            "earning a Class 12 diploma or its equivalent.",
-            "necessary academic credentials or a comparable entrance score.",
-            "Depending on the curriculum, pertinent scientific courses include biology, chemistry, mathematics, and physics.",
-            "proficiency in English.",
-            "any further requirements unique to the university."
+            "earning a Class 12 diploma or its equivalent. necessary academic credentials or a comparable entrance score.",
+            "Depending on the curriculum, pertinent scientific courses include biology, chemistry, mathematics, and physics. proficiency in English. any further requirements unique to the university."
           ]
         },
         {
@@ -327,16 +313,7 @@
         {
           "t": "ul",
           "items": [
-            "Biotechnology",
-            "Life sciences and biology",
-            "Microbiology",
-            "Genetics and Biochemistry",
-            "Molecular biology",
-            "Science of biomedicine",
-            "Chemistry",
-            "Pharmacy",
-            "Bioinformatics in agricultural science",
-            "Engineering in biomedicine",
+            "Biotechnology Life sciences and biology Microbiology Genetics and Biochemistry Molecular biology Science of biomedicine Chemistry Pharmacy Bioinformatics in agricultural science Engineering in biomedicine",
             "Other relevant scientific fields that the institution has approved"
           ]
         },
@@ -386,10 +363,7 @@
         {
           "t": "ul",
           "items": [
-            "Results for undergraduate studies in class 12.",
-            "pertinent scientific topics.",
-            "prior academic standing for postgraduate courses.",
-            "test results in English.",
+            "Results for undergraduate studies in class 12. pertinent scientific topics. prior academic standing for postgraduate courses. test results in English.",
             "For research degrees, research experience is required.",
             "Further evaluations, if necessary."
           ]
@@ -479,13 +453,9 @@
           "items": [
             "Estimated cost of living",
             "Students ought to set up money for:",
-            "Lodging and utilities",
-            "Food and meals",
-            "Public transportation",
-            "Internet and mobile phone",
+            "Lodging and utilities Food and meals Public transportation Internet and mobile phone",
             "Books, study materials, and lab equipment",
-            "Health Coverage for International Students",
-            "Travel and personal costs"
+            "Health Coverage for International Students Travel and personal costs"
           ]
         },
         {
@@ -511,12 +481,10 @@
           "t": "ul",
           "items": [
             "Merit-based scholarships at universities",
-            "Scholarships for international students' tuition",
-            "Faculty-specific honors",
+            "Scholarships for international students' tuition Faculty-specific honors",
             "Scholarships for research for qualified postgraduate candidates",
             "Scholarships related to certain studies",
-            "Opportunities for outside finance for education",
-            "scholarships provided by the government, when appropriate"
+            "Opportunities for outside finance for education scholarships provided by the government, when appropriate"
           ]
         },
         {
@@ -547,103 +515,13 @@
         {
           "t": "ul",
           "items": [
-            "Research Assistant in Biotechnology",
-            "Technician in the Laboratory",
+            "Research Assistant in Biotechnology Technician in the Laboratory",
             "A research scientist with the necessary training and background",
             "Roles in the Molecular Biology Laboratory",
-            "Roles in the Microbiology Laboratory",
-            "Assistant for Biomedical Research",
-            "Technician for Bioprocessing",
-            "Analyst for Quality Control",
-            "Associate for Quality Assurance",
-            "Coordinator of Clinical Research",
-            "Associate in Pharmaceutical Research",
-            "Associate in Regulatory Affairs",
-            "A bioinformatics analyst with the necessary computational abilities",
-            "Roles in agricultural biotechnology",
-            "Roles in food biotechnology",
-            "Roles in environmental biotechnology",
+            "Roles in the Microbiology Laboratory Assistant for Biomedical Research Technician for Bioprocessing Analyst for Quality Control Associate for Quality Assurance Coordinator of Clinical Research Associate in Pharmaceutical Research Associate in Regulatory Affairs",
+            "A bioinformatics analyst with the necessary computational abilities Roles in agricultural biotechnology Roles in food biotechnology Roles in environmental biotechnology",
             "Scientific Project Coordinator and Research and Development Associate"
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Indian Students Admission Procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Select your course",
-          "desc": "Choose from an undergraduate degree, a master's program, a specialized graduate degree, or a research degree."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Decide on a specialty",
-          "desc": "Depending on your interests, investigate medical biotechnology, genetics, molecular biology, industrial biotechnology, agricultural biotechnology, or bioinformatics."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Verify your academic eligibility",
-          "desc": "Examine your grades, prerequisite coursework, prior degree requirements, and any criteria for research experience."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Evaluate colleges",
-          "desc": "Take into account the location, research opportunities, lab facilities, course structure, tuition costs, and eligibility for overseas students."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Fulfill the English language requirements",
-          "desc": "If necessary, take an approved English test and verify the component requirements and score."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Get your paperwork ready",
-          "desc": "Gather academic records, passport information, English-language test results, and any other necessary paperwork."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Submit a university application",
-          "desc": "Apply on the official university website or, if appropriate, through an authorized representative."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Examine your proposal",
-          "desc": "Verify the course name, length, campus, costs, admission date, terms, and deadline for acceptance."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Look into funding and scholarships",
-          "desc": "Examine scholarships for research, grants from other sources, and university rewards."
-        },
-        {
-          "t": "step",
-          "step": 10,
-          "title": "Make financial and medical arrangements",
-          "desc": "Budget for living expenses, travel, tuition, and the necessary overseas student health insurance."
-        },
-        {
-          "t": "step",
-          "step": 11,
-          "title": "Submit a student visa application",
-          "desc": "Provide the necessary paperwork and adhere to the current Australian Department of Home Affairs procedure."
-        },
-        {
-          "t": "step",
-          "step": 12,
-          "title": "Get ready to go",
-          "desc": "Make travel, lodging, enrollment, and any necessary laboratory safety or university induction arrangements."
         }
       ]
     },
@@ -664,9 +542,7 @@
             "A valid passport",
             "Certificates and marksheets for classes 10 and 12",
             "Transcripts and a bachelor's degree certificate, if available; master's degree records, if applicable; and the results of any English-language tests",
-            "If necessary, a personal statement or a statement of purpose",
-            "Curriculum vitae, upon request",
-            "When necessary, academic references",
+            "If necessary, a personal statement or a statement of purpose Curriculum vitae, upon request When necessary, academic references",
             "Research proposal for specific research initiatives",
             "Proof of relevant research experience, if any",
             "Documents needed for scholarship applications",
@@ -698,12 +574,9 @@
         {
           "t": "ul",
           "items": [
-            "Verification of Enrollment",
-            "Proof of financial capability",
-            "Requirement for genuine students",
+            "Verification of Enrollment Proof of financial capability Requirement for genuine students",
             "Health Coverage for International Students",
-            "Evidence in English, where appropriate",
-            "Character and identity documents",
+            "Evidence in English, where appropriate Character and identity documents",
             "Exams for health, if requested",
             "Rules, fees, and financial requirements for visas are subject to change. Before submitting an application, candidates should review the current prerequisites.",
             "It is not possible to guarantee both university admission and visa acceptance. The ultimate decision on visas is made by the Australian government."

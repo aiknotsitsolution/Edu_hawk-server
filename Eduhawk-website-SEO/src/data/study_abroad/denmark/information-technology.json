@@ -70,46 +70,6 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Cost",
-            "Bachelor's",
-            "Master's"
-          ],
-          "rows": [
-            [
-              "",
-              "",
-              ""
-            ],
-            [
-              "Tuition fees per annum",
-              "₹6-15 lakhs",
-              "₹8-18 lakhs"
-            ],
-            [
-              "Monthly living expenses",
-              "₹80,000 – ₹1.30 lakh",
-              "₹80,000 – ₹1.30 lakh"
-            ],
-            [
-              "Cost of living per year",
-              "₹9.6-15.6 lakh",
-              "₹9.6-15.6 lakh"
-            ],
-            [
-              "Typical time",
-              "3 year",
-              "2 yrs"
-            ],
-            [
-              "Estimated Total Cost",
-              "₹47-92 lakh",
-              "₹35-70 lakh"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "These are estimates for illustration purposes only and are not official university quotes. Actual costs vary by institution and program, and living costs depend on accommodation and personal spending. Students should also look into scholarships, tuition-fee waivers and current financial requirements for residence permits.",
@@ -119,13 +79,6 @@
           ]
         }
       ]
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Select your degree: Choose a bachelor's or master's program based on your qualifications and career interests.",
-      "lead": "",
-      "groups": []
     },
     {
       "slot": "universities",
@@ -169,13 +122,6 @@
       "groups": []
     },
     {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Eligibility check: Check academic prerequisites, language requirements, fees and deadlines.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "admission",
       "eyebrow": "Application Checklist",
       "title": "Prepare the documents: Collect academic certificates, transcripts and English-language test scores if required.",
@@ -192,27 +138,6 @@
           ]
         }
       ]
-    },
-    {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Receive admission decision: The university verifies your eligibility and supporting documents.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "Take the deal : Confirm the requirements and make any tuition deposit.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "visa",
-      "eyebrow": "Visa & Regulations",
-      "title": "Application for a residence permit: Do the following to obtain a student residence permit for Denmark.",
-      "lead": "",
-      "groups": []
     },
     {
       "slot": "programs",
@@ -235,11 +160,7 @@
           "t": "list",
           "items": [
             "Software Developer",
-            "IT Support Specialist Systems Administrator",
-            "Web Developer",
-            "Database Admin",
-            "Cyber Security Analyst",
-            "Cloud Engineer Data Analyst",
+            "IT Support Specialist Systems Administrator Web Developer Database Admin Cyber Security Analyst Cloud Engineer Data Analyst",
             "IT Project Manager System or Software Architect"
           ]
         },
@@ -256,8 +177,7 @@
           "t": "list",
           "items": [
             "Passport valid",
-            "Marksheets of Class 10 and Class 12",
-            "Certificate of School Leaving",
+            "Marksheets of Class 10 and Class 12 Certificate of School Leaving",
             "Mandatory courses and grade certificates",
             "English language test results, if required",
             "Statement of purpose (if required)",
@@ -273,13 +193,9 @@
         {
           "t": "list",
           "items": [
-            "A valid passport",
-            "Certificate of Bachelor Degree",
-            "Studies transcript",
-            "Current CV or resume",
+            "A valid passport Certificate of Bachelor Degree Studies transcript Current CV or resume",
             "Statement of purpose or motivation letter (if applicable) English language test results (if applicable)",
-            "Letters of recommendation, if required",
-            "Prerequisite Assessment Course Descriptions",
+            "Letters of recommendation, if required Prerequisite Assessment Course Descriptions",
             "Details of relevant projects/work experience (if applicable)"
           ]
         },

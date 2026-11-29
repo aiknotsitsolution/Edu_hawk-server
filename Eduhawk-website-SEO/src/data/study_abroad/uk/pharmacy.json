@@ -120,11 +120,7 @@
           "t": "ul",
           "items": [
             "Master of Pharmacy (MPharm)",
-            "MPharm with Foundation Year",
-            "Pharmaceutical Science",
-            "Pharmacology",
-            "Medicinal Chemistry",
-            "Pharmaceutical and Cosmetic Science"
+            "MPharm with Foundation Year Pharmaceutical Science Pharmacology Medicinal Chemistry Pharmaceutical and Cosmetic Science"
           ]
         },
         {
@@ -148,13 +144,9 @@
         {
           "t": "ul",
           "items": [
-            "MSc Clinical Pharmacy",
-            "MSc Pharmaceutical Science",
-            "MSc Pharmacology",
+            "MSc Clinical Pharmacy MSc Pharmaceutical Science MSc Pharmacology",
             "Drug Discovery and Development (MSc)",
-            "MSc Pharmaceutical Technology",
-            "MSc Drug Development",
-            "MPhil in Pharmaceutical Sciences",
+            "MSc Pharmaceutical Technology MSc Drug Development MPhil in Pharmaceutical Sciences",
             "PhD in Pharmacy or Pharmaceutical Sciences"
           ]
         }

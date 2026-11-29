@@ -135,7 +135,7 @@
         {
           "t": "p",
           "items": [
-            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey.."
+            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey."
           ]
         },
         {
@@ -161,11 +161,7 @@
         {
           "t": "ul",
           "items": [
-            "Management of Businesses Entrepreneurship",
-            "Digital marketing and marketing",
-            "International Commerce",
-            "Management and Leadership",
-            "Fundamentals of Finance"
+            "Management of Businesses Entrepreneurship Digital marketing and marketing International Commerce Management and Leadership Fundamentals of Finance"
           ]
         },
         {
@@ -177,11 +173,7 @@
         {
           "t": "ul",
           "items": [
-            "Fundamentals of Artificial Intelligence Data Science",
-            "Programming computers",
-            "The Basics of Cybersecurity",
-            "Robotics",
-            "Environmental Science"
+            "Fundamentals of Artificial Intelligence Data Science Programming computers The Basics of Cybersecurity Robotics Environmental Science"
           ]
         },
         {
@@ -193,10 +185,8 @@
         {
           "t": "ul",
           "items": [
-            "Graphic Design Photography",
-            "Animation",
-            "Workshops on Architecture and Design",
-            "Fashion Design"
+            "Graphic Design Photography Animation",
+            "Workshops on Architecture and Design Fashion Design"
           ]
         },
         {
@@ -208,10 +198,7 @@
         {
           "t": "ul",
           "items": [
-            "English in general The use of academic English",
-            "Preparing for the IELTS",
-            "The French language",
-            "Speaking in Public"
+            "English in general The use of academic English Preparing for the IELTS The French language Speaking in Public"
           ]
         },
         {
@@ -245,20 +232,6 @@
       "eyebrow": "Academic Pathways",
       "title": "Canada's Best Universities and Institutions to Consider for Summer Courses",
       "lead": "Researching Canadian summer schools, continuing education, intellectual enrichment, and short-term learning opportunities can begin with the following establishments.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Pathways",
-      "title": "Toronto Metropolitan University in Ontario - Summer academic and professional programs",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Pathways",
-      "title": "Simon Fraser University in British Columbia - Summer courses and continuing studies",
-      "lead": "",
       "groups": []
     },
     {
@@ -368,8 +341,7 @@
             "A current passport. If necessary, academic transcripts or school records.",
             "Test results in either English or French, as appropriate.",
             "A statement of interest, upon request. -CV or resume for professional programs, if necessary.",
-            "When appropriate, a portfolio for creative classes.",
-            "if necessary, an application fee or tuition deposit"
+            "When appropriate, a portfolio for creative classes. if necessary, an application fee or tuition deposit"
           ]
         }
       ]
@@ -387,32 +359,6 @@
               "t": "Short Academic Course",
               "d": "CAD 500–3,000+ per course"
             }
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Specialized or University Summer Program",
-            "CAD 1,000–6,000+ per program"
-          ],
-          "rows": [
-            [
-              "Language Course Tuition",
-              "CAD 250–800+ per week"
-            ]
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "High School Summer Program",
-            "CAD 1,500–6,000+ per program"
-          ],
-          "rows": [
-            [
-              "Accommodation",
-              "CAD 800–1,800+ per month"
-            ]
           ]
         },
         {

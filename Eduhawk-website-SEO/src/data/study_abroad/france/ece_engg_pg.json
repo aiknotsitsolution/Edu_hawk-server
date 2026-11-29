@@ -81,15 +81,8 @@
           "items": [
             "Mobile and Telecommunications Communications",
             "Digital Signal and Image Processing",
-            "Integrated Circuit Design and Microelectronic Design",
-            "Connected and Embedded Devices",
-            "Radio Frequency Engineering",
-            "Optical Communications and Photonics",
-            "IoT (Internet of Things)",
-            "Communication Systems & Computer Networks",
-            "Electrical Instrumentation and Controls",
-            "Nanoelectronics and Semiconductor Devices",
-            "AI Signal Processing"
+            "Integrated Circuit Design and Microelectronic Design Connected and Embedded Devices Radio Frequency Engineering Optical Communications and Photonics IoT (Internet of Things)",
+            "Communication Systems & Computer Networks Electrical Instrumentation and Controls Nanoelectronics and Semiconductor Devices AI Signal Processing"
           ]
         },
         {
@@ -314,13 +307,8 @@
         {
           "t": "ul",
           "items": [
-            "Design Engineer Electronics",
-            "Telecommunications Engineer",
-            "RF Engineer",
-            "DSP Engineer",
-            "Embedded Software Engineer",
-            "VLSI / Integrated Circuit Design Engineer",
-            "Test Engineer in Semiconductors"
+            "Design Engineer Electronics Telecommunications Engineer RF Engineer DSP Engineer Embedded Software Engineer",
+            "VLSI / Integrated Circuit Design Engineer Test Engineer in Semiconductors"
           ]
         },
         {
@@ -332,10 +320,7 @@
         {
           "t": "ul",
           "items": [
-            "IoT System Engineer",
-            "Engineer, Optical Communication",
-            "Hardware Verification Engineer",
-            "Engineer, Research & Development"
+            "IoT System Engineer Engineer, Optical Communication Hardware Verification Engineer Engineer, Research & Development"
           ]
         },
         {

@@ -43,20 +43,6 @@
   ],
   "sections": [
     {
-      "slot": "admission",
-      "eyebrow": "Application Checklist",
-      "title": "Gather Documents: Collect academic certificates, marksheets, identification, and any required language test results.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Apply through University Admissions in Sweden or the university's own application route.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "universities",
       "eyebrow": "Top Swedish Universities",
       "title": "Top Universities to Consider in Sweden",
@@ -220,55 +206,6 @@
             "Graduates can work in the fields of mechanical design, product development, manufacturing, automotive engineering, materials engineering, quality control and industrial production. Career opportunities are subject to technical skills, experience, employer requirements and applicable work authorization.",
             "Students can connect with Edu-Hawk Worldwide for study-abroad assistance to get information on Mechanical Engineering Universities in Sweden, eligibility, admission process and Mechanical Engineering Fees in Sweden."
           ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "SEO keyword",
-            "Usage"
-          ],
-          "rows": [
-            [
-              "",
-              ""
-            ],
-            [
-              "Best Bachelor's in Mechanical Engineering in Sweden for Indian Students (Primary)",
-              "2"
-            ],
-            [
-              "Study Mechanical Engineering in Sweden",
-              "3"
-            ],
-            [
-              "Mechanical Engineering Courses in Sweden",
-              "1"
-            ],
-            [
-              "Mechanical Engineering Universities in Sweden",
-              "3"
-            ],
-            [
-              "Mechanical Engineering Eligibility in Sweden",
-              "2"
-            ],
-            [
-              "Mechanical Engineering Admission Requirements in Sweden",
-              "2"
-            ],
-            [
-              "Mechanical Engineering Fees in Sweden",
-              "2"
-            ],
-            [
-              "Edu-Hawk Worldwide",
-              "2"
-            ]
-          ]
-        },
-        {
-          "t": "p",
-          "items": []
         }
       ]
     }

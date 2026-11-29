@@ -74,18 +74,13 @@
         {
           "t": "ul",
           "items": [
-            "Mathematics and applied maths",
-            "General and organic chemistry",
+            "Mathematics and applied maths General and organic chemistry",
             "Fundamentals of engineering and physics",
-            "Numerical Methods and Computer Science",
-            "Thermodynamics applied",
-            "Transport phenomena and fluid mechanics",
-            "Chemical engineering of reaction",
-            "Separation and Purification Techniques",
+            "Numerical Methods and Computer Science Thermodynamics applied",
+            "Transport phenomena and fluid mechanics Chemical engineering of reaction Separation and Purification Techniques",
             "Design of industrial plants and processes",
             "Industrial safety and process control",
-            "Resource efficiency and environmental sustainability",
-            "Technical projects, laboratory work"
+            "Resource efficiency and environmental sustainability Technical projects, laboratory work"
           ]
         },
         {
@@ -687,12 +682,7 @@
           "t": "ul",
           "items": [
             "Chemistry Engineering",
-            "Chemical and Sustainable Processes Engineering",
-            "Engineering - Environmental",
-            "Materials Engineering",
-            "Energy Engineering",
-            "Biochemical or Industrial Biotechnologies",
-            "Engineering Process and Plant"
+            "Chemical and Sustainable Processes Engineering Engineering - Environmental Materials Engineering Energy Engineering Biochemical or Industrial Biotechnologies Engineering Process and Plant"
           ]
         },
         {
@@ -810,8 +800,7 @@
             "Passport valid",
             "Class 10th and 12th certificates and marksheets",
             "School leaving certificate or equivalent",
-            "Entrance-test result or registration, whichever is applicable",
-            "Language-proficiency certificate (if required)",
+            "Entrance-test result or registration, whichever is applicable Language-proficiency certificate (if required)",
             "Passport photos",
             "University application and supporting documents",
             "Certified translations or legalization of academic documents (if necessary)",

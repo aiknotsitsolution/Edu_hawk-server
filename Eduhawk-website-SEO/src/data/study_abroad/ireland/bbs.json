@@ -516,12 +516,9 @@
             "\\\\Assistant Human Resources.",
             "\\\\Operations co-ordinator\\\\",
             "Accounts Assistants.",
-            "\\\\Customer Service or Customer Success Associate.\\\\",
-            "\\\\Business Support Officer\\\\",
+            "\\\\Customer Service or Customer Success Associate.\\\\ \\\\Business Support Officer\\\\",
             "Recruitment Coordinator.",
-            "\\\\Executive Administration\\\\",
-            "\\\\Project Co-ordinator.\\\\",
-            "\\\\Graduate Management Trainee\\\\"
+            "\\\\Executive Administration\\\\ \\\\Project Co-ordinator.\\\\ \\\\Graduate Management Trainee\\\\"
           ]
         },
         {
@@ -581,13 +578,6 @@
           ]
         }
       ]
-    },
-    {
-      "slot": "language",
-      "eyebrow": "Language Proficiency",
-      "title": "English-language test results as required.",
-      "lead": "",
-      "groups": []
     },
     {
       "slot": "overview",

@@ -948,14 +948,6 @@
           ]
         },
         {
-          "t": "table",
-          "headers": ["University Type", "Approximate Tuition / Year", "Approximate INR Equivalent"],
-          "rows": [
-            ["Public Universities", "€900 – €4,000", "₹97,200 – ₹4,32,000"],
-            ["Private Institutions", "€6,000 – €20,000+", "₹6,48,000 – ₹21,60,000+"]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "These numbers are general planning estimates for higher education in Italy. These are not confirmed fees for all the biotechnology program."
@@ -989,17 +981,6 @@
           "t": "p",
           "items": [
             "Also, students should also plan their monthly expenses while studying in Italy."
-          ]
-        },
-        {
-          "t": "table",
-          "headers": ["Expense", "Monthly Cost Estimate"],
-          "rows": [
-            ["Accommodation", "€300 – €600"],
-            ["Food & Groceries", "€150 – €250"],
-            ["Local Transport", "€25 – €60"],
-            ["Utilities & Personal Expenses", "€100 – €200"],
-            ["Total Estimated", "€700 – €1,100"]
           ]
         },
         {
@@ -1073,73 +1054,6 @@
           "items": [
             "Always check the latest university fee schedule before you accept an admission offer."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Biotechnology Admission Process in Italy",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Select Your Specialization",
-          "desc": "Decide if you want to study medical, pharmaceutical, molecular, industrial, agricultural or environmental biotechnology."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Universities Listing",
-          "desc": "Compare universities by course subjects, language of instruction, lab facilities, research opportunities and fees."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Confirm Academic Eligibility",
-          "desc": "Check your previous qualification and academic subjects against the entry requirements of the university."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Review application deadlines",
-          "desc": "Visit the university's official website and check the deadlines for the applications for the academic year you are interested in."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Get your documents ready",
-          "desc": "Gather your academic certificates, transcripts, passport, language test results and other documents required by the university."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Complete the University Application",
-          "desc": "Fill the application form and submit the required documents. Some Programs may require an entrance test, interview or additional assessment."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Get the Admission Decision",
-          "desc": "Once the university has considered your application it will notify you of its decision to admit you. If accepted, please follow the instructions from the university to confirm and register."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Finish Pre-Enrollment",
-          "desc": "International students who require a study visa generally need to go through the appropriate pre-enrolment process via Universitaly. How exactly depends on the student's university and situation."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "How to Obtain a Student Visa",
-          "desc": "Submit the necessary documents to the appropriate Italian diplomatic mission. \"Getting accepted into a university doesn't mean you'll get a visa."
-        },
-        {
-          "t": "step",
-          "step": 10,
-          "title": "Getting ready for arrival",
-          "desc": "Plan for accommodation, insurance, travel and other necessary arrangements before you move to Italy. Students must follow the official portal Universitaly, the admission notices of the universities and the consular instructions applicable. Edu-Hawk Worldwide helps learners comprehend the admission process, compare the right universities and organize their application documents."
         }
       ]
     },

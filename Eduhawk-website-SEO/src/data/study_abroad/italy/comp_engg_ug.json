@@ -110,15 +110,7 @@
         {
           "t": "ul",
           "items": [
-            "Programming and algorithms",
-            "Calculus and linear algebra",
-            "Computer architecture",
-            "Digital logic",
-            "Operating systems",
-            "Computer networks",
-            "Electronics",
-            "Embedded systems",
-            "Software engineering fundamentals"
+            "Programming and algorithms Calculus and linear algebra Computer architecture Digital logic Operating systems Computer networks Electronics Embedded systems Software engineering fundamentals"
           ]
         },
         {
@@ -160,13 +152,7 @@
         {
           "t": "ul",
           "items": [
-            "Artificial intelligence foundations",
-            "Cybersecurity fundamentals",
-            "Data science foundations",
-            "Robotics and automation",
-            "Electronics and communication systems",
-            "Embedded computing",
-            "Internet of Things technologies"
+            "Artificial intelligence foundations Cybersecurity fundamentals Data science foundations Robotics and automation Electronics and communication systems Embedded computing Internet of Things technologies"
           ]
         },
         {
@@ -318,11 +304,9 @@
           "items": [
             "Exact title of the degree and curriculum Language of instruction: Italian or English",
             "Entrance exams and selection criteria",
-            "Eligibility for Indian 12th Class Qualifications",
-            "Bursaries and tuition fees",
+            "Eligibility for Indian 12th Class Qualifications Bursaries and tuition fees",
             "City, accommodation and living costs",
-            "Laboratory facilities and project possibilities",
-            "Postgraduate study options"
+            "Laboratory facilities and project possibilities Postgraduate study options"
           ]
         },
         {
@@ -485,10 +469,7 @@
         {
           "t": "ul",
           "items": [
-            "Mathematics",
-            "Logic and reasoning",
-            "Basic scientific knowledge",
-            "Problem-solving",
+            "Mathematics Logic and reasoning Basic scientific knowledge Problem-solving",
             "Other topics in the official test syllabus"
           ]
         },
@@ -707,8 +688,7 @@
           "t": "ul",
           "items": [
             "University merit-based scholarships",
-            "Regional scholarships and student benefits",
-            "Tuition reductions or exemptions",
+            "Regional scholarships and student benefits Tuition reductions or exemptions",
             "Other financial support for eligible international students"
           ]
         },
@@ -816,18 +796,7 @@
         {
           "t": "ul",
           "items": [
-            "Junior Software Developer",
-            "Computer Engineering Trainee",
-            "Systems Support Engineer",
-            "Junior Network Engineer",
-            "Embedded Systems Trainee",
-            "Hardware Testing Assistant",
-            "Quality Assurance Tester",
-            "Junior Systems Analyst",
-            "IT Support Specialist",
-            "Automation Engineering Assistant",
-            "Technical Project Assistant",
-            "Junior Application Developer"
+            "Junior Software Developer Computer Engineering Trainee Systems Support Engineer Junior Network Engineer Embedded Systems Trainee Hardware Testing Assistant Quality Assurance Tester Junior Systems Analyst IT Support Specialist Automation Engineering Assistant Technical Project Assistant Junior Application Developer"
           ]
         }
       ]

@@ -83,14 +83,11 @@
           "items": [
             "The Bachelor of Business Management degree",
             "The Bachelor of Business Administration degree",
-            "Combining marketing and business management",
-            "Management of International Business",
+            "Combining marketing and business management Management of International Business",
             "Placement Year and Business Management",
             "The Master of Business Management program",
-            "The Master of Science in International Business Management",
-            "MSc Management",
-            "MSc in Human Resource Management",
-            "MSc in Marketing Management",
+            "The Master of Science in International Business Management MSc Management",
+            "MSc in Human Resource Management MSc in Marketing Management",
             "The Master of Business Administration (MBA) program"
           ]
         },
@@ -103,16 +100,9 @@
         {
           "t": "ul",
           "items": [
-            "The field of international business",
-            "The management of marketing",
-            "The management of human resources",
-            "The management of finances",
-            "Business Analytics",
-            "Innovation and Entrepreneurship",
-            "Supply Chain Management and Operations",
-            "The management of projects",
-            "Strategic Management",
-            "Digital Business Management"
+            "The field of international business The management of marketing",
+            "The management of human resources The management of finances Business Analytics Innovation and Entrepreneurship",
+            "Supply Chain Management and Operations The management of projects Strategic Management Digital Business Management"
           ]
         }
       ]
@@ -259,8 +249,7 @@
         {
           "t": "ul",
           "items": [
-            "IELTS Academic",
-            "The TOEFL iBT",
+            "IELTS Academic The TOEFL iBT",
             "The Pearson Academic English Test (PTE Academic)",
             "Additional credentials or proof in English that the institution accepts"
           ]
@@ -284,8 +273,7 @@
         {
           "t": "ul",
           "items": [
-            "A statement of purpose or personal statement",
-            "Academic references",
+            "A statement of purpose or personal statement Academic references",
             "Curriculum vitae for specific postgraduate courses",
             "Details about work experience for certain MBA programs",
             "Interview or other application materials, if needed"
@@ -468,15 +456,8 @@
         {
           "t": "ul",
           "items": [
-            "An executive in business development",
-            "Business Analyst",
-            "The marketing executive",
-            "Coordinator of Operations",
-            "The Human Resources Officer",
-            "The coordinator of the project",
-            "Consultant for Management",
-            "The manager of operations",
-            "Manager of Business"
+            "An executive in business development Business Analyst The marketing executive Coordinator of Operations The Human Resources Officer",
+            "The coordinator of the project Consultant for Management The manager of operations Manager of Business"
           ]
         },
         {

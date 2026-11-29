@@ -76,9 +76,7 @@
         {
           "t": "list",
           "items": [
-            "IELTS Academic",
-            "TOEFL iBT",
-            "PTE Academic",
+            "IELTS Academic TOEFL iBT PTE Academic",
             "Other university-approved English proficiency qualifications"
           ]
         },
@@ -94,8 +92,7 @@
             "Accommodation: Students may choose student housing, shared apartments, or private accommodation.",
             "Living Expenses: Monthly expenses include food, transportation, utilities, personal expenses, and other necessities.",
             "Additional Costs: Students should also consider visa expenses, health insurance, travel, academic materials, and residence permit-related expenses.",
-            "Scholarships and Financial Assistance",
-            "Indian students may explore:"
+            "Scholarships and Financial Assistance Indian students may explore:"
           ]
         },
         {
@@ -159,16 +156,7 @@
         {
           "t": "list",
           "items": [
-            "Computer Engineer",
-            "Software Engineer",
-            "Computer Systems Engineer",
-            "Embedded Systems Engineer",
-            "Hardware Engineer",
-            "Network Engineer",
-            "Electronics Engineer",
-            "Cybersecurity Engineer",
-            "IT Systems Engineer",
-            "Artificial Intelligence Engineer"
+            "Computer Engineer Software Engineer Computer Systems Engineer Embedded Systems Engineer Hardware Engineer Network Engineer Electronics Engineer Cybersecurity Engineer IT Systems Engineer Artificial Intelligence Engineer"
           ]
         },
         {

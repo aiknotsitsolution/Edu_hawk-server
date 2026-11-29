@@ -85,15 +85,9 @@
         {
           "t": "ul",
           "items": [
-            "Bachelor's degree in Business Administration",
-            "Bachelor's degree in Business",
-            "Bachelor's in Commerce",
-            "Bachelor's degree in Management",
-            "Bachelor's degree in International Business",
-            "Bachelor's degree in Marketing",
-            "Bachelor's degree in Accounting",
-            "Bachelor's degree in Business Analytics",
-            "Bachelor's degree in Entrepreneurship",
+            "Bachelor's degree in Business Administration Bachelor's degree in Business Bachelor's in Commerce Bachelor's degree in Management",
+            "Bachelor's degree in International Business Bachelor's degree in Marketing Bachelor's degree in Accounting",
+            "Bachelor's degree in Business Analytics Bachelor's degree in Entrepreneurship",
             "Bachelor's degree in Human Resource Management"
           ]
         },
@@ -127,8 +121,7 @@
           "items": [
             "Australian credentials that are accepted internationally",
             "Opportunities for hands-on, industry-focused learning",
-            "Improvement of leadership and communication abilities",
-            "exposure to global business operations",
+            "Improvement of leadership and communication abilities exposure to global business operations",
             "Possibilities to investigate various business specializations",
             "Presentations, case studies, and group projects",
             "Possibilities for establishing professional networks",
@@ -220,16 +213,10 @@
         {
           "t": "ul",
           "items": [
-            "Management of Businesses",
-            "Finance and Accounting",
-            "Management of Human Resources",
-            "Business Analytics for International Business",
-            "Innovation and Entrepreneurship",
-            "Logistics and Supply Chain",
-            "Economics of Project Management",
+            "Management of Businesses Finance and Accounting Management of Human Resources",
+            "Business Analytics for International Business Innovation and Entrepreneurship Logistics and Supply Chain Economics of Project Management",
             "Information Systems for Digital Business",
-            "Management of Tourism and Hospitality",
-            "Management of Strategy",
+            "Management of Tourism and Hospitality Management of Strategy",
             "A Bachelor of Business or BBA does not offer every specialization. Some demand enrollment in a different degree program."
           ]
         }
@@ -284,9 +271,7 @@
         {
           "t": "ul",
           "items": [
-            "Academic TOEFL",
-            "iBT IELTS",
-            "Academic PTE",
+            "Academic TOEFL iBT IELTS Academic PTE",
             "Additional exams that the university accepts"
           ]
         },
@@ -325,8 +310,7 @@
           "t": "ul",
           "items": [
             "Academic results for class 12",
-            "Proof of fluency in English",
-            "Extra scholarly documents",
+            "Proof of fluency in English Extra scholarly documents",
             "When necessary, a personal declaration",
             "Findings from a recognized worldwide pathway program or qualification, if any"
           ]
@@ -372,14 +356,10 @@
         {
           "t": "ul",
           "items": [
-            "The cost of tuition",
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transportation",
+            "The cost of tuition Lodging and utilities Food and groceries Public transportation",
             "Health Coverage for International Students (OSHC)",
             "Study aids, stationery, and books",
-            "The cost of applying for a student visa",
-            "Emergency and personal costs"
+            "The cost of applying for a student visa Emergency and personal costs"
           ]
         },
         {
@@ -416,10 +396,7 @@
         {
           "t": "ul",
           "items": [
-            "Merit-based scholarships at universities",
-            "Scholarships for international students",
-            "Awards for academic excellence",
-            "Scholarships specific to faculty",
+            "Merit-based scholarships at universities Scholarships for international students Awards for academic excellence Scholarships specific to faculty",
             "Grants for tuition fees related to a course",
             "Scholarships from outside sources for qualified pupils"
           ]
@@ -457,26 +434,13 @@
         {
           "t": "ul",
           "items": [
-            "Executive in Business Development",
-            "Executive in Marketing",
-            "Coordinator or Assistant for Human Resources",
-            "Executive in Sales",
-            "Assistant for Business Operations",
-            "Executive in Customer Relations",
+            "Executive in Business Development Executive in Marketing",
+            "Coordinator or Assistant for Human Resources Executive in Sales Assistant for Business Operations Executive in Customer Relations",
             "Accounts Assistant, Junior Business Analyst, and Administrative Coordinator",
             "Assistant for Market Research and Project Coordinator",
             "Owner of a small business or entrepreneur",
             "Certain roles in accounting, finance, and analysis call for further technical expertise, applicable credentials, or professional certification.",
-            "Sectors to Investigate",
-            "Financial services and banking",
-            "E-commerce and retail",
-            "Technology for information",
-            "Professional services and consulting",
-            "Production",
-            "Supply chain and logistics",
-            "Administration of healthcare",
-            "Tourism and hospitality",
-            "Digital marketing and advertising"
+            "Sectors to Investigate Financial services and banking E-commerce and retail Technology for information Professional services and consulting Production Supply chain and logistics Administration of healthcare Tourism and hospitality Digital marketing and advertising"
           ]
         },
         {
@@ -484,67 +448,6 @@
           "items": [
             "To increase their job prospects, graduates might also seek professional certifications, postgraduate studies, or specialized training."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Indian Students Admission Procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Evaluation of the Profile",
-          "desc": "Examine your finances, future professional aspirations, academic path, English proficiency, and Class 12 scores."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Choosing a Course",
-          "desc": "Examine undergraduate business degrees according to their curricula, specializations, length, location, and cost of tuition."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Verify Your Eligibility",
-          "desc": "Verify topic prerequisites, approved Indian board qualifications, academic standards, and English language proficiency."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Prepare the Document",
-          "desc": "Prepare your passport, academic transcripts, certificates from classes 10 and 12, and, if necessary, the results of your English tests."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Applying to Universities",
-          "desc": "Apply via an approved application channel or the university's official application portal."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Letter of Offer",
-          "desc": "Examine the terms of the offer, the tuition deposit, the deadlines, and any additional prerequisites for enrollment."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Verification of Enrollment",
-          "desc": "Obtain the necessary enrollment paperwork and finish the necessary acceptance procedures."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Applying for a Student Visa",
-          "desc": "If applicable, prepare the required paperwork and submit an application for an Australian student visa (subclass 500)."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Getting Ready Before Departure",
-          "desc": "Make travel, lodging, insurance, money, and orientation arrangements."
         }
       ]
     },
@@ -603,8 +506,7 @@
           "t": "ul",
           "items": [
             "Verification of Enrollment from a Qualified Educational Institution",
-            "Proof that satisfies the Genuine Student criterion",
-            "Evidence of financial capacity",
+            "Proof that satisfies the Genuine Student criterion Evidence of financial capacity",
             "Evidence in English, if applicable",
             "Health Coverage for International Students",
             "Requirements for character and health",

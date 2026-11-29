@@ -224,8 +224,7 @@
             "\\\\Public transport.",
             "\\\\Mobile phone or Internet.",
             "\\\\Health insurance.",
-            "\\\\Books, software, and course materials\\\\",
-            "\\\\Personal expenses and entertainment.\\\\"
+            "\\\\Books, software, and course materials\\\\ \\\\Personal expenses and entertainment.\\\\"
           ]
         },
         {
@@ -503,13 +502,6 @@
       "eyebrow": "Course Overview",
       "title": "Proof of relevant \\\\working experience.",
       "lead": "9. \\\\Certified translations\\\\ of documents not issued in English, if needed.",
-      "groups": []
-    },
-    {
-      "slot": "visa",
-      "eyebrow": "Visa & Immigration",
-      "title": "Proof of financial resources and health insurance as required by the immigration authorities.",
-      "lead": "",
       "groups": []
     }
   ],

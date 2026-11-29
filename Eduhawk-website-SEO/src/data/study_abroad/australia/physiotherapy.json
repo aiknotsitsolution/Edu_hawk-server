@@ -182,17 +182,10 @@
         {
           "t": "ul",
           "items": [
-            "Physiotherapy for the Musculoskeletal System",
-            "Physiotherapy for Sports",
-            "Physiotherapy for the nervous system",
-            "Physiotherapy for Cardiorespiratory Conditions",
-            "Physiotherapy for Children",
-            "Physical therapy for the elderly",
-            "Rehabilitation for Orthopedics",
-            "Physiotherapy for Women's Health",
-            "Support for Rehabilitation and Disability",
-            "Pain Control",
-            "Physiotherapy in the Community",
+            "Physiotherapy for the Musculoskeletal System Physiotherapy for Sports",
+            "Physiotherapy for the nervous system Physiotherapy for Cardiorespiratory Conditions Physiotherapy for Children",
+            "Physical therapy for the elderly Rehabilitation for Orthopedics Physiotherapy for Women's Health",
+            "Support for Rehabilitation and Disability Pain Control Physiotherapy in the Community",
             "Research and Academic Practice in Exercise and Movement Science"
           ]
         }
@@ -221,8 +214,7 @@
             "Earning a Class 12 diploma or its equivalent.",
             "Biology and chemistry are common examples of pertinent scientific courses; some programs may focus on mathematics or physics.",
             "Necessary academic credentials or a comparable selection score.",
-            "Proficiency in English.",
-            "any further requirements unique to the university."
+            "Proficiency in English. any further requirements unique to the university."
           ]
         },
         {
@@ -241,10 +233,7 @@
           "t": "ul",
           "items": [
             "an acknowledged bachelor's degree.",
-            "Anatomy, physiology, and other specific disciplines are examples of prerequisite university courses.",
-            "a minimal grade-point average.",
-            "proficiency in English.",
-            "more records, interviews, or evaluations as necessary."
+            "Anatomy, physiology, and other specific disciplines are examples of prerequisite university courses. a minimal grade-point average. proficiency in English. more records, interviews, or evaluations as necessary."
           ]
         },
         {
@@ -299,12 +288,8 @@
         {
           "t": "ul",
           "items": [
-            "Academic scores for class 12.",
-            "requirements for relevant subjects.",
-            "academic results comparable to those of a university.",
-            "Prior bachelor's degree outcomes for graduate-level courses.",
-            "test results in English.",
-            "interviews or other evaluations, if necessary."
+            "Academic scores for class 12. requirements for relevant subjects. academic results comparable to those of a university.",
+            "Prior bachelor's degree outcomes for graduate-level courses. test results in English. interviews or other evaluations, if necessary."
           ]
         }
       ]
@@ -389,94 +374,12 @@
         },
         {
           "t": "h4",
-          "text": "Estimated Annual Tuition Fees"
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Program Level",
-            "Estimated Annual Tuition (AUD)",
-            "Standard Course Duration"
-          ],
-          "rows": [
-            [
-              "Bachelor of Physiotherapy",
-              "AUD 38,000 – AUD 48,000 / year",
-              "4 Years Full-Time"
-            ],
-            [
-              "Bachelor of Physiotherapy (Honours)",
-              "AUD 39,000 – AUD 49,000 / year",
-              "4 Years Full-Time"
-            ],
-            [
-              "Doctor of Physiotherapy (DPT)",
-              "AUD 46,000 – AUD 56,000 / year",
-              "3 Years Full-Time"
-            ],
-            [
-              "Master of Physiotherapy (Graduate Entry)",
-              "AUD 44,000 – AUD 54,000 / year",
-              "2 Years Full-Time"
-            ],
-            [
-              "Master of Specialist Physiotherapy",
-              "AUD 40,000 – AUD 50,000 / year",
-              "1 – 2 Years Full-Time"
-            ],
-            [
-              "PhD in Physiotherapy & Rehabilitation",
-              "AUD 36,000 – AUD 46,000 / year",
-              "3 – 4 Years Full-Time"
-            ]
-          ]
-        },
-        {
-          "t": "h4",
           "text": "Estimated Living and Clinical Expenses"
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Expense Category",
-            "Estimated Cost (AUD)",
-            "Details & Notes"
-          ],
-          "rows": [
-            [
-              "Living & Accommodation",
-              "AUD 20,000 – AUD 29,710 / year",
-              "Rental accommodation, utilities, groceries, and daily transit"
-            ],
-            [
-              "Overseas Student Health Cover (OSHC)",
-              "AUD 600 – AUD 850 / year",
-              "Mandatory medical and hospital insurance for student visa holders"
-            ],
-            [
-              "Clinical Uniforms & Equipment",
-              "AUD 300 – AUD 650",
-              "Clinical polo, scrubs, reflex hammer, stethoscope & goniometer"
-            ],
-            [
-              "Immunisations & Placement Clearances",
-              "AUD 300 – AUD 600",
-              "Hospital placement verification, Working with Children Check & CPR"
-            ],
-            [
-              "Textbooks & Study Supplies",
-              "AUD 500 – AUD 1,000 / year",
-              "Anatomy atlases, medical journals, and digital simulation access"
-            ]
-          ]
         },
         {
           "t": "pills",
           "items": [
-            "Lodging and utilities",
-            "Food and meals",
-            "Public transportation",
-            "Internet and mobile phone",
+            "Lodging and utilities Food and meals Public transportation Internet and mobile phone",
             "Textbooks, tools, and study supplies",
             "Health Coverage for International Students (OSHC)",
             "Clinical placement uniforms & kits",
@@ -500,8 +403,7 @@
           "t": "ul",
           "items": [
             "Merit scholarships at universities",
-            "Scholarships for international students' tuition",
-            "Faculty-specific honors",
+            "Scholarships for international students' tuition Faculty-specific honors",
             "Scholarships for research for qualified postgraduate candidates",
             "Funding programs for external education"
           ]
@@ -539,12 +441,9 @@
         {
           "t": "ul",
           "items": [
-            "if the Australian Physiotherapy Council currently accredits the program.",
-            "whether the Physiotherapy Board of Australia has approved the program for the appropriate registration pathway.",
+            "if the Australian Physiotherapy Council currently accredits the program. whether the Physiotherapy Board of Australia has approved the program for the appropriate registration pathway.",
             "Whether clinical education and placements are necessary for the course.",
-            "Is there anything else grads need to do in order to register?",
-            "whether the candidate satisfies the relevant English language requirement.",
-            "if their particular situation calls for any further registration procedures."
+            "Is there anything else grads need to do in order to register? whether the candidate satisfies the relevant English language requirement. if their particular situation calls for any further registration procedures."
           ]
         },
         {
@@ -569,17 +468,10 @@
         {
           "t": "ul",
           "items": [
-            "Physiotherapist in a hospital",
-            "Physiotherapist in Private Practice",
-            "Physiotherapist for Rehabilitation",
-            "Roles in sports physical therapy",
-            "Physiotherapist for Community Health",
-            "Roles in musculoskeletal physical therapy",
-            "Roles in Neurological Rehabilitation",
-            "Roles in pediatric physical therapy",
-            "Roles in Aged-Care Physiotherapy",
-            "Rehabilitation science research assistant",
-            "Coordinator of Clinical Research",
+            "Physiotherapist in a hospital Physiotherapist in Private Practice Physiotherapist for Rehabilitation",
+            "Roles in sports physical therapy Physiotherapist for Community Health",
+            "Roles in musculoskeletal physical therapy Roles in Neurological Rehabilitation",
+            "Roles in pediatric physical therapy Roles in Aged-Care Physiotherapy Rehabilitation science research assistant Coordinator of Clinical Research",
             "Research positions in academia or universities following additional studies",
             "Support roles for health programs and rehabilitation"
           ]
@@ -589,79 +481,6 @@
           "items": [
             "While comparable research or support roles may have differing qualifications, certain positions need registration as a physiotherapist. Registration, experience, employer requirements, and open positions all play a role in employment."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Indian Students Admission Procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Select your route",
-          "desc": "Choose between applying through a graduate-entry program after earning a bachelor's degree or studying physiotherapy after Class 12."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Verify your academic eligibility",
-          "desc": "Examine academic equivalency, subject prerequisites, grades, and any other selection requirements."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Confirm your professional certification",
-          "desc": "Verify the precise course and campus using the most recent official accreditation and approval data."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Evaluate colleges and prices",
-          "desc": "Examine the length of the course, the cost of tuition, the location, clinical placements, scholarships, and living expenses."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Fulfilll the English language requirements",
-          "desc": "Verify the university's score criteria, including component scores, by taking an approved exam."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Get your paperwork ready",
-          "desc": "Gather academic records, passport information, English-language test results, and any other paperwork the school requests."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Send in the application",
-          "desc": "Apply on the official university website or, if appropriate, through an authorized representative."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Examine your proposal",
-          "desc": "Verify the program's name, campus, costs, terms, admission date, and acceptance deadline."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Make financial and medical arrangements",
-          "desc": "Make plans for living expenses, travel, tuition, and the necessary overseas student health insurance."
-        },
-        {
-          "t": "step",
-          "step": 10,
-          "title": "Submit a student visa application",
-          "desc": "Provide the necessary paperwork and adhere to the most recent Australian Department of Home Affairs procedure."
-        },
-        {
-          "t": "step",
-          "step": 11,
-          "title": "Get ready to go",
-          "desc": "Make travel, lodging, enrollment, and any placement or compliance checks required by the university."
         }
       ]
     },
@@ -682,10 +501,8 @@
             "A valid passport",
             "Certificates and marksheets for classes 10 and 12",
             "Transcripts and a bachelor's degree certificate, if any, as well as the results of any English language tests",
-            "If necessary, a personal statement or a statement of purpose",
-            "Academic citations, if necessary",
-            "Curriculum vitae for appropriate graduate courses",
-            "Proof of prerequisite courses",
+            "If necessary, a personal statement or a statement of purpose Academic citations, if necessary",
+            "Curriculum vitae for appropriate graduate courses Proof of prerequisite courses",
             "Financial records for the application for a visa",
             "Application materials for scholarships, if relevant",
             "Accept and confirm the enrollment.",
@@ -716,12 +533,9 @@
         {
           "t": "ul",
           "items": [
-            "Verification of Enrollment",
-            "Proof of financial capability",
-            "Requirement for genuine students",
+            "Verification of Enrollment Proof of financial capability Requirement for genuine students",
             "Health Coverage for International Students",
-            "Evidence in English, where appropriate",
-            "Character and identity documents"
+            "Evidence in English, where appropriate Character and identity documents"
           ]
         },
         {

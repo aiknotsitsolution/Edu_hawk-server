@@ -123,20 +123,11 @@
         {
           "t": "ul",
           "items": [
-            "The Design of Advanced Vehicles",
-            "Automotive Systems Engineering",
-            "Dynamics and Control of Vehicles",
-            "Powertrain Systems for Automobiles",
+            "The Design of Advanced Vehicles Automotive Systems Engineering",
+            "Dynamics and Control of Vehicles Powertrain Systems for Automobiles",
             "Technology for Electric and Hybrid Vehicles",
-            "Energy Storage and Battery Systems",
-            "Mechatronics in Automobiles",
-            "Fluid Dynamics Computation",
-            "Aerodynamics of Vehicles",
-            "Lightweight Structures and Materials",
-            "Automobile Production",
-            "Safety and Crashworthiness of Vehicles",
-            "Computer-Assisted Engineering",
-            "Eco-Friendly Transportation",
+            "Energy Storage and Battery Systems Mechatronics in Automobiles Fluid Dynamics Computation Aerodynamics of Vehicles Lightweight Structures and Materials Automobile Production",
+            "Safety and Crashworthiness of Vehicles Computer-Assisted Engineering Eco-Friendly Transportation",
             "Methods of Research and Dissertation"
           ]
         }
@@ -495,15 +486,7 @@
         {
           "t": "ul",
           "items": [
-            "Engineer for Automobiles",
-            "Engineer for Vehicle Design",
-            "Engineer for Electric Vehicles",
-            "Engineer for Powertrains",
-            "Engineer for Vehicle Dynamics",
-            "Engineer for Automotive Mechatronics",
-            "Engineer for Automotive Manufacturing",
-            "Engineer for Motorsports",
-            "Engineer for Automotive Simulation",
+            "Engineer for Automobiles Engineer for Vehicle Design Engineer for Electric Vehicles Engineer for Powertrains Engineer for Vehicle Dynamics Engineer for Automotive Mechatronics Engineer for Automotive Manufacturing Engineer for Motorsports Engineer for Automotive Simulation",
             "Engineer for Research and Development"
           ]
         },
@@ -582,8 +565,7 @@
           "items": [
             "If requested, the class 10 marksheet and certificate.",
             "If requested, the class 12 marksheet and certificate.",
-            "A provisional or bachelor's degree certificate.",
-            "undergraduate academic transcripts and marksheets.",
+            "A provisional or bachelor's degree certificate. undergraduate academic transcripts and marksheets.",
             "Certificates of further academic qualifications, if any."
           ]
         },

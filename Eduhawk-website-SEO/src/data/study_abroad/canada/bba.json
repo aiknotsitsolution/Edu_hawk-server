@@ -55,7 +55,7 @@
   "overview": [
     "An undergraduate degree called a Bachelor of Business Administration (BBA) is intended to familiarize students with business concepts, management techniques, finance, marketing, accounting, and organizational operations.",
     "Universities and a few other institutions in Canada provide undergraduate business programs. A BBA may involve classroom instruction, business simulations, group projects, internships, case studies, and chances to learn about various business roles, depending on the school.",
-    "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey.."
+    "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey."
   ],
   "universities": [
     {
@@ -101,80 +101,48 @@
         {
           "t": "p",
           "items": [
-            "Universities and a few other institutions in Canada provide undergraduate business programs. A BBA may involve classroom instruction, business simulations, group projects, internships, case studies, and chances to learn about various business roles, depending on the school."
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey.."
+            "Universities and colleges across Canada provide internationally recognized undergraduate business programs. A Canadian BBA provides classroom instruction, business simulations, team consulting projects, and paid co-op internships to equip students for global corporate leadership."
           ]
         },
         {
           "t": "h4",
-          "text": "Main Advantages of Pursuing a BBA in Canada"
-        }
-      ]
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Robust Business Underpinnings",
-      "lead": "Students gain knowledge about how businesses function, how choices are made, and how many divisions affect the success of the company.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Real-World Education",
-      "lead": "Students are assisted in applying principles learned in the classroom to actual business situations through assignments, case studies, presentations, and projects.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Pathways",
-      "title": "Opportunities for BBA Specialization",
-      "lead": "Students may select fields including accounting, finance, marketing, human resources, international business, or business analytics, depending on the university.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Leadership and Communication Capabilities",
-      "lead": "Presentations and group projects foster the growth of leadership, problem-solving, professional communication, and teamwork skills.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Global Exposure",
-      "lead": "Students' viewpoints can be expanded and cross-cultural communication can be enhanced by studying alongside peers from diverse backgrounds.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Experiential Learning and Internships",
-      "lead": "Industry projects, co-ops, and internships are a few examples of programs. The program and institution determine availability and eligibility.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Getting Ready for Additional Education",
-      "lead": "Subject to the applicable admission requirements, graduates may take into consideration an MBA, a specialized master's degree, or professional credentials.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Innovation and Entrepreneurship",
-      "lead": "Aspiring business owners can have a better understanding of market research, budgeting, business planning, consumer needs, and business development with the aid of business",
-      "groups": [
+          "text": "Key Advantages of Pursuing a BBA in Canada"
+        },
         {
-          "t": "p",
+          "t": "cards",
           "items": [
-            "Education."
+            {
+              "title": "Robust Business Underpinnings",
+              "desc": "Gain comprehensive expertise across finance, marketing, corporate strategy, operations, and organizational management to understand how modern enterprises scale."
+            },
+            {
+              "title": "Real-World Applied Education",
+              "desc": "Apply classroom theory to live commercial challenges through business simulations, real-client projects, case competitions, and executive presentations."
+            },
+            {
+              "title": "High-Demand Specializations",
+              "desc": "Customize your degree in specialized disciplines including Accounting, Finance, Marketing, Business Analytics, Human Resources, and Supply Chain Management."
+            },
+            {
+              "title": "Executive Leadership & Communication",
+              "desc": "Develop executive presentation, cross-cultural collaboration, and strategic problem-solving skills essential for multinational corporate environments."
+            },
+            {
+              "title": "Global Diversity & Networking",
+              "desc": "Study alongside ambitious peers from over 100 countries, building a valuable international network for future global careers."
+            },
+            {
+              "title": "Co-op & Experiential Internships",
+              "desc": "Participate in structured, paid co-op work terms with leading Canadian and North American employers to graduate with relevant work experience."
+            },
+            {
+              "title": "Postgraduate & Credential Pathways",
+              "desc": "Build a strong foundation for top-tier MBA programs, specialized Master's degrees, or professional certifications such as CPA (Chartered Professional Accountant) or CFA."
+            },
+            {
+              "title": "Innovation & Entrepreneurship",
+              "desc": "Access campus startup incubators, venture funding mentorship, and business development resources to launch and scale your own business."
+            }
           ]
         }
       ]
@@ -183,141 +151,63 @@
       "slot": "programs",
       "eyebrow": "Academic Pathways",
       "title": "Canadian BBA Programs and Specializations",
-      "lead": "Core business courses are typically combined with electives, projects, and specialization choices in BBA programs. Each university has different course names.",
+      "lead": "Canadian BBA curricula combine fundamental business cores with electives, group projects, and industry-tailored specializations.",
       "groups": [
         {
-          "t": "p",
-          "items": [
-            "Fundamental BBA Topics"
-          ]
+          "t": "h4",
+          "text": "Core Curriculum Modules"
         },
         {
           "t": "ul",
           "items": [
-            "Fundamentals of Management Accounting for finances",
-            "Accounting for Managers",
-            "Economics of Business",
-            "The study of business mathematics",
-            "Business Statistics",
-            "Principles of Marketing",
-            "Organizational Conduct",
-            "Management of Human Resources",
-            "Communication in Business",
-            "Business Finance",
-            "Management of Operations",
-            "Business Law",
-            "Entrepreneurship",
-            "Information Systems for Businesses",
-            "The Management of Strategy",
-            "Methods of Business Research"
+            "Financial Accounting and Management Accounting",
+            "Managerial Economics & Micro/Macro Principles",
+            "Business Mathematics & Applied Statistics",
+            "Principles of Marketing & Consumer Behaviour",
+            "Organizational Behaviour and Strategic Leadership",
+            "Human Resource Management",
+            "Corporate Finance & Investment Analysis",
+            "Operations and Supply Chain Management",
+            "Canadian and International Business Law",
+            "Management Information Systems & Data Analytics",
+            "Strategic Management & Business Policy",
+            "Business Research Methodologies"
           ]
         },
         {
-          "t": "p",
+          "t": "h4",
+          "text": "Top BBA Specializations in Canada"
+        },
+        {
+          "t": "ul",
           "items": [
-            "Canada's Most Popular BBA Specializations"
+            "Finance BBA: Corporate valuation, investment banking, portfolio management, and financial markets.",
+            "Marketing BBA: Digital marketing strategy, brand management, consumer insights, and market research.",
+            "Accounting BBA: Financial auditing, taxation, managerial accounting, and CPA preparatory pathway.",
+            "Human Resource Management BBA: Talent acquisition, organizational development, labour relations, and workplace policy.",
+            "International Business BBA: Global trade, cross-border marketing, international finance, and multinational management.",
+            "Business Analytics BBA: Big data analysis, predictive modeling, decision analytics, and business intelligence.",
+            "Entrepreneurship BBA: New venture creation, venture capital, product prototyping, and business planning.",
+            "Supply Chain & Operations BBA: Global procurement, logistics network design, inventory strategy, and operations research.",
+            "General Management BBA: Comprehensive executive preparation across cross-functional enterprise management.",
+            "Management Information Systems (MIS) BBA: Enterprise systems (ERP), cybersecurity, IT strategy, and cloud computing."
           ]
         }
       ]
     },
     {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Finance BBA",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Marketing BBA",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Accounting BBA",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Human Resource Management BBA",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "International Business BBA",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Business Analytics BBA",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Entrepreneurship BBA",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Supply Chain Management BBA",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Management BBA",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Information Systems BBA",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "universities",
       "eyebrow": "Top Canadian Universities",
       "title": "Canadian Universities to Consider for BBA and Undergraduate Business Studies",
-      "lead": "You might look into the following universities for undergraduate business education. Degree titles vary, and not all universities grant a BBA.",
+      "lead": "Explore leading Canadian universities offering AACSB and EQUIS-accredited undergraduate management degrees.",
       "groups": [
         {
           "t": "p",
           "items": [
-            "Manitoba University - Examine the requirements for entry, various specialties, and undergraduate business and management programs."
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Metropolitan University of Toronto - Examine the curriculum, experiential learning, and admissions standards for undergraduate business-related degrees."
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Carleton University - Examine choices for management studies and undergraduate business programs."
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Ottawa University - Examine the Telfer School of Management's undergraduate management program."
+            "Manitoba University (Asper School of Business) - Comprehensive BBA programs with renowned co-op placement options and competitive tuition.",
+            "Metropolitan University of Toronto (Ted Rogers School of Management) - Located in Canada's financial capital, offering extensive industry connections.",
+            "Carleton University (Sprott School of Business) - Recognized for international business education, entrepreneurship, and internship integration.",
+            "Ottawa University (Telfer School of Management) - Elite bilingual business education with triple-crown global accreditation."
           ]
         }
       ],
@@ -360,127 +250,70 @@
       "slot": "eligibility",
       "eyebrow": "Admission Criteria",
       "title": "Qualifications for BBA Studies in Canada",
-      "lead": "",
+      "lead": "Admission requirements vary by institution and province, but international students generally need strong secondary school credentials and proven English language proficiency.",
       "groups": [
         {
-          "t": "p",
-          "items": [
-            "Educational Background"
-          ]
+          "t": "h4",
+          "text": "Academic Qualifications"
         },
         {
           "t": "p",
           "items": [
-            "In most cases, Indian candidates must have completed Class 12 or an equivalent secondary school qualification that the university recognizes."
+            "Indian candidates must have completed Higher Secondary Certificate (Class 12) from CBSE, CISCE (ISC), or a recognized State Board.",
+            "Most competitive Canadian business schools require a minimum overall aggregate of 70% to 85% in Class 12.",
+            "Mathematics at the Class 12 level is strictly required or strongly recommended by most university business faculties (such as Finance and Analytics specializations)."
           ]
         },
         {
-          "t": "p",
-          "items": [
-            "Necessary Topics"
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Each university has different requirements. At the senior secondary level, certain business programs either mandate or suggest mathematics. Others might outline specific academic requirements."
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Students should verify if the courses they took in Class 12 meet the prerequisites for the program of their choice"
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Proficiency in English"
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "International candidates may need to take the TOEFL, PTE Academic, IELTS Academic, or another exam that the school accepts."
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Under certain circumstances, some universities might grant exemptions. Verify the current policy at all times."
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Extra Conditions"
-          ]
+          "t": "h4",
+          "text": "English Language Proficiency Requirements"
         },
         {
           "t": "ul",
           "items": [
-            "Depending on the organization, candidates can require:",
-            "A personal statement or an additional application A profile of the school or details about grades Academic references, upon request For certain shows, an interview or video response Additional documents or a portfolio for unique pathways"
+            "IELTS Academic: Overall score of 6.5 (with no individual band below 6.0).",
+            "TOEFL iBT: Minimum overall score of 86 to 90 (sub-scores of 20+).",
+            "PTE Academic: Overall score of 58 to 65+.",
+            "Duolingo English Test (DET): 115 to 125+ (accepted by select universities)."
+          ]
+        },
+        {
+          "t": "h4",
+          "text": "Additional Evaluation Components"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Statement of Purpose (SOP) or supplemental application essay explaining business motivation and career objectives.",
+            "Two Letters of Recommendation (Academic references from school teachers or counsellors).",
+            "Video interview or timed supplementary assessment (required by competitive schools like Rotman, Desautels, or Sauder).",
+            "Co-curricular and leadership achievements profile."
           ]
         }
       ]
     },
     {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Canada's BBA Admission Requirements",
-      "lead": "",
+      "slot": "admission",
+      "eyebrow": "Application Journey",
+      "title": "Canada's BBA Admission & Documentation Requirements",
+      "lead": "Prepare all required personal, academic, and financial documents to submit a complete, competitive application.",
       "groups": [
         {
-          "t": "p",
-          "items": [
-            "Academic Writings"
-          ]
-        },
-        {
-          "t": "ul",
-          "items": [
-            "Certificate and marksheet for Class 10 When available, the Class 12 certificate and marksheet Official transcripts of education",
-            "Predicted grades, if submitted prior to final results and approved by the school",
-            "When necessary, certified translations"
-          ]
-        },
-        {
           "t": "h4",
-          "text": "Documents in Languages"
+          "text": "Essential Application Documents"
         },
         {
           "t": "ul",
           "items": [
-            "Test results in English, if necessary If relevant, evidence of exemption"
-          ]
-        },
-        {
-          "t": "h4",
-          "text": "Documents for Applications"
-        },
-        {
-          "t": "ul",
-          "items": [
-            "Finished the online application Details of the passport A personal statement or additional answers, if necessary When asked, academic references - Receipt for the application fee"
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Additional Conditions"
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Certain colleges might ask for an interview, further academic details, or necessary information. Institutions and programs have different requirements."
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Students should confirm final-result deadlines, conditional admission procedures, and the conditions for turning a conditional offer into a final offer before applying before finishing Class 12."
+            "Class 10 Grade Report and Passing Certificate.",
+            "Class 12 Grade Report and Passing Certificate (or Predicted Grades issued by school if results are pending).",
+            "Official academic transcripts with certified English translations (if issued in regional languages).",
+            "Official English language proficiency test report (IELTS / TOEFL / PTE / Duolingo).",
+            "Valid International Passport (minimum validity of 6 months beyond intended stay).",
+            "Statement of Purpose (SOP) / Personal Essay.",
+            "Academic Letters of Recommendation (LOR).",
+            "Updated Student Resume / CV highlighting extracurricular leadership.",
+            "Proof of payment for institutional application fees."
           ]
         }
       ]
@@ -488,358 +321,155 @@
     {
       "slot": "tuition",
       "eyebrow": "Tuition & Living Costs",
-      "title": "The cost of a BBA in Canada",
-      "lead": "",
+      "title": "Estimated Cost of a BBA in Canada",
+      "lead": "Tuition and living expenses vary by university tier, province, and lifestyle choices. Below is a realistic budgetary estimate.",
       "groups": [
         {
           "t": "dl",
           "pairs": [
             {
-              "t": "Annual international tuition",
-              "d": "CAD 25,000–60,000+"
+              "t": "Annual International Tuition",
+              "d": "CAD $18,000 – $45,000 / Year"
             },
             {
-              "t": "Accommodation",
-              "d": "CAD 800–2,000+ per month"
+              "t": "On/Off-Campus Accommodation",
+              "d": "CAD $800 – $1,800 / Month"
+            },
+            {
+              "t": "Food & Personal Living Costs",
+              "d": "CAD $350 – $650 / Month"
+            },
+            {
+              "t": "Books, Supplies & Study Materials",
+              "d": "CAD $800 – $1,500 / Year"
+            },
+            {
+              "t": "Mandatory Student Health Insurance",
+              "d": "CAD $600 – $1,200 / Year (varies by province)"
             }
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Food and personal costs",
-            "CAD 300–700+ a month"
-          ],
-          "rows": [
-            [
-              "Local transportation",
-              "CAD 80–180+ monthly"
-            ],
-            [
-              "Books and educational resources",
-              "CAD 500–1,500+ annually"
-            ],
-            [
-              "Health insurance",
-              "varies by institution and province"
-            ]
           ]
         },
         {
           "t": "p",
           "items": [
-            "These are not official fees, but rather general budgetary estimations. Tuition might vary across academic years, and some programs are more expensive"
+            "Estimates are in Canadian Dollars (CAD). International students can work up to 24 hours per week during academic terms and full-time during official scheduled breaks to help offset living costs."
           ]
         }
       ]
     },
     {
       "slot": "admission",
-      "eyebrow": "Application Journey",
+      "eyebrow": "Step-by-Step Guide",
       "title": "The Canadian BBA Admission Process",
-      "lead": "",
+      "lead": "Follow this 10-step roadmap to secure your BBA admission and Canadian student visa smoothly.",
       "groups": [
         {
           "t": "steps",
           "items": [
             {
               "step": 1,
-              "title": "Step 1. Decide what your business interests are.",
-              "desc": "Think about your interests in international business, finance, marketing, management, accountancy, or entrepreneurship."
+              "title": "Define Your Specialization Interests",
+              "desc": "Identify whether your core career interests lie in Corporate Finance, Marketing, Global Logistics, Business Analytics, or General Entrepreneurship."
             },
             {
               "step": 2,
-              "title": "Look Up Universities",
-              "desc": "Examine degree titles, courses, prerequisites, cost, campus amenities, and location."
+              "title": "Research Universities & Campuses",
+              "desc": "Compare university rankings, accreditation, co-op internship opportunities, location, campus lifestyle, and annual tuition budgets."
             },
             {
               "step": 3,
-              "title": "Verify Your Eligibility",
-              "desc": "Examine the qualifications for mathematics, English language proficiency, Class 12 requirements, and minimal academic levels."
+              "title": "Verify Subject & Math Prerequisites",
+              "desc": "Ensure your Class 12 coursework meets specific mathematics, English, and overall academic minimum grade thresholds."
             },
             {
               "step": 4,
-              "title": "Get Ready for the English Test",
-              "desc": "If necessary, take a recognized English language test and give yourself enough time to get the results."
+              "title": "Complete English Proficiency Exams",
+              "desc": "Take IELTS, TOEFL, or PTE Academic exams early to ensure official test scores are ready before application deadlines."
             },
             {
               "step": 5,
-              "title": "Get Academic Documents Ready",
-              "desc": "Gather transcripts, certificates, marksheets, and translations if necessary."
+              "title": "Prepare Academic & Personal Documents",
+              "desc": "Assemble transcripts, predicted scores, letters of recommendation, and craft an impactful Statement of Purpose (SOP)."
             },
             {
               "step": 6,
-              "title": "Use the Official Portal to Apply",
-              "desc": "While some organizations allow direct applications, others employ centralized application platforms. Observe the procedure that each institution specifies."
+              "title": "Submit Applications on University Portals",
+              "desc": "Apply directly through institutional portals or centralized provincial platforms (such as OUAC for Ontario universities) before deadlines."
             },
             {
               "step": 7,
-              "title": "Send in Additional Documents",
-              "desc": "Fill out any extra essays, surveys, references, or interviews that are needed."
+              "title": "Complete Supplemental Video Interviews",
+              "desc": "Submit supplementary essays, leadership questionnaires, or automated video interview responses if required."
             },
             {
               "step": 8,
-              "title": "Examine the Offer of Admission",
-              "desc": "Verify the program's name, terms, tuition deposit, due dates, and scholarship details."
+              "title": "Receive and Accept Your Offer Letter",
+              "desc": "Review your Letter of Acceptance (LOA), verify tuition deposit deadlines, and secure any entrance scholarships."
             },
             {
               "step": 9,
-              "title": "Examine the Conditions for a Study Permit",
-              "desc": "To find out the relevant study permit and documentation requirements, visit the official IRCC"
+              "title": "Apply for Canadian Study Permit (Visa)",
+              "desc": "Gather financial proof, medical exam results, and biometric details to submit your study permit application on the official IRCC portal (canada.ca)."
             },
             {
               "step": 10,
-              "title": "Make Travel and Accommodation Plans",
-              "desc": "After verifying admittance and immigration arrangements, make plans for money, lodging, insurance, travel, and orientation"
+              "title": "Plan Travel, Housing & Orientation",
+              "desc": "Book student residence or private housing, arrange travel insurance, flight tickets, and attend university international student orientation."
             }
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Website."
           ]
         }
       ]
     },
     {
       "slot": "scope",
-      "eyebrow": "Accreditation & Recognition",
-      "title": "Study Permit Considerations, Accreditation, and Recognition",
-      "lead": "",
+      "eyebrow": "Career Pathways",
+      "title": "Career Opportunities, Post-Graduation Work (PGWP) & Scope",
+      "lead": "A Canadian BBA opens diverse corporate opportunities across North America and globally, supported by Canada's Post-Graduation Work Permit (PGWP) program.",
       "groups": [
         {
-          "t": "p",
-          "items": [
-            "Recognition of Degrees"
-          ]
+          "t": "h4",
+          "text": "Popular Career Roles for BBA Graduates"
         },
         {
-          "t": "p",
+          "t": "ul",
           "items": [
-            "Check the official academic records of the institution and the precise degree that was granted. Depending on the institution, a BBA may have various structures and methods for recognition."
+            "Financial Analyst & Corporate Accounts Associate",
+            "Digital Marketing Specialist & Brand Strategist",
+            "Human Resources & Talent Acquisition Coordinator",
+            "Operations, Logistics & Procurement Specialist",
+            "Business Development Executive & Client Relationship Manager",
+            "Junior Management Consultant & Business Analyst",
+            "Project Management Coordinator & Agile Facilitator",
+            "E-Commerce & Digital Merchandising Specialist",
+            "Startup Founder & Small Business Entrepreneur"
           ]
         },
         {
           "t": "h4",
-          "text": "Professional Requirements"
+          "text": "Key Hiring Industries in Canada"
         },
         {
-          "t": "p",
+          "t": "ul",
           "items": [
-            "For some business vocations, a BBA can serve as a foundation, but other professions call for more training or professional certification. Professional accounting credentials, for instance, have specific requirements for education, testing, and experience."
+            "Banking, Financial Services, and Insurance (BFSI)",
+            "Management Consulting and Professional Advisory Services",
+            "Technology, SaaS, and E-commerce Platforms",
+            "Global Supply Chain, Freight, and Logistics Companies",
+            "Healthcare Systems and Pharmaceutical Administration",
+            "Manufacturing, Consumer Packaged Goods (CPG), and Retail"
           ]
         },
         {
           "t": "h4",
-          "text": "Possible Career Paths"
-        },
-        {
-          "t": "ul",
-          "items": [
-            "Associate in Business Development Coordinator of Marketing",
-            "A sales representative",
-            "Assistant for Human Resources",
-            "Coordinator of Recruitment",
-            "Coordinator of Operations",
-            "A junior business analyst",
-            "Customer Success Associate",
-            "Coordinator of Administration",
-            "Assistant for Accounts",
-            "Coordinator of the Project",
-            "Owner of a small business or entrepreneur"
-          ]
+          "text": "Post-Graduation Work Permit (PGWP) & Work Rights"
         },
         {
           "t": "p",
           "items": [
-            "Professional Prospects by Specialty"
-          ]
-        },
-        {
-          "t": "ul",
-          "items": [
-            "Finance: Accounts Assistant, Banking Associate, and Finance Assistant Sales Associate, Digital Marketing Assistant, and Marketing Coordinator",
-            "Human Resources: Recruitment Coordinator, HR Assistant",
-            "Logistics Assistant and Operations Coordinator",
-            "Business Analytics: Junior Business Analyst, Reporting Assistant"
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Sectors to explore"
-          ]
-        },
-        {
-          "t": "ul",
-          "items": [
-            "Financial services and banking E-commerce and retail Technology",
-            "Professional services and consulting",
-            "The supply chain and logistics",
-            "Manufacturing",
-            "Hospitality",
-            "Administration of healthcare",
-            "Nonprofits and education"
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Pay Details"
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "The job title, company, geography, experience, and abilities all affect pay. A single wage does not apply to all BBA graduates."
+            "Graduates of full-time, eligible degree programs (8 months or longer) from Designated Learning Institutions (DLIs) can apply for a Post-Graduation Work Permit (PGWP), enabling up to 3 years of open work experience in Canada, providing a strong pathway toward permanent residency under the Canadian Experience Class (CEC)."
           ]
         }
       ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Application Journey",
-      "title": "Documents Needed for Canadian BBA Admission",
-      "lead": "",
-      "groups": [
-        {
-          "t": "p",
-          "items": [
-            "Scholarly Writings"
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Class 10 grade report and certificate Class 12 grade report and certificate Academic records"
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Estimated grades, if approved"
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "When necessary, certified translations"
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Individual and Application Records"
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "A valid passport A filled-out application form Test results in English, if necessary"
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "If necessary, a personal statement or further essays Academic references,"
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "upon request - Receipt for the application fee"
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "Immigration Records, If Relevant"
-          ]
-        },
-        {
-          "t": "p",
-          "items": [
-            "A letter of acceptance Evidence of funds Examine the application materials for permits. Unless otherwise excepted, a provincial or territory attestation letter The IRCC has requested additional papers."
-          ]
-        }
-      ]
-    }
-  ],
-  "faq": [
-    {
-      "q": "How long does a BBA program take in Canada?",
-      "a": "Depending on the school, program design, and course load, many undergraduate business degrees take three to four years.",
-      "question": "How long does a BBA program take in Canada?",
-      "answer": "Depending on the school, program design, and course load, many undergraduate business degrees take three to four years."
-    },
-    {
-      "q": "Is it possible for Indian kids to pursue a BBA in Canada following their 12th grade education?",
-      "a": "Indeed. Students who fulfill the academic, subject, and English language requirements of the university are eligible to apply.",
-      "question": "Is it possible for Indian kids to pursue a BBA in Canada following their 12th grade education?",
-      "answer": "Indeed. Students who fulfill the academic, subject, and English language requirements of the university are eligible to apply."
-    },
-    {
-      "q": "Is mathematics required for a BBA in Canada?",
-      "a": "There are different requirements. While some programs may have various prerequisites, others may require senior secondary mathematics.",
-      "question": "Is mathematics required for a BBA in Canada?",
-      "answer": "There are different requirements. While some programs may have various prerequisites, others may require senior secondary mathematics."
-    },
-    {
-      "q": "Is it possible for BBA graduates to apply for an MBA in Canada?",
-      "a": "Yes, as long as you meet the requirements for admission to the MBA program. Additionally, some MBA programs demand results from standardized tests or practical experience.",
-      "question": "Is it possible for BBA graduates to apply for an MBA in Canada?",
-      "answer": "Yes, as long as you meet the requirements for admission to the MBA program. Additionally, some MBA programs demand results from standardized tests or practical experience."
-    },
-    {
-      "q": "Can I obtain a work permit in Canada following my BBA?",
-      "a": "Obtaining a work visa is not a given. Eligibility for a Post-Graduation Work Permit (PGWP) is contingent upon the program, institution, and current IRCC regulations.",
-      "question": "Can I obtain a work permit in Canada following my BBA?",
-      "answer": "Obtaining a work visa is not a given. Eligibility for a Post-Graduation Work Permit (PGWP) is contingent upon the program, institution, and current IRCC regulations."
-    },
-    {
-      "q": "How can Edu Hawk worldwide Consultancy help me study abroad?",
-      "a": "Edu Hawk worldwide can help students explore suitable universities, understand admission requirements, organise application documents, and plan their study-abroad journey. Students should verify academic, financial, immigration, and licensing requirements with the relevant official authorities.",
-      "question": "How can Edu Hawk worldwide Consultancy help me study abroad?",
-      "answer": "Edu Hawk worldwide can help students explore suitable universities, understand admission requirements, organise application documents, and plan their study-abroad journey. Students should verify academic, financial, immigration, and licensing requirements with the relevant official authorities."
-    }
-  ],
-  "faqs": [
-    {
-      "q": "How long does a BBA program take in Canada?",
-      "a": "Depending on the school, program design, and course load, many undergraduate business degrees take three to four years.",
-      "question": "How long does a BBA program take in Canada?",
-      "answer": "Depending on the school, program design, and course load, many undergraduate business degrees take three to four years."
-    },
-    {
-      "q": "Is it possible for Indian kids to pursue a BBA in Canada following their 12th grade education?",
-      "a": "Indeed. Students who fulfill the academic, subject, and English language requirements of the university are eligible to apply.",
-      "question": "Is it possible for Indian kids to pursue a BBA in Canada following their 12th grade education?",
-      "answer": "Indeed. Students who fulfill the academic, subject, and English language requirements of the university are eligible to apply."
-    },
-    {
-      "q": "Is mathematics required for a BBA in Canada?",
-      "a": "There are different requirements. While some programs may have various prerequisites, others may require senior secondary mathematics.",
-      "question": "Is mathematics required for a BBA in Canada?",
-      "answer": "There are different requirements. While some programs may have various prerequisites, others may require senior secondary mathematics."
-    },
-    {
-      "q": "Is it possible for BBA graduates to apply for an MBA in Canada?",
-      "a": "Yes, as long as you meet the requirements for admission to the MBA program. Additionally, some MBA programs demand results from standardized tests or practical experience.",
-      "question": "Is it possible for BBA graduates to apply for an MBA in Canada?",
-      "answer": "Yes, as long as you meet the requirements for admission to the MBA program. Additionally, some MBA programs demand results from standardized tests or practical experience."
-    },
-    {
-      "q": "Can I obtain a work permit in Canada following my BBA?",
-      "a": "Obtaining a work visa is not a given. Eligibility for a Post-Graduation Work Permit (PGWP) is contingent upon the program, institution, and current IRCC regulations.",
-      "question": "Can I obtain a work permit in Canada following my BBA?",
-      "answer": "Obtaining a work visa is not a given. Eligibility for a Post-Graduation Work Permit (PGWP) is contingent upon the program, institution, and current IRCC regulations."
-    },
-    {
-      "q": "How can Edu Hawk worldwide Consultancy help me study abroad?",
-      "a": "Edu Hawk worldwide can help students explore suitable universities, understand admission requirements, organise application documents, and plan their study-abroad journey. Students should verify academic, financial, immigration, and licensing requirements with the relevant official authorities.",
-      "question": "How can Edu Hawk worldwide Consultancy help me study abroad?",
-      "answer": "Edu Hawk worldwide can help students explore suitable universities, understand admission requirements, organise application documents, and plan their study-abroad journey. Students should verify academic, financial, immigration, and licensing requirements with the relevant official authorities."
     }
   ]
 }

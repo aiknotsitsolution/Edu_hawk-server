@@ -476,10 +476,8 @@
         {
           "t": "ul",
           "items": [
-            "Application and administrative fees",
-            "English-language examinations",
-            "Academic document translation or verification",
-            "Visa and residence-permit charges",
+            "Application and administrative fees English-language examinations",
+            "Academic document translation or verification Visa and residence-permit charges",
             "Health insurance and required administrative expenses",
             "Books, laboratory materials, and study resources"
           ]
@@ -572,8 +570,7 @@
         {
           "t": "ul",
           "items": [
-            "The official degree title and qualification level",
-            "The university's recognised status",
+            "The official degree title and qualification level The university's recognised status",
             "The programme's duration and credit requirements",
             "The course curriculum and specialisation options",
             "Whether the qualification meets requirements for further research or doctoral study",
@@ -709,14 +706,11 @@
           "t": "ul",
           "items": [
             "Valid passport",
-            "Bachelor's degree certificate or provisional certificate",
-            "Semester-wise academic transcripts",
+            "Bachelor's degree certificate or provisional certificate Semester-wise academic transcripts",
             "Detailed course descriptions or syllabus, if requested",
-            "English-language proficiency certificate, if required",
-            "Updated CV or résumé",
+            "English-language proficiency certificate, if required Updated CV or résumé",
             "Statement of purpose or motivation letter",
-            "Letters of recommendation, if required",
-            "Passport-sized photographs",
+            "Letters of recommendation, if required Passport-sized photographs",
             "Additional academic or qualification-verification documents",
             "Financial documents and proof of funds for the visa process",
             "Health insurance or other visa-related documents",

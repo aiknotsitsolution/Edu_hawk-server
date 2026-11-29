@@ -89,52 +89,6 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Summer course type \\",
-            "Expected fee \\",
-            "\\",
-            "\\",
-            "\\",
-            "\\",
-            "Short workshop or introductory course \\",
-            "₹20,000-₹80,000 \\",
-            "\\",
-            "One- to two-week summer program \\",
-            "₹50,000-₹2 lakh \\",
-            "\\",
-            "Three- to six-week academic program \\",
-            "₹1 lakh-₹4 lakh or more \\",
-            "\\",
-            "Specialized or premium programs \\",
-            "Can be much more expensive \\"
-          ],
-          "rows": [
-            [
-              "Expense \\",
-              "Estimated monthly cost \\",
-              "\\",
-              "\\",
-              "\\",
-              "\\",
-              "Accommodation \\",
-              "₹60,000-₹1,30,000 \\",
-              "\\",
-              "Food \\",
-              "₹25,000-₹45,000 \\",
-              "\\",
-              "Transport \\",
-              "₹5,000-₹12,000 \\",
-              "\\",
-              "Health insurance \\",
-              "₹15,000-₹35,000 \\",
-              "\\",
-              "Personal expenses \\",
-              "₹10,000-₹25,000 \\"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "Some summer schools include accommodation, meals, excursions or local transport in their price. Some separately include these costs.",
@@ -144,13 +98,6 @@
           ]
         }
       ]
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Pick your favorite subject and summer program.",
-      "lead": "",
-      "groups": []
     },
     {
       "slot": "universities",
@@ -191,62 +138,6 @@
           "desc": "Located near UN and WHO headquarters, world-famous for international relations, biomedical sciences, and multilateral diplomacy."
         }
       ],
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Check the program dates, length, eligibility and language.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Check the official deadline for submitting your application.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Application Checklist",
-      "title": "Get your academic and personal documents ready.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Fill out the online application.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Provide any required motivational statement or additional assessment.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Submit the application fee or course deposit.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Provide proof of admission or enrollment.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Check the relevant Swiss visa and entry requirements.",
-      "lead": "",
       "groups": []
     },
     {
@@ -293,8 +184,7 @@
             "A coding or data science program can be a nice complement to an existing technology background.",
             "A language course can enhance communication skills.- A sustainability program could include relevant knowledge for environmental studies.",
             "Rather than assuming that a short course will guaranty employment in Switzerland, students should research the qualifications and experience needed for their desired job.",
-            "## 10\\. Documentation for Summer Courses in Switzerland",
-            "Typical documents are:"
+            "## 10\\. Documentation for Summer Courses in Switzerland Typical documents are:"
           ]
         },
         {

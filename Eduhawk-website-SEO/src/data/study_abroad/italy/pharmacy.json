@@ -72,22 +72,6 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Programme feature",
-            "Typical information"
-          ],
-          "rows": [
-            ["Degree", "Single-cycle Master's degree in Pharmacy"],
-            ["Duration", "Generally 5 years"],
-            ["Credits", "Commonly 300 ECTS"],
-            ["Study format", "Full-time"],
-            ["Teaching language", "Italian or English, depending on the programme"],
-            ["Subjects", "Pharmaceutical sciences, chemistry, pharmacology and medicines"],
-            ["Admission", "University-specific selection requirements"]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "Major Subjects Covered"
@@ -102,19 +86,8 @@
         {
           "t": "ul",
           "items": [
-            "General and inorganic chemistry",
-            "Organic chemistry",
-            "Analytical chemistry",
-            "Biochemistry",
-            "Human anatomy and physiology",
-            "Microbiology",
-            "Pharmacology",
-            "Toxicology",
-            "Pharmaceutical technology",
-            "Pharmaceutical chemistry",
-            "Pharmacognosy and medicinal plants",
-            "Drug formulation and quality control",
-            "Pharmaceutical legislation and ethics",
+            "General and inorganic chemistry Organic chemistry Analytical chemistry Biochemistry Human anatomy and physiology Microbiology Pharmacology Toxicology Pharmaceutical technology Pharmaceutical chemistry Pharmacognosy and medicinal plants",
+            "Drug formulation and quality control Pharmaceutical legislation and ethics",
             "Clinical pharmacy and medicines management"
           ]
         },
@@ -424,22 +397,6 @@
           "t": "p",
           "items": [
             "The following examples use an illustrative exchange rate of €1 = ₹108.60. Actual exchange rates and bank charges may vary."
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Example annual tuition",
-            "Approximate cost in INR"
-          ],
-          "rows": [
-            ["€900", "₹97,740"],
-            ["€1,500", "₹1,62,900"],
-            ["€2,000", "₹2,17,200"],
-            ["€3,000", "₹3,25,800"],
-            ["€4,000", "₹4,34,400"],
-            ["€6,000", "₹6,51,600"],
-            ["€10,000", "₹10,86,000"]
           ]
         },
         {

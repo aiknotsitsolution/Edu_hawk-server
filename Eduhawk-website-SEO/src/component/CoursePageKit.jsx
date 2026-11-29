@@ -704,7 +704,7 @@ export const formatRichText = (content) => {
   if (parts.length === 1) {
     const raw = cleanPartText(normalizedContent);
     if (typeof raw === "string") {
-      const colonMatch = raw.match(/^([A-Za-z0-9][A-Za-z0-9\s/&–—'().-]{1,35}):\s+(.+)$/);
+      const colonMatch = raw.match(/^([A-Za-z0-9][A-Za-z0-9\s/&–—'().-]{1,55}):\s+(.+)$/);
       if (colonMatch && !/^https?:/i.test(colonMatch[1]) && !/^\d+:\d+$/.test(colonMatch[1])) {
         return (
           <span>
@@ -719,7 +719,7 @@ export const formatRichText = (content) => {
 
   return parts.filter(Boolean).map((part, index) => {
     if (index === 0 && typeof part === "string") {
-      const colonMatch = part.match(/^([A-Za-z0-9][A-Za-z0-9\s/&–—'().-]{1,35}):\s*$/);
+      const colonMatch = part.match(/^([A-Za-z0-9][A-Za-z0-9\s/&–—'().-]{1,55}):\s*$/);
       if (colonMatch && !/^https?:/i.test(colonMatch[1])) {
         return (
           <strong key={index} className="font-bold text-slate-900">

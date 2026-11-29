@@ -486,8 +486,7 @@
           "t": "ul",
           "items": [
             "Completing Class 12 or an equivalent qualification",
-            "Academic performance that satisfies the prerequisites for admission to the university",
-            "Required courses, if any",
+            "Academic performance that satisfies the prerequisites for admission to the university Required courses, if any",
             "Proficiency in the English language, if necessary",
             "Extra application materials, upon request"
           ]
@@ -854,10 +853,6 @@
           "items": [
             "Bursaries based on need, if qualified"
           ]
-        },
-        {
-          "t": "h4",
-          "text": "Outside scholarships"
         }
       ]
     },
@@ -937,20 +932,10 @@
         {
           "t": "ul",
           "items": [
-            "Assistant for Hotel Operations",
-            "Front Desk Employee",
-            "A representative for guest services",
-            "Coordinator of Guest Relations",
-            "Agent for Reservations",
+            "Assistant for Hotel Operations Front Desk Employee",
+            "A representative for guest services Coordinator of Guest Relations Agent for Reservations",
             "Supervisor of housekeeping with relevant experience",
-            "Supervisor of food and beverage operations with relevant expertise",
-            "Coordinator of Restaurant Operations",
-            "Coordinator of Events",
-            "Coordinator of Conference Services",
-            "Coordinator of Tourism Services",
-            "Coordinator of Hospitality Sales",
-            "Revenue Assistant for Hotels",
-            "Coordinator of Resort Operations",
+            "Supervisor of food and beverage operations with relevant expertise Coordinator of Restaurant Operations Coordinator of Events Coordinator of Conference Services Coordinator of Tourism Services Coordinator of Hospitality Sales Revenue Assistant for Hotels Coordinator of Resort Operations",
             "Associate in Business Development for Hospitality"
           ]
         },
@@ -970,11 +955,7 @@
           "t": "ul",
           "items": [
             "The management of hotels",
-            "Management of Food and Beverage",
-            "The management of events",
-            "The management of tourism",
-            "The management of revenue",
-            "The marketing of hospitality"
+            "Management of Food and Beverage The management of events The management of tourism The management of revenue The marketing of hospitality"
           ]
         },
         {
@@ -1074,9 +1055,7 @@
           "items": [
             "Class 10 grade report and certificate",
             "Class 12 grade report and certificate",
-            "When appropriate, a diploma or bachelor's degree certificate",
-            "Official transcripts of education",
-            "When necessary, certified translations"
+            "When appropriate, a diploma or bachelor's degree certificate Official transcripts of education When necessary, certified translations"
           ]
         },
         {
@@ -1088,12 +1067,10 @@
         {
           "t": "ul",
           "items": [
-            "A valid passport",
-            "A filled-out application form",
+            "A valid passport A filled-out application form",
             "Test results in English, if necessary",
             "When requested, a statement of purpose",
-            "When applicable, a curriculum vitae or resume",
-            "Recommendation letters, if necessary",
+            "When applicable, a curriculum vitae or resume Recommendation letters, if necessary",
             "Documentation of work experience, if applicable",
             "The receipt for the application fee"
           ]
@@ -1107,8 +1084,7 @@
         {
           "t": "ul",
           "items": [
-            "A letter of acceptance",
-            "Evidence of funds",
+            "A letter of acceptance Evidence of funds",
             "Examine the application materials for permits.",
             "Unless otherwise excepted, a provincial or territory attestation letter",
             "The IRCC has requested additional papers."

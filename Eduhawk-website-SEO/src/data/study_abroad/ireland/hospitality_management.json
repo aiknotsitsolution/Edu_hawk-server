@@ -77,8 +77,7 @@
           "items": [
             "\\\\Bachelor of Arts in Hospitality Management\\\\",
             "\\\\BSc (Hons) International Hospitality Management",
-            "A bachelor's degree in international hotel management",
-            "\\\\B.Com. International Hotel Management\\\\",
+            "A bachelor's degree in international hotel management \\\\B.Com. International Hotel Management\\\\",
             "\\\\Degrees in Hospitality and Tourism Management\\\\"
           ]
         },
@@ -107,10 +106,8 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Master of Science in Hospitality Management",
-            "MSc Business and Hospitality",
-            "\\\\MSc International Hospitality Management and Cross-Cultural Communication",
-            "\\\\Diploma of Hospitality Management\\\\",
+            "\\\\Master of Science in Hospitality Management MSc Business and Hospitality",
+            "\\\\MSc International Hospitality Management and Cross-Cultural Communication \\\\Diploma of Hospitality Management\\\\",
             "\\\\Certificate in Higher Education in Hospitality Management\\\\"
           ]
         },
@@ -135,10 +132,8 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Hotel & Resort Management",
-            "\\\\Food and drinks services\\\\",
-            "\\\\ Tourism and destination management\\\\",
-            "\\\\Event coordination"
+            "\\\\Hotel & Resort Management \\\\Food and drinks services\\\\",
+            "\\\\ Tourism and destination management\\\\ \\\\Event coordination"
           ]
         },
         {
@@ -150,10 +145,8 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Money management and earnings\\\\",
-            "\\\\Human resources management\\\\",
-            "\\\\Guest experience and service quality\\\\",
-            "\\\\Worldwide hotel operations\\\\"
+            "\\\\Money management and earnings\\\\ \\\\Human resources management\\\\",
+            "\\\\Guest experience and service quality\\\\ \\\\Worldwide hotel operations\\\\"
           ]
         }
       ]
@@ -407,12 +400,8 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Accommodation and utilities",
-            "\\\\Groceries and food\\\\",
-            "\\\\Transports\\\\",
-            "Books and kits of study material",
-            "\\\\Health insurance\\\\ as applicable",
-            "\\\\Individual costs\\\\",
+            "\\\\Accommodation and utilities \\\\Groceries and food\\\\ \\\\Transports\\\\",
+            "Books and kits of study material \\\\Health insurance\\\\ as applicable \\\\Individual costs\\\\",
             "\\\\Visa and immigration costs\\\\, where applicable"
           ]
         },
@@ -421,10 +410,6 @@
           "items": [
             "Cost of living depends on the city and the accommodation arrangement. Dublin can be more expensive than some other locations, so students should work out their monthly budget before accepting an offer."
           ]
-        },
-        {
-          "t": "h4",
-          "text": "Scholarships may be available at individual institutions."
         }
       ]
     },
@@ -551,17 +536,8 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Hotel Operations Manager\\\\",
-            "\\\\Manager of Front Office\\\\",
-            "\\\\Guest Relations Executive\\\\ -",
-            "\\\\Supervisor, Food & Beverage\\\\",
-            "\\\\Manager of Restaurant\\\\",
-            "\\\\Events Coordinator\\\\",
-            "\\\\Revenue Management Associate\\\\",
-            "\\\\Hospitality Sales Executive\\\\",
-            "Operations Manager, Accommodation",
-            "\\\\General Manager – Hotel\\\\, having relevant experience",
-            "\\\\Tourism Operations Management\\\\"
+            "\\\\Hotel Operations Manager\\\\ \\\\Manager of Front Office\\\\ \\\\Guest Relations Executive\\\\ - \\\\Supervisor, Food & Beverage\\\\ \\\\Manager of Restaurant\\\\ \\\\Events Coordinator\\\\ \\\\Revenue Management Associate\\\\ \\\\Hospitality Sales Executive\\\\ Operations Manager, Accommodation",
+            "\\\\General Manager – Hotel\\\\, having relevant experience \\\\Tourism Operations Management\\\\"
           ]
         },
         {
