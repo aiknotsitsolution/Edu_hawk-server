@@ -45,20 +45,6 @@
   ],
   "sections": [
     {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Shortlist universities: Explore electrical engineering and electronics-related programmes.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Check the curriculum: Confirm that the programme includes subjects relevant to your interests.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "universities",
       "eyebrow": "Top Finnish Universities",
       "title": "Top Universities to Consider in Finland",
@@ -100,55 +86,6 @@
       "groups": []
     },
     {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Verify eligibility: Review Class 12 subject and academic requirements.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Check assessment requirements: Determine whether English-language proof, SAT, OMPT, or another assessment is needed.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Application Checklist",
-      "title": "Prepare documents: Organise academic records, passport details, and required test results.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Submit the application: Apply through the university's official application system.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "Review the offer: Check admission conditions, tuition fees, and any applicable discounts.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "Arrange finances and accommodation: Plan for tuition and living expenses.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "visa",
-      "eyebrow": "Visa & Regulations",
-      "title": "Complete immigration formalities: Follow the current Finnish student residence-permit requirements.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "programs",
       "eyebrow": "Academic Guide",
       "title": "Prepare for enrolment: Complete the university's instructions before travelling.",
@@ -171,16 +108,8 @@
         {
           "t": "list",
           "items": [
-            "Electronics Design Engineer",
-            "Embedded Systems Engineer",
-            "Electronics Testing Engineer",
-            "Hardware Development Engineer",
-            "Electrical Design Engineer",
-            "Automation Engineer",
-            "Telecommunications Engineer",
-            "Product Development Engineer",
-            "Semiconductor Testing or Process Engineer",
-            "Research and Development Assistant"
+            "Electronics Design Engineer Embedded Systems Engineer Electronics Testing Engineer Hardware Development Engineer Electrical Design Engineer Automation Engineer Telecommunications Engineer Product Development Engineer",
+            "Semiconductor Testing or Process Engineer Research and Development Assistant"
           ]
         },
         {
@@ -230,48 +159,15 @@
     {
       "slot": "programs",
       "eyebrow": "Academic Guide",
-      "title": "Bachelor’s in Electronics Engineering in Finland",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Electronics Engineering in Finland After 12th",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Study Electronics Engineering in Finland",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "Electronics Engineering Fees in Finland",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
       "title": "Electronics Engineering in Finland for Indian Students",
       "lead": "Edu-Hawk Worldwide brand keywords included:",
       "groups": [
         {
           "t": "list",
           "items": [
-            "Edu-Hawk Worldwide",
-            "Edu-Hawk Worldwide study-abroad guidance",
+            "Edu-Hawk Worldwide Edu-Hawk Worldwide study-abroad guidance",
             "Edu-Hawk Worldwide engineering admissions support"
           ]
-        },
-        {
-          "t": "p",
-          "items": []
         }
       ]
     }

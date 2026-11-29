@@ -111,9 +111,7 @@
           "items": [
             "Mathematics for engineers and circuit theory",
             "Power electronics and electrical machines",
-            "Power generation, transmission and distribution",
-            "Analog & Digital Electronics",
-            "Control and automation systems"
+            "Power generation, transmission and distribution Analog & Digital Electronics Control and automation systems"
           ]
         },
         {
@@ -125,8 +123,7 @@
         {
           "t": "ul",
           "items": [
-            "Communications & signal processing",
-            "Microcontrollers and Embedded systems",
+            "Communications & signal processing Microcontrollers and Embedded systems",
             "Instrumentation and electrical measurement.",
             "Project management and engineering design"
           ]
@@ -240,8 +237,7 @@
           "t": "ul",
           "items": [
             "Academic transcripts and certificates",
-            "Statement or Personal Statement Purpose",
-            "Recommendation letters",
+            "Statement or Personal Statement Purpose Recommendation letters",
             "CV or resume for Admission to Postgraduate",
             "Evidence of relevant projects or experience, if required",
             "Proof of payment of the application fee, if any"
@@ -301,11 +297,8 @@
         {
           "t": "ul",
           "items": [
-            "Lodging and utilities",
-            "Food & grocery products",
-            "Public transportation",
-            "Books, laptop and study materials",
-            "Medical insurance",
+            "Lodging and utilities Food & grocery products Public transportation",
+            "Books, laptop and study materials Medical insurance",
             "Immigration and registration fees as applicable",
             "Emergency funds and personal expenses"
           ]
@@ -361,13 +354,6 @@
       ]
     },
     {
-      "slot": "visa",
-      "eyebrow": "Visa & Immigration",
-      "title": "Prepare to travel. If you require an Irish \\\\student visa\\\\",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "scope",
       "eyebrow": "Accreditation & Recognition",
       "title": "Accreditation and Recognition of Electrical Engineering in Ireland",
@@ -409,13 +395,9 @@
           "t": "ul",
           "items": [
             "Design Engineer (Electrical)",
-            "Power Systems Engineer",
-            "Electrical Project Engineer -",
+            "Power Systems Engineer Electrical Project Engineer -",
             "Electronic engineer.",
-            "Automation and Control Engineer",
-            "Engineer, Renewable Energy",
-            "Engineer (Electrical Maintenance",
-            "Engineer - Instrumentation",
+            "Automation and Control Engineer Engineer, Renewable Energy Engineer (Electrical Maintenance Engineer - Instrumentation",
             "Test & Commissioning Engineer.",
             "Research and Development Engineer"
           ]
@@ -477,12 +459,10 @@
             "Class 10 and Class 12 certificates and mark sheets for admission to degree courses.",
             "Bachelor's degree certificate and transcripts for postgraduate admission",
             "English language test results, if applicable",
-            "Personal statement or statement of purpose, if required",
-            "Recommendation letters, when required",
+            "Personal statement or statement of purpose, if required Recommendation letters, when required",
             "CV or curriculum vitae for selected postgraduate courses",
             "Evidence of relevant experience/projects on request",
-            "Confirmation of application fee, if applicable",
-            "Financial evidence of immigrations",
+            "Confirmation of application fee, if applicable Financial evidence of immigrations",
             "Health insurance and other documents needed for visa or registration"
           ]
         },

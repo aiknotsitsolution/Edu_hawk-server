@@ -96,21 +96,21 @@
           "desc": "Located near UN and WHO headquarters, world-famous for international relations, biomedical sciences, and multilateral diplomacy."
         }
       ],
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Is IELTS compulsory for Civil Engineering in Switzerland?",
-      "lead": "Not necessarily. Many bachelor’s programs are taught predominantly in German or French, so it may be more important to be proficient in the relevant language than to have IELTS. Always check the university’s own regulations.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Do you offer any English-taught Bachelor's programs in Civil Engineering in Switzerland?",
-      "lead": "There are limited fully English-taught options. Some individual courses may be taught in English but this does not imply that the entire bachelor’s degree is in English.",
-      "groups": []
+      "groups": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Is IELTS compulsory for Civil Engineering in Switzerland?",
+              "desc": "Not necessarily. Many bachelor’s programs are taught predominantly in German or French, so it may be more important to be proficient in the relevant language than to have IELTS. Always check the university’s own regulations."
+            },
+            {
+              "title": "Do you offer any English-taught Bachelor's programs in Civil Engineering in Switzerland?",
+              "desc": "There are limited fully English-taught options. Some individual courses may be taught in English but this does not imply that the entire bachelor’s degree is in English."
+            }
+          ]
+        }
+      ]
     },
     {
       "slot": "programs",

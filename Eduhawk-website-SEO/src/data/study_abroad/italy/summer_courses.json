@@ -462,43 +462,6 @@
     {
       "slot": "programs",
       "eyebrow": "Popular Courses",
-      "title": "How to get admission in Summer Courses in Italy",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Select your course",
-          "desc": "Choose a summer school according to your subject, academic background, language requirements and career goals."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Check dates & eligibility",
-          "desc": "Please see course calendar, application deadline, entry requirements, fee and certificate/credit information."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Get your documents ready",
-          "desc": "Collect academic records, passport, CV, language evidence and other documents required by the university;"
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Application",
-          "desc": "Apply via the official university portal and complete any selection or assessment process required."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Make travel arrangements and visa formalities",
-          "desc": "Once you have your acceptance, check with the Italian consulate for your nationality and length of course. Don't assume all short courses have the same visa requirements. 8. Certificates of attendance of summer courses and academic credits in Italy Students may receive a certificate of attendance, a certificate of completion or academic credits, depending on the program, upon successful completion of a summer course in Italy . Check out before you register: Whether a certificate is given Whether the course is ECTS or other academic credit. Attendance and assessment requirements. If the credits are transferable to your home university. If the certificate is recognized for any academic or professional purpose you need. A summer school certificate does not automatically replace a full university degree or professional qualification. Transfer Credit is determined by the receiving institution."
-        }
-      ]
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Popular Courses",
       "title": "Career Benefits And Opportunities After Summer Courses in Italy",
       "groups": [
         {
@@ -575,8 +538,7 @@
             "University application form (filled out).",
             "Proof of enrollment or academic transcripts.",
             "CV or resume if necessary.",
-            "Statement of motivation (if applicable).",
-            "prova in lingua inglese o italiana, se disponibile.",
+            "Statement of motivation (if applicable). prova in lingua inglese o italiana, se disponibile.",
             "Passport size photograph.",
             "Acceptance letter in course after admission.",
             "Proof of payment if required.",

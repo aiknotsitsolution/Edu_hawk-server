@@ -159,15 +159,13 @@
           "t": "ul",
           "items": [
             "Biomedical engineering master's degree",
-            "Biomedical Engineering Master of Applied Science",
-            "Biomedical engineering master's degree",
+            "Biomedical Engineering Master of Applied Science Biomedical engineering master's degree",
             "Medical Engineering Master of Engineering",
             "Master of Applied Science in Biomedical Research and Mechanical Engineering",
             "Master of Applied Science with Biomedical Research in Electrical and Computer Engineering",
             "Materials Engineering Master of Engineering",
             "Medical Physics Master of Science",
-            "Rehabilitation Science Master of Science",
-            "Biotechnology Master of Science"
+            "Rehabilitation Science Master of Science Biotechnology Master of Science"
           ]
         }
       ]
@@ -326,10 +324,8 @@
             "A purpose statement.",
             "Letters of recommendation, if necessary.",
             "A current curriculum vitae or resume.",
-            "GRE scores, if relevant.",
-            "a research proposal for specific programs or a declaration of research interests.",
-            "Details about relevant positions, publications, internships, lab experience, and scholarly endeavors.",
-            "filled out the online application and covered the application fee."
+            "GRE scores, if relevant. a research proposal for specific programs or a declaration of research interests.",
+            "Details about relevant positions, publications, internships, lab experience, and scholarly endeavors. filled out the online application and covered the application fee."
           ]
         }
       ]
@@ -344,35 +340,6 @@
           "t": "p",
           "items": [
             "Estimated Cost"
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Annual Tuition Fees",
-            "CAD 20,000–60,000+"
-          ],
-          "rows": [
-            [
-              "Lodging",
-              "CAD 8,000–18,000 annually"
-            ],
-            [
-              "Food and groceries",
-              "CAD 3,000–6,000 annually"
-            ],
-            [
-              "Transportation",
-              "CAD 800–2,000 annually"
-            ],
-            [
-              "Academic supplies, software, and books",
-              "CAD 500–2,000 annually"
-            ],
-            [
-              "Personal Expenses and Health Insurance",
-              "CAD 1,500–4,000 annually"
-            ]
           ]
         },
         {
@@ -502,16 +469,7 @@
           "t": "ul",
           "items": [
             "Engineer in Biomedicine",
-            "Engineer for Medical Device Design",
-            "Engineer for Biomedical Research",
-            "Engineer for Biomaterials",
-            "Biomechanical Engineer",
-            "Engineer for Biomedical Imaging",
-            "Specialist in Clinical Engineering",
-            "Engineer for Rehabilitation",
-            "Engineer for Biomedical Instrumentation",
-            "Engineer for Quality Assurance",
-            "Regulatory Affairs Expert",
+            "Engineer for Medical Device Design Engineer for Biomedical Research Engineer for Biomaterials Biomechanical Engineer Engineer for Biomedical Imaging Specialist in Clinical Engineering Engineer for Rehabilitation Engineer for Biomedical Instrumentation Engineer for Quality Assurance Regulatory Affairs Expert",
             "Engineer for Research and Development"
           ]
         },

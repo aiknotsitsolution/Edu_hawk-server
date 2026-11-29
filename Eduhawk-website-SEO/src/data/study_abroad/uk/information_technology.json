@@ -111,11 +111,8 @@
             "Information Technology Bachelor of Science",
             "Information Systems Bachelor of Science",
             "Information Technology Management Bachelor of Science",
-            "Computer Networks Bachelor of Science",
-            "Cybersecurity Bachelor of Science",
-            "Cloud computing bachelor's degree",
-            "Business Information Systems Bachelor of Science degree",
-            "Data analytics bachelor's degree",
+            "Computer Networks Bachelor of Science Cybersecurity Bachelor of Science Cloud computing bachelor's degree",
+            "Business Information Systems Bachelor of Science degree Data analytics bachelor's degree",
             "Digital Technology Bachelor of Science",
             "IT Infrastructure Bachelor of Science"
           ]
@@ -141,11 +138,9 @@
         {
           "t": "ul",
           "items": [
-            "Information Technology Master's degree",
-            "Information Systems Master's degree",
+            "Information Technology Master's degree Information Systems Master's degree",
             "Information Technology Management Master of Science",
-            "Cybersecurity Master of Science degree",
-            "Cloud computing master's degree",
+            "Cybersecurity Master of Science degree Cloud computing master's degree",
             "A master's degree in computer networks",
             "Data Analytics Master of Science",
             "Business Information Systems Master of Science",
@@ -170,20 +165,12 @@
         {
           "t": "ul",
           "items": [
-            "IT infrastructure and computer systems",
-            "Network Management",
-            "Systems for managing databases",
-            "Systems Analysis and Design",
-            "Information Security",
-            "The use of cloud computing",
-            "Operating Systems",
-            "The management of IT services",
-            "Planning for Enterprise Resources",
-            "Web-based technologies",
+            "IT infrastructure and computer systems Network Management Systems for managing databases Systems Analysis and Design Information Security",
+            "The use of cloud computing Operating Systems",
+            "The management of IT services Planning for Enterprise Resources Web-based technologies",
             "Analytics and Visualization of Data",
             "The management of information systems",
-            "The management of IT projects",
-            "\"Digital Transformation\"",
+            "The management of IT projects \"Digital Transformation\"",
             "IT Governance and Risk Management",
             "Methods of Research and Dissertation"
           ]
@@ -316,9 +303,7 @@
         {
           "t": "ul",
           "items": [
-            "Personal statement or mission statement",
-            "Work experience or CV",
-            "Required by some colleges",
+            "Personal statement or mission statement Work experience or CV Required by some colleges",
             "Research proposals are typically not necessary, but they could be for research degrees."
           ]
         },
@@ -389,8 +374,7 @@
         {
           "t": "ul",
           "items": [
-            "Accommodations: £6,000 to £12,000",
-            "Food and groceries: £2,000–£3,600",
+            "Accommodations: £6,000 to £12,000 Food and groceries: £2,000–£3,600",
             "Local transportation costs between £600 and £1,500.",
             "The estimated overall cost of living is between £9,900 and £20,300."
           ]
@@ -605,19 +589,11 @@
         {
           "t": "ul",
           "items": [
-            "A specialist in IT support",
-            "Administrator of IT Systems",
-            "The Network Administrator",
-            "Cloud Engineer",
-            "The Cybersecurity Analyst",
-            "An information systems analyst",
+            "A specialist in IT support Administrator of IT Systems The Network Administrator Cloud Engineer The Cybersecurity Analyst An information systems analyst",
             "The administrator of the database",
-            "The manager of IT services",
-            "Systems Analyst",
+            "The manager of IT services Systems Analyst",
             "The coordinator of the IT project",
-            "An analyst of business intelligence",
-            "IT Consultant",
-            "Engineer for Cloud Operations",
+            "An analyst of business intelligence IT Consultant Engineer for Cloud Operations",
             "The position is IT Security Engineer"
           ]
         },

@@ -181,17 +181,9 @@
         {
           "t": "list",
           "items": [
-            "Engineer for Automotive Design",
-            "Engineer for Vehicle Development",
-            "The position of Powertrain Engineer",
-            "Engineer for Electric Vehicles",
-            "Engineer for Battery Systems",
-            "Engineer for Vehicle Dynamics",
-            "Engineer for Automotive Testing and Validation",
-            "Engineer for Automotive Simulation",
-            "Mechatronics Engineer for Automobiles",
-            "Engineer for Autonomous Driving",
-            "Engineer for Automotive Manufacturing",
+            "Engineer for Automotive Design Engineer for Vehicle Development",
+            "The position of Powertrain Engineer Engineer for Electric Vehicles Engineer for Battery Systems Engineer for Vehicle Dynamics",
+            "Engineer for Automotive Testing and Validation Engineer for Automotive Simulation Mechatronics Engineer for Automobiles Engineer for Autonomous Driving Engineer for Automotive Manufacturing",
             "Engineer for Research and Development"
           ]
         },

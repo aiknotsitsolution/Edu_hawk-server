@@ -96,33 +96,28 @@
           "desc": "Located near UN and WHO headquarters, world-famous for international relations, biomedical sciences, and multilateral diplomacy."
         }
       ],
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Do you need IELTS for Electrical Engineering in Switzerland?",
-      "lead": "Not necessarily so. Many bachelor’s programs are taught mainly in German or French, so proficiency in the relevant language may be required instead. Always check the language rules of the specific program.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Are there bachelor’s programs in Electrical Engineering in Switzerland that are taught in English?",
-      "lead": "There are few full English taught options. Some universities do offer individual English-language modules or international study profiles, but German or French may still be required for the main bachelor’s program.",
-      "groups": []
+      "groups": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Do you need IELTS for Electrical Engineering in Switzerland?",
+              "desc": "Not necessarily so. Many bachelor’s programs are taught mainly in German or French, so proficiency in the relevant language may be required instead. Always check the language rules of the specific program."
+            },
+            {
+              "title": "Are there bachelor’s programs in Electrical Engineering in Switzerland that are taught in English?",
+              "desc": "There are few full English taught options. Some universities do offer individual English-language modules or international study profiles, but German or French may still be required for the main bachelor’s program."
+            }
+          ]
+        }
+      ]
     },
     {
       "slot": "programs",
       "eyebrow": "Academic Guide",
       "title": "What to do after Bachelor’s in Electrical Engineering in Switzerland?",
       "lead": "You can pursue further education or a career in electrical design, power systems, electronics, embedded systems, automation, telecommunications, and renewable energy. Your employment depends on your qualifications, experience, language skills and work authorization.",
-      "groups": [
-        {
-          "t": "p",
-          "items": []
-        }
-      ]
+      "groups": []
     }
   ],
   "faqs": [],

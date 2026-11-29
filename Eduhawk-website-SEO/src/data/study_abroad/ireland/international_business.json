@@ -378,23 +378,6 @@
       "lead": "The \\\\cost of studying International Business in Ireland\\\\ depends on the institution, level of the program, student fee status and duration.",
       "groups": [
         {
-          "t": "table",
-          "headers": [
-            "Tuition fees estimates Study level \\",
-            "Estimated annual tuition fee"
-          ],
-          "rows": [
-            [
-              "Bachelor's degree \\",
-              "€10,000–€29,000"
-            ],
-            [
-              "Master's degree \\",
-              "€14,000–€40,000"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "These are indicative planning ranges from published Irish study fee guidance and are not guaranteed prices for each International Business course."
@@ -563,13 +546,8 @@
         {
           "t": "ul",
           "items": [
-            "\\\\International Marketing for Executives\\\\",
-            "\\\\Specialist in Market Research\\\\",
-            "Global Accounts Coordinator",
-            "\\\\Logistics or Supply Chain Coordinator\\\\",
-            "\\Business Consultant\\",
-            "\\\\International Sales Manager\\\\",
-            "\\\\Assistant Trade Compliance Officer\\\\"
+            "\\\\International Marketing for Executives\\\\ \\\\Specialist in Market Research\\\\ Global Accounts Coordinator",
+            "\\\\Logistics or Supply Chain Coordinator\\\\ \\Business Consultant\\ \\\\International Sales Manager\\\\ \\\\Assistant Trade Compliance Officer\\\\"
           ]
         },
         {

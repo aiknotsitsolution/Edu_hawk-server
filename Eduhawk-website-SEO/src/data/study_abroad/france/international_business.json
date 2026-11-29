@@ -96,18 +96,9 @@
         {
           "t": "ul",
           "items": [
-            "Introduction to Global Business",
-            "Principles of Management",
-            "Marketing Internacional",
-            "Economics of Business",
+            "Introduction to Global Business Principles of Management Marketing Internacional Economics of Business",
             "Finance & Accounting.",
-            "World Trade",
-            "Business Communication",
-            "Law of Business",
-            "Cross-Cultural Context of Management",
-            "Supply Chain & Logistics",
-            "Company",
-            "Business Analytics and Statistics"
+            "World Trade Business Communication Law of Business Cross-Cultural Context of Management Supply Chain & Logistics Company Business Analytics and Statistics"
           ]
         },
         {
@@ -137,18 +128,7 @@
         {
           "t": "ul",
           "items": [
-            "International Business Strategy",
-            "Global Financial Management",
-            "International Market Penetration",
-            "International Supply Chain Management",
-            "Negociación internacional",
-            "World marketing strategy",
-            "Global Business Development",
-            "Business Law International",
-            "Management of risk",
-            "Digital transformation of business",
-            "Global Markets Sustainability",
-            "International Consulting Assignments"
+            "International Business Strategy Global Financial Management International Market Penetration International Supply Chain Management Negociación internacional World marketing strategy Global Business Development Business Law International Management of risk Digital transformation of business Global Markets Sustainability International Consulting Assignments"
           ]
         }
       ]
@@ -265,10 +245,8 @@
         {
           "t": "ul",
           "items": [
-            "Academic IELTS",
-            "Internet-Based TOEFL (TOEFL iBT)",
-            "TOEIC",
-            "English Cambridge",
+            "Academic IELTS Internet-Based TOEFL (TOEFL iBT)",
+            "TOEIC English Cambridge",
             "Duolingo English Test, if applicable",
             "Other English language assessments approved by the institution"
           ]
@@ -324,13 +302,11 @@
         {
           "t": "ul",
           "items": [
-            "Filled in online application form",
-            "School transcripts",
+            "Filled in online application form School transcripts",
             "Bachelor's degree certificate or class 12 certificate, as per the program",
             "Accepted identity document or valid passport",
             "Results of English or French language tests, if applicable",
-            "CV or resume for post graduate applications",
-            "Letter of intent/motivation",
+            "CV or resume for post graduate applications Letter of intent/motivation",
             "Letter of recommendation, if required",
             "Interview or motivational video, if necessary",
             "Proof of application fee payment"
@@ -404,13 +380,9 @@
         {
           "t": "ul",
           "items": [
-            "Accommodation and utilities",
-            "Food and groceries",
-            "Public transportation",
-            "Health and insurance-related expenses",
+            "Accommodation and utilities Food and groceries Public transportation Health and insurance-related expenses",
             "Books, software, and study materials",
-            "Visa and residence-related expenses, where applicable",
-            "Personal expenses and travel"
+            "Visa and residence-related expenses, where applicable Personal expenses and travel"
           ]
         },
         {
@@ -575,12 +547,7 @@
         {
           "t": "ul",
           "items": [
-            "Business Development Executive - International",
-            "Export Import Coordinator",
-            "International Sales Manager",
-            "Specialist in Global Marketing",
-            "Account Manager International",
-            "Supply Chain Co-ordinator"
+            "Business Development Executive - International Export Import Coordinator International Sales Manager Specialist in Global Marketing Account Manager International Supply Chain Co-ordinator"
           ]
         },
         {
@@ -592,10 +559,7 @@
         {
           "t": "ul",
           "items": [
-            "Research Analyst, Market",
-            "Specialist in International Trade",
-            "Consultant for business",
-            "Procurement Officer"
+            "Research Analyst, Market Specialist in International Trade Consultant for business Procurement Officer"
           ]
         },
         {
@@ -695,13 +659,6 @@
           ]
         }
       ]
-    },
-    {
-      "slot": "documents",
-      "eyebrow": "Documentation Checklist",
-      "title": "Documents Needed to Study International Business in France",
-      "lead": "",
-      "groups": []
     }
   ],
   "faqs": [

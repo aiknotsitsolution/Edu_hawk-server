@@ -52,9 +52,7 @@
         {
           "t": "p",
           "items": [
-            "CHF 1200-3000",
-            "Estimated annual cost",
-            "CHF 15,000-34,000+",
+            "CHF 1200-3000 Estimated annual cost CHF 15,000-34,000+",
             "Students also need to budget for their visa, travel, initial accommodation deposits and proof of funds required for immigration procedures."
           ]
         }
@@ -78,37 +76,12 @@
             "Start your research early, because each school has different application windows, language requirements and international admission rules. \\#\\# 8\\. Automobile Engineering Degree Recognition and Career Scope",
             "An engineering qualification from a recognized Swiss institution may help with international career opportunities depending on the degree, technical skills and employer requirements.",
             "Career paths can be:",
-            "Design Automotive Engineer",
-            "Vehicle Dynamics Engineering",
-            "Electric Vehicle Engineer",
-            "Powertrain Engineer",
-            "Engineer in Automotive Electronics",
-            "Embedded Systems Engineer",
-            "Production & Manufacturing Engineer",
-            "Validation Engineer – Automotive Testing",
-            "Autonomous Vehicle System Engineer",
-            "QA Engineer",
-            "Automotive R\\&D Engineer",
-            "Sustainable Mobility Engineer",
+            "Design Automotive Engineer Vehicle Dynamics Engineering Electric Vehicle Engineer Powertrain Engineer Engineer in Automotive Electronics Embedded Systems Engineer Production & Manufacturing Engineer",
+            "Validation Engineer – Automotive Testing Autonomous Vehicle System Engineer QA Engineer Automotive R\\&D Engineer Sustainable Mobility Engineer",
             "Students should be aware that having an engineering degree does not automatically fulfilll any additional professional, immigration or employer-specific requirements. Graduates should check degree recognition and recruitment criteria for their jobs when they return to India.",
             "## 9\\. Salary & Job Prospects After Automobile Engineering in Switzerland",
             "Indicative annual gross salary ranges for engineering roles in Switzerland are as follows. These are estimates for career planning purposes, not guarantyd salaries or verified starting offers.",
-            "Job Title",
-            "Annual gross salary indicative",
-            "Engineer, Mechanical",
-            "CHF 70,000-100,000",
-            "Automotive Design Enginier",
-            "CHF 75,000 \\- 110,000",
-            "Electric Vehicle Engineering",
-            "CHF 80,000-115,000",
-            "Test Engineer – Vehicle",
-            "CHF 70,000-100,000",
-            "Engineer – Automotive Electronics",
-            "CHF 75,000-110.000",
-            "Embedded Systems Engineer/",
-            "CHF 80,000-120,000",
-            "Engineer, Research & Development",
-            "CHF 75,000 – 115,000",
+            "Job Title Annual gross salary indicative Engineer, Mechanical CHF 70,000-100,000 Automotive Design Enginier CHF 75,000 \\- 110,000 Electric Vehicle Engineering CHF 80,000-115,000 Test Engineer – Vehicle CHF 70,000-100,000 Engineer – Automotive Electronics CHF 75,000-110.000 Embedded Systems Engineer/ CHF 80,000-120,000 Engineer, Research & Development CHF 75,000 – 115,000",
             "Actual salaries will vary depending on experience, employer, location, technical specialization and language skills. Graduate should also consider suppliers, engineering consultancies, mobility technology companies and research organizations, as Switzerland has a comparatively specialized automotive market compared with countries with large vehicle manufacturing industries.",
             "International graduates must separately comply with the applicable Swiss work authorization rules. Having a degree does not guaranty work or a work visa. Application Required Documents",
             "Prepare the following documents as needed:",
@@ -119,8 +92,7 @@
             "Motivation letter/ Statement of purpose",
             "Letters of recommendation (if needed)",
             "Results of entrance exam, if applicable",
-            "Evidence of relevant projects or experience, as appropriate",
-            "Application fee payment receipt",
+            "Evidence of relevant projects or experience, as appropriate Application fee payment receipt",
             "Certificates of translation of documents, where necessary",
             "Applications for student visas may require separate evidence of admission, sufficient funds, accommodation arrangements and health insurance. Check with the relevant Swiss authorities for the latest requirements.",
             "## 11\\. Frequently Asked Questions 1\\. Is Automobile Engineering in Switzerland open for Indian students?",
@@ -182,12 +154,7 @@
       "eyebrow": "Career & Industry Scope",
       "title": "Jobs after studying Automobile Engineering?",
       "lead": "They can work in the areas of design of vehicles, electric mobility, automotive electronics, testing & manufacturing, embedded systems and research and development. Work authorization and technical skills and relevant experience determine job opportunities.",
-      "groups": [
-        {
-          "t": "p",
-          "items": []
-        }
-      ]
+      "groups": []
     }
   ],
   "faqs": [],

@@ -137,11 +137,7 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Automotive electrical and electronic systems",
-            "Vehicle safety and dynamics",
-            "\\\\Engineering design and CAD\\\\",
-            "\\\\Production and materials\\\\",
-            "\\\\Electric cars and e-mobility",
+            "\\\\Automotive electrical and electronic systems Vehicle safety and dynamics \\\\Engineering design and CAD\\\\ \\\\Production and materials\\\\ \\\\Electric cars and e-mobility",
             "\\\\Advanced Driver Assistance Systems (ADAS)\\\\",
             "\\\\Workshop practice & project work in automobile\\\\"
           ]
@@ -257,10 +253,6 @@
           "items": [
             "Payment of application fee."
           ]
-        },
-        {
-          "t": "h4",
-          "text": "Other documents proving qualifications."
         }
       ]
     },

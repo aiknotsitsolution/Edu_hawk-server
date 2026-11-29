@@ -152,12 +152,8 @@
         {
           "t": "ul",
           "items": [
-            "Automotive or Automobile Engineering",
-            "Mechanical Engineering (ME)",
-            "Mechatronics Engineering",
-            "Electrical and Electronic Engineering",
-            "Instrumentation & Control Engineering",
-            "Aeronautical Engineering",
+            "Automotive or Automobile Engineering Mechanical Engineering (ME)",
+            "Mechatronics Engineering Electrical and Electronic Engineering Instrumentation & Control Engineering Aeronautical Engineering",
             "Other related disciplines in Engineering or Applied Science (where acceptable)"
           ]
         },
@@ -390,11 +386,8 @@
         {
           "t": "ul",
           "items": [
-            "the official title of the degree and the institution that granted it.",
-            "whether the program leads to a national master's degree, an engineering diploma or a specialization.",
-            "The institution's accreditation or recognition status.",
-            "duration and academic credits.",
-            "requirements for recognition of employment or further study in the destination country."
+            "the official title of the degree and the institution that granted it. whether the program leads to a national master's degree, an engineering diploma or a specialization.",
+            "The institution's accreditation or recognition status. duration and academic credits. requirements for recognition of employment or further study in the destination country."
           ]
         }
       ]

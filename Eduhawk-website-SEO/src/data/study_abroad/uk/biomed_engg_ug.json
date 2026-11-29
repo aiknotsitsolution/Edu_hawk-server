@@ -121,17 +121,9 @@
         {
           "t": "ul",
           "items": [
-            "Mathematics for Engineering",
-            "Human Physiology and Biology",
-            "Biomedical Instrumentation",
-            "Biomechanics",
-            "The field of medical imaging",
-            "Biomaterials",
-            "Signal Processing in Biomedicine",
-            "The design of medical devices",
-            "Sensors and Electronics",
-            "Design of Engineering",
-            "Computing and Analyzing Data",
+            "Mathematics for Engineering Human Physiology and Biology Biomedical Instrumentation Biomechanics",
+            "The field of medical imaging Biomaterials Signal Processing in Biomedicine",
+            "The design of medical devices Sensors and Electronics Design of Engineering Computing and Analyzing Data",
             "The field of healthcare technology"
           ]
         },
@@ -150,16 +142,8 @@
         {
           "t": "ul",
           "items": [
-            "Medical Engineering",
-            "Electronic and Biomedical Engineering",
-            "Design-Based Medical Engineering",
-            "Biomechanical Engineering",
-            "Engineering for Rehabilitation",
-            "Biomaterials Engineering",
-            "Engineering for Biomedical Systems",
-            "Bioengineering",
-            "Combining Digital Healthcare with Biomedical Engineering",
-            "Engineering Medical Devices"
+            "Medical Engineering Electronic and Biomedical Engineering Design-Based Medical Engineering Biomechanical Engineering Engineering for Rehabilitation Biomaterials Engineering Engineering for Biomedical Systems Bioengineering",
+            "Combining Digital Healthcare with Biomedical Engineering Engineering Medical Devices"
           ]
         }
       ]
@@ -272,9 +256,7 @@
         {
           "t": "ul",
           "items": [
-            "IELTS Academic",
-            "The TOEFL iBT",
-            "PTE Academic",
+            "IELTS Academic The TOEFL iBT PTE Academic",
             "Additional exams that the university accepts"
           ]
         },
@@ -305,9 +287,7 @@
         {
           "t": "ul",
           "items": [
-            "Academic achievement in class 12",
-            "Science and math courses",
-            "Equivalency of Indian qualifications",
+            "Academic achievement in class 12 Science and math courses Equivalency of Indian qualifications",
             "Minimum grades in each subject",
             "Extra requirements unique to the course"
           ]
@@ -411,11 +391,7 @@
         {
           "t": "ul",
           "items": [
-            "Accommodations and utilities",
-            "Food and groceries",
-            "Local transportation",
-            "Internet and mobile services",
-            "Books and study guides"
+            "Accommodations and utilities Food and groceries Local transportation Internet and mobile services Books and study guides"
           ]
         },
         {
@@ -453,8 +429,7 @@
         {
           "t": "ul",
           "items": [
-            "Scholarships for international students at universities",
-            "Awards for academic merit",
+            "Scholarships for international students at universities Awards for academic merit",
             "Scholarships for teachers in science or engineering",
             "Funding opportunities particular to a country",
             "Scholarships from outside sources for qualified candidates"
@@ -588,11 +563,8 @@
           "items": [
             "A biomedical engineer",
             "A clinical engineer.",
-            "The position is Medical Device Design Engineer",
-            "Assistant for Biomedical Research",
-            "Engineer for Rehabilitation",
-            "The position is Medical Equipment Engineer",
-            "The Biomaterials Engineer",
+            "The position is Medical Device Design Engineer Assistant for Biomedical Research Engineer for Rehabilitation",
+            "The position is Medical Equipment Engineer The Biomaterials Engineer",
             "The position of Biomedical Systems Engineer",
             "Associate in Regulatory Affairs or Quality Assurance",
             "Engineer for Research and Development"
@@ -640,14 +612,9 @@
             "Manufacturing of medical devices",
             "The technology used in healthcare",
             "The NHS's clinical engineering departments and hospitals",
-            "The field of medical imaging",
-            "Assistive technology and rehabilitation",
-            "The biotechnology and pharmaceutical sectors",
-            "Medical equipment",
-            "Implant development and biomaterials",
-            "Digital health and healthcare software",
-            "Consultancy for engineering",
-            "Laboratories for research",
+            "The field of medical imaging Assistive technology and rehabilitation",
+            "The biotechnology and pharmaceutical sectors Medical equipment Implant development and biomaterials",
+            "Digital health and healthcare software Consultancy for engineering Laboratories for research",
             "Research and development at universities"
           ]
         }
@@ -676,12 +643,9 @@
           "items": [
             "A valid passport",
             "Class 10 grade report and certificate",
-            "Class 12 grade report and certificate",
-            "Academic records",
+            "Class 12 grade report and certificate Academic records",
             "The results of any necessary English language tests",
-            "The university application form or UCAS application details",
-            "Reactions to personal statements",
-            "A scholarly source",
+            "The university application form or UCAS application details Reactions to personal statements A scholarly source",
             "Any other paperwork that the university requests"
           ]
         },

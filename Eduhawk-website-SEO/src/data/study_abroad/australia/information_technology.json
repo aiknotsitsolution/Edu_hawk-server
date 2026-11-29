@@ -67,7 +67,7 @@
         {
           "t": "p",
           "items": [
-            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey.."
+            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey."
           ]
         }
       ]
@@ -94,8 +94,7 @@
           "items": [
             "Internationally acknowledged postgraduate degrees",
             "Technology and education initiatives with an industry focus",
-            "Possibilities for learning about contemporary digital platforms and IT systems",
-            "exposure to data technology, cloud computing, and cybersecurity.",
+            "Possibilities for learning about contemporary digital platforms and IT systems exposure to data technology, cloud computing, and cybersecurity.",
             "Growth of analytical, technical, and problem solving abilities.",
             "Possibilities for working on real world projects and case studies",
             "Availability of a multicultural learning environment",
@@ -156,15 +155,10 @@
         {
           "t": "ul",
           "items": [
-            "Information Technology Master's degree",
-            "Information Systems Master's degree",
-            "Information Technology Management Master's degree",
-            "Computer Science Master's degree",
-            "Software Engineering Master's degree",
-            "Cybersecurity Master's degree",
+            "Information Technology Master's degree Information Systems Master's degree",
+            "Information Technology Management Master's degree Computer Science Master's degree Software Engineering Master's degree Cybersecurity Master's degree",
             "Master of Science in Data",
-            "Business Information Systems Master's degree",
-            "Artificial Intelligence Master's",
+            "Business Information Systems Master's degree Artificial Intelligence Master's",
             "Cloud computing master's degree or similar computer programs",
             "Master of Systems Administration and Networking",
             "Master of Digital Transformation or similar programs in technology management"
@@ -226,10 +220,8 @@
         {
           "t": "ul",
           "items": [
-            "An accredited bachelor's degree in software engineering, computer science, computer applications, information technology, or a similar field",
-            "Adequate academic achievement",
-            "Prerequisites in mathematics or computing that are pertinent, if needed",
-            "Proficiency in English",
+            "An accredited bachelor's degree in software engineering, computer science, computer applications, information technology, or a similar field Adequate academic achievement",
+            "Prerequisites in mathematics or computing that are pertinent, if needed Proficiency in English",
             "Degree certificates and academic records",
             "Extra documents that the university has specified",
             "While technical courses may require prior computer or programming experience, several universities admit graduates from other fields for specific IT programs.",
@@ -259,9 +251,7 @@
         {
           "t": "ul",
           "items": [
-            "Academic IELTS",
-            "iBT for the TOEFL",
-            "Academic PTE"
+            "Academic IELTS iBT for the TOEFL Academic PTE"
           ]
         },
         {
@@ -319,17 +309,9 @@
         {
           "t": "ul",
           "items": [
-            "Software Development and Programming",
-            "Systems for databases",
-            "Networks of Computers",
-            "Security of Information",
-            "Cloud Computing",
-            "Design and Analysis of Systems",
-            "Analytics of Data",
-            "Development of Web and Mobile Applications",
-            "Project Management for IT",
-            "Systems for Enterprises",
-            "Foundations of Artificial Intelligence",
+            "Software Development and Programming Systems for databases Networks of Computers Security of Information Cloud Computing",
+            "Design and Analysis of Systems Analytics of Data",
+            "Development of Web and Mobile Applications Project Management for IT Systems for Enterprises Foundations of Artificial Intelligence",
             "Risk management and IT governance",
             "Research Techniques and Industry Initiatives",
             "Capstone projects, industry assignments, internships where available, and research dissertations are some examples of programs."
@@ -366,11 +348,8 @@
             "The cost of attending college",
             "Application fee for a student visa",
             "Health Coverage for International Students (OSHC)",
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transportation",
-            "Study materials, software, and a laptop",
-            "Individual costs",
+            "Lodging and utilities Food and groceries Public transportation",
+            "Study materials, software, and a laptop Individual costs",
             "Travel and upfront settlement expenses",
             "Institutions and courses have different tuition costs. For the chosen program and intake, students should review the current international student cost structure."
           ]
@@ -403,8 +382,7 @@
         {
           "t": "ul",
           "items": [
-            "Scholarships for academic merit",
-            "Scholarships for international students",
+            "Scholarships for academic merit Scholarships for international students",
             "Technology scholarships tailored to a particular faculty",
             "Research scholarships for qualified candidates seeking a research degree",
             "Opportunities that are financed by the government or unique to a nation, when available",
@@ -434,21 +412,7 @@
         {
           "t": "ul",
           "items": [
-            "Consultant for Information Technology",
-            "IT Support Expert",
-            "Analyst of Systems",
-            "Analyst of Business",
-            "Developer of Software",
-            "Administrator of Systems",
-            "Administrator of the Network",
-            "Analyst for Cybersecurity",
-            "Engineer for the Cloud",
-            "Administrator of a Database",
-            "Analyst of Data",
-            "Coordinator of IT Projects",
-            "Project Manager for IT",
-            "Analyst for Application Support",
-            "IT Service Management Expert"
+            "Consultant for Information Technology IT Support Expert Analyst of Systems Analyst of Business Developer of Software Administrator of Systems Administrator of the Network Analyst for Cybersecurity Engineer for the Cloud Administrator of a Database Analyst of Data Coordinator of IT Projects Project Manager for IT Analyst for Application Support IT Service Management Expert"
           ]
         },
         {
@@ -492,67 +456,6 @@
       ]
     },
     {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "ADMISSION PROCEDURE",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Evaluation of the Profile",
-          "desc": "Examine the student's bachelor's degree, academic standing, background in computing, financial situation, and career goals."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Making a short list of courses",
-          "desc": "Determine which information technology, information systems, cybersecurity, data analytics, or related programs are appropriate."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Verification of Eligibility",
-          "desc": "Examine the course length, available specializations, English language proficiency criteria, and academic prerequisites."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Prepare the Document",
-          "desc": "Organize degree certificates, passport information, English test scores, academic transcripts, and supporting documentation."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Submission of the Application",
-          "desc": "Use the official application procedure provided by the university to submit the application."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Proposal and Acceptance",
-          "desc": "Before accepting, go over the terms of the offer, the tuition costs, the deposit requirements, and the deadlines."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Enrollment Confirmation",
-          "desc": "If applicable, get the Confirmation of Enrollment (CoE) by completing the necessary acceptance and payment procedures."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Applying for a Student Visa",
-          "desc": "As required by the Australian government, prepare the visa application and accompanying documentation."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Getting Ready Before Departure",
-          "desc": "Make travel, lodging, insurance, and arrival plans."
-        }
-      ]
-    },
-    {
       "slot": "documents",
       "eyebrow": "Required Documents",
       "title": "REQUIRED DOCUMENTS",
@@ -567,8 +470,7 @@
           "t": "ul",
           "items": [
             "A valid passport",
-            "Certificate of bachelor's degree or temporary certificate",
-            "Marksheets and academic transcripts",
+            "Certificate of bachelor's degree or temporary certificate Marksheets and academic transcripts",
             "Updated resume or curriculum vitae",
             "If necessary, a statement of purpose",
             "Results of an English language test",
@@ -604,10 +506,8 @@
           "t": "ul",
           "items": [
             "Verification of Enrollment",
-            "Health Coverage for International Students",
-            "Capacity to pay",
-            "Evidence in English, when necessary",
-            "Requirement for genuine students",
+            "Health Coverage for International Students Capacity to pay",
+            "Evidence in English, when necessary Requirement for genuine students",
             "Requirements for character and health",
             "Application fees and identity papers"
           ]
@@ -648,13 +548,11 @@
           "items": [
             "Evaluation of academic eligibility and profile",
             "Shortlisting courses in information technology",
-            "Comparison of universities and specializations",
-            "Advice regarding application materials",
+            "Comparison of universities and specializations Advice regarding application materials",
             "Help with the application process",
             "Details about scholarship opportunities and tuition costs",
             "Advice on comprehending admission offers",
-            "Guidance on student visa documentation",
-            "Planning prior to departure",
+            "Guidance on student visa documentation Planning prior to departure",
             "The relevant institutions and authorities continue to make decisions about course eligibility, university entrance, scholarships, and visas."
           ]
         }

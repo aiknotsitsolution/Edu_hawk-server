@@ -131,7 +131,7 @@
         {
           "t": "p",
           "items": [
-            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey.."
+            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey."
           ]
         }
       ],
@@ -189,12 +189,10 @@
           "t": "ul",
           "items": [
             "Global commerce, international management, international marketing, trade, and cross-cultural business practices are all included in this undergraduate program.",
-            "International Business Major for a Bachelor of Business degree",
-            "a more comprehensive business degree that enables students to focus on international business in addition to core courses like management, accounting, finance, and marketing.",
+            "International Business Major for a Bachelor of Business degree a more comprehensive business degree that enables students to focus on international business in addition to core courses like management, accounting, finance, and marketing.",
             "International Business Studies and a Bachelor of Commerce degree",
             "A pathway that emphasizes trade and may integrate international business with accounting, finance, economics, or other commercial fields.",
-            "Master's Program in International Business",
-            "a postgraduate degree intended to increase understanding of international markets, cross-border operations, international management, and global business strategy.",
+            "Master's Program in International Business a postgraduate degree intended to increase understanding of international markets, cross-border operations, international management, and global business strategy.",
             "Master of Business Administration with Electives in International Business"
           ]
         },
@@ -232,20 +230,9 @@
         {
           "t": "ul",
           "items": [
-            "Global Commerce and Trade",
-            "International Marketing",
-            "Management of International Business",
-            "International Supply Chain Administration",
-            "Global Finance",
-            "Management Across Cultures",
-            "International Business Plan",
-            "Global Entrepreneurship",
-            "International Economics",
+            "Global Commerce and Trade International Marketing Management of International Business International Supply Chain Administration Global Finance Management Across Cultures International Business Plan Global Entrepreneurship International Economics",
             "Management of Exports and Imports",
-            "Management of International Human Resources",
-            "International Logistics",
-            "Development of International Business",
-            "Worldwide Risk Control"
+            "Management of International Human Resources International Logistics Development of International Business Worldwide Risk Control"
           ]
         },
         {
@@ -276,8 +263,7 @@
         {
           "t": "ul",
           "items": [
-            "In general, bachelor's degree applicants may require:",
-            "completing Class 12 successfully from an accredited Indian board",
+            "In general, bachelor's degree applicants may require: completing Class 12 successfully from an accredited Indian board",
             "Academic performance that satisfies the prerequisites for admission to the university",
             "When applicable, mathematics or other necessary courses",
             "Evidence of English language competency, if necessary",
@@ -335,9 +321,7 @@
         {
           "t": "ul",
           "items": [
-            "Academic IELTS",
-            "iBT for the TOEFL",
-            "Academic PTE",
+            "Academic IELTS iBT for the TOEFL Academic PTE",
             "Additional exams that the university accepts"
           ]
         },
@@ -460,14 +444,9 @@
         {
           "t": "ul",
           "items": [
-            "The cost of tuition",
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transportation",
-            "Health Coverage for International Students",
-            "Books and study guides",
-            "The cost of applying for a visa",
-            "Emergency and personal costs"
+            "The cost of tuition Lodging and utilities Food and groceries Public transportation",
+            "Health Coverage for International Students Books and study guides",
+            "The cost of applying for a visa Emergency and personal costs"
           ]
         },
         {
@@ -504,9 +483,7 @@
         {
           "t": "ul",
           "items": [
-            "Merit grants for international students",
-            "Awards for academic excellence",
-            "Scholarships specific to faculty",
+            "Merit grants for international students Awards for academic excellence Scholarships specific to faculty",
             "Tuition cost reductions related to a course",
             "Funding for research related degrees that qualify",
             "Scholarships from outside sources are offered to qualified candidates.",
@@ -542,18 +519,9 @@
           "t": "ul",
           "items": [
             "Possible occupations include:",
-            "Executive for International Business Development",
-            "Coordinator of International Marketing",
+            "Executive for International Business Development Coordinator of International Marketing",
             "Coordinator of Exports and Imports",
-            "Coordinator of the Global Supply Chain",
-            "Executive in International Sales",
-            "Analyst for Market Research",
-            "Analyst for Business Development",
-            "Assistant for Trade Compliance",
-            "Coordinator of Procurement",
-            "Coordinator of Global Operations",
-            "Manager of International Accounts",
-            "Coordinator of Logistics",
+            "Coordinator of the Global Supply Chain Executive in International Sales Analyst for Market Research Analyst for Business Development Assistant for Trade Compliance Coordinator of Procurement Coordinator of Global Operations Manager of International Accounts Coordinator of Logistics",
             "A management consultant with the necessary training and expertise",
             "Entrepreneur or Owner of a Global Company"
           ]
@@ -573,17 +541,7 @@
         {
           "t": "ul",
           "items": [
-            "Export and import",
-            "Supply chain and logistics",
-            "Financial services and banking",
-            "Advising",
-            "Global marketing",
-            "Production",
-            "E-commerce and retail",
-            "Technology",
-            "Travel and hospitality",
-            "Studying abroad",
-            "Multinational firms"
+            "Export and import Supply chain and logistics Financial services and banking Advising Global marketing Production E-commerce and retail Technology Travel and hospitality Studying abroad Multinational firms"
           ]
         },
         {
@@ -597,67 +555,6 @@
           "items": [
             "These abilities might be helpful in businesses that operate in several markets and nations."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Admission Procedure for Indian Students",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Determine Your Level of Study",
-          "desc": "Choose from a bachelor's, master's, or other business degree."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Courses on the Shortlist",
-          "desc": "Examine the course material, specializations, length, cost of tuition, and relevance to your career."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Verify Your Eligibility",
-          "desc": "Examine the qualifications for subjects, work experience, English language proficiency, and academic admission."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Get the paperwork ready",
-          "desc": "Gather academic records, certifications, passport information, English test scores, and other necessary paperwork."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Send in Your Application",
-          "desc": "Apply via an approved application channel or the university's official application portal."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Accept and Examine the Offer",
-          "desc": "Examine the terms of the offer, costs, due dates, and enrollment prerequisites."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Fulfill Enrollment Conditions",
-          "desc": "fulfill the requirements for acceptance set forth by the university and finish the necessary payment or confirmation procedures."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "If necessary, apply for a student visa",
-          "desc": "Assemble the required paperwork and adhere to the current Australian Government visa application procedure."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Make Travel Plans",
-          "desc": "Make travel, lodging, health insurance, money, and pre-departure arrangements."
         }
       ]
     },
@@ -677,12 +574,10 @@
           "items": [
             "A valid passport",
             "Certificates for admission to undergraduate programs in Classes 10 and 12",
-            "Certificate of bachelor's degree for entry to postgraduate programs",
-            "Transcripts of academic work",
+            "Certificate of bachelor's degree for entry to postgraduate programs Transcripts of academic work",
             "Results of any necessary English language tests",
             "A personal declaration or statement of purpose",
-            "Curriculum vitae or resume, if appropriate",
-            "Employment documentation, if necessary",
+            "Curriculum vitae or resume, if appropriate Employment documentation, if necessary",
             "Financial records in order to obtain a visa",
             "Verification of Enrollment, if necessary for a student visa",
             "Evidence of overseas student health coverage",
@@ -718,12 +613,10 @@
           "t": "ul",
           "items": [
             "Enrollment records",
-            "Proof that satisfies the Genuine Student criterion",
-            "Evidence of financial capacity",
+            "Proof that satisfies the Genuine Student criterion Evidence of financial capacity",
             "Evidence in English, if applicable",
             "Health Coverage for International Students",
-            "Requirements for character and health",
-            "Identity and supporting documentation"
+            "Requirements for character and health Identity and supporting documentation"
           ]
         },
         {

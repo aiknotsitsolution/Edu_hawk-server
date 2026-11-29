@@ -114,41 +114,6 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Nursing Program Level",
-            "Estimated Annual Tuition (AUD)",
-            "Standard Course Duration"
-          ],
-          "rows": [
-            [
-              "Bachelor of Nursing (Standard Entry)",
-              "AUD 35,000 – AUD 42,000 / year",
-              "3 Years Full-Time"
-            ],
-            [
-              "Bachelor of Nursing (Graduate Entry)",
-              "AUD 38,000 – AUD 46,000 / year",
-              "2 Years Full-Time"
-            ],
-            [
-              "Master of Nursing Practice (Entry to Practice)",
-              "AUD 40,000 – AUD 50,000 / year",
-              "2 Years Full-Time"
-            ],
-            [
-              "Master of Advanced Nursing (Specialist)",
-              "AUD 36,000 – AUD 45,000 / year",
-              "1.5 – 2 Years Full-Time"
-            ],
-            [
-              "Bachelor of Nursing (Honours)",
-              "AUD 34,000 – AUD 42,000 / year",
-              "1 Year Full-Time"
-            ]
-          ]
-        },
-        {
           "t": "h4",
           "text": "Additional Living and Educational Costs"
         },
@@ -159,55 +124,12 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Expense Category",
-            "Estimated Cost (AUD)",
-            "Description & Frequency"
-          ],
-          "rows": [
-            [
-              "Living & Accommodation",
-              "AUD 20,000 – AUD 29,710 / year",
-              "Rental housing, food, groceries, utilities, and daily public transit"
-            ],
-            [
-              "Overseas Student Health Cover (OSHC)",
-              "AUD 600 – AUD 850 / year",
-              "Mandatory medical and hospital insurance for student visa holders"
-            ],
-            [
-              "Clinical Uniforms & Scrubs",
-              "AUD 200 – AUD 450",
-              "Hospital-approved uniforms, clinical shoes, and lab wear"
-            ],
-            [
-              "Personal Medical Equipment",
-              "AUD 150 – AUD 350",
-              "Stethoscope, sphygmomanometer, penlight, and nursing watch"
-            ],
-            [
-              "Immunisations, Serology & CPR",
-              "AUD 300 – AUD 650",
-              "Mandatory vaccine record verification, police checks & WWC check"
-            ],
-            [
-              "Books & Learning Supplies",
-              "AUD 600 – AUD 1,200 / year",
-              "Nursing textbooks, medical journals, and digital simulation access"
-            ]
-          ]
-        },
-        {
           "t": "pills",
           "items": [
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transit",
+            "Lodging and utilities Food and groceries Public transit",
             "Health Coverage for International Students (OSHC)",
             "Study aids, stationery, and books",
-            "Clinical supplies and nursing outfits",
-            "Health examinations and vaccinations",
+            "Clinical supplies and nursing outfits Health examinations and vaccinations",
             "Police inspections and approvals linked to placement",
             "Travel expenses and the application for a visa",
             "Emergency funds and personal costs"
@@ -293,67 +215,6 @@
       ]
     },
     {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Australia's Nursing Admission Procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Choose Your Nursing Program",
-          "desc": "Select the right career path, such as a postgraduate nursing degree, graduate-entry program, or bachelor's degree in nursing."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Make a shortlist of colleges",
-          "desc": "Compare the length of the course, the location, the cost of tuition, the academic requirements, the English language proficiency criteria, and the clinical placement arrangements."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Verify Expert Approval",
-          "desc": "Verify the course's approval for the chosen registration pathway. Don't depend just on the name of the university."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Determine Your Qualifications",
-          "desc": "Compare your English language competence, prior credentials, and Class 12 subjects and grades to the university's current criteria."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Get Your Documents Ready",
-          "desc": "Gather academic transcripts, diplomas, passport information, English test scores, and any other paperwork the college requests."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Send in Your Application",
-          "desc": "Use an approved application method or the university's official admissions webpage."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Accept and Examine Your Offer",
-          "desc": "Before accepting an offer, review the course name, campus, intake, tuition costs, terms, due dates, and return policy."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Obtain a Student Visa",
-          "desc": "To obtain the proper student visa, follow the Australian Department of Home Affairs' procedure and gather the necessary documentation."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Get Ready for Clinical Positions",
-          "desc": "By the timeframes specified by the institution and placement provider, finish the necessary health examinations, vaccinations, police checks, training courses, and placement clearances."
-        }
-      ]
-    },
-    {
       "slot": "scope",
       "eyebrow": "Details",
       "title": "Australia's Nursing Registration, Accreditation, and Recognition",
@@ -398,11 +259,7 @@
           "t": "ul",
           "items": [
             "Requirements could consist of:",
-            "Verification of identity",
-            "Proficiency in English",
-            "Checks for criminal histories",
-            "Professional indemnity agreements",
-            "Additional relevant registration requirements"
+            "Verification of identity Proficiency in English Checks for criminal histories Professional indemnity agreements Additional relevant registration requirements"
           ]
         },
         {
@@ -502,24 +359,19 @@
           "t": "ul",
           "items": [
             "A valid passport",
-            "A recent photo, upon request",
-            "Application for a university",
+            "A recent photo, upon request Application for a university",
             "A purpose statement or, if necessary, a supporting statement",
             "References and curriculum vitae for specific postgraduate programs, if relevant",
             "Documents in the English Language",
             "If necessary, the results of the TOEFL iBT, PTE Academic, IELTS Academic, or another recognized test",
-            "Extra proof allowed per the university's English-language policy",
-            "Financial and Visa Documents",
+            "Extra proof allowed per the university's English-language policy Financial and Visa Documents",
             "Offer and enrollment paperwork as needed",
             "When appropriate, Confirmation of Enrollment (CoE)",
             "Proof of cash and other documentation mandated by the existing regulations for student visas",
             "Evidence of Overseas Student Health Cover (OSHC), where needed",
-            "Additional records that the Department of Home Affairs has sought",
-            "Documents for Clinical Placement",
+            "Additional records that the Department of Home Affairs has sought Documents for Clinical Placement",
             "Students may require the following, depending on the university and placement provider:",
-            "Records of immunizations and vaccinations",
-            "Documents for health assessments",
-            "Police inspections",
+            "Records of immunizations and vaccinations Documents for health assessments Police inspections",
             "Checks for working with minors or comparable clearances, if necessary",
             "Training for clinical placement and compliance documentation"
           ]
@@ -554,8 +406,7 @@
           "items": [
             "Get an offer and finish the necessary enrollment procedures.",
             "When necessary, get a legitimate Confirmation of Enrollment (CoE).",
-            "Prepare the necessary paperwork and proof of financial capability.",
-            "fulfilll the relevant health and genuine student criteria.",
+            "Prepare the necessary paperwork and proof of financial capability. fulfilll the relevant health and genuine student criteria.",
             "As needed, set up Overseas Student Health Cover (OSHC).",
             "Fill out the visa application and attach the required documentation."
           ]

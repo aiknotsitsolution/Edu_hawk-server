@@ -48,7 +48,7 @@
       "slot": "why-study",
       "eyebrow": "Why France",
       "title": "Why Study Computer Engineering PG in France?",
-      "lead": " Computer engineering  integrates computer hardware , software , digital systems , networks and computing architecture . France provides the chance to learn advanced technical skills in these areas via university master programmes and engineering-school education\\.",
+      "lead": "Computer engineering  integrates computer hardware , software , digital systems , networks and computing architecture . France provides the chance to learn advanced technical skills in these areas via university master programmes and engineering-school education\\.",
       "groups": [
         {
           "t": "h4",
@@ -587,10 +587,6 @@
           "items": [
             "Application form and proof of payment, if applicable."
           ]
-        },
-        {
-          "t": "h4",
-          "text": "Financial and visa documents at the appropriate time."
         }
       ]
     }

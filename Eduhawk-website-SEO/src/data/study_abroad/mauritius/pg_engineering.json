@@ -45,20 +45,6 @@
   ],
   "sections": [
     {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Bachelor’s degree certificate in engineering or a related discipline.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Academic transcripts and mark sheets.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "universities",
       "eyebrow": "Top Mauritian Universities",
       "title": "Top Universities to Consider in Mauritius",
@@ -100,55 +86,6 @@
       "groups": []
     },
     {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Updated CV or résumé, especially if the programme considers professional experience.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Statement of purpose or motivation letter, if requested.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Passport copy for international applicants.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Proof of English or French proficiency, if applicable.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Academic references, where required.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Research proposal for research-based study, if requested.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Certified translations or qualification-equivalence documents, if necessary.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "fees",
       "eyebrow": "Tuition Fees & Expenses",
       "title": "Completed application form and proof of application-fee payment.",
@@ -164,85 +101,10 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Expense",
-            "Estimated monthly cost in MUR",
-            "Approx. cost in INR"
-          ],
-          "rows": [
-            [
-              "",
-              "",
-              ""
-            ],
-            [
-              "Accommodation and utilities",
-              "10,000–20,000",
-              "₹19,000–₹38,000"
-            ],
-            [
-              "Food and groceries",
-              "6,000–10,000",
-              "₹11,400–₹19,000"
-            ],
-            [
-              "Local transport",
-              "1,500–3,000",
-              "₹2,850–₹5,700"
-            ],
-            [
-              "Phone, study supplies and personal expenses",
-              "3,000–6,000",
-              "₹5,700–₹11,400"
-            ],
-            [
-              "Estimated monthly total",
-              "20,500–39,000",
-              "₹38,950–₹74,100"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "These are indicative planning estimates. Actual expenses depend on accommodation, lifestyle and the exchange rate.",
             "### Estimated living expenses by duration"
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Study duration",
-            "Estimated cost in MUR",
-            "Approx. cost in INR"
-          ],
-          "rows": [
-            [
-              "",
-              "",
-              ""
-            ],
-            [
-              "1 year",
-              "246,000–468,000",
-              "₹4.67–₹8.89 lakh"
-            ],
-            [
-              "1.5 years",
-              "369,000–702,000",
-              "₹7.01–₹13.34 lakh"
-            ],
-            [
-              "2 years",
-              "492,000–936,000",
-              "₹9.35–₹17.78 lakh"
-            ],
-            [
-              "3 years",
-              "738,000–1,404,000",
-              "₹14.02–₹26.68 lakh"
-            ]
           ]
         },
         {

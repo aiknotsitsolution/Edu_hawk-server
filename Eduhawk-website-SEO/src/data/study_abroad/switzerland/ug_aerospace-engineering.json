@@ -48,21 +48,21 @@
       "eyebrow": "Academic Guide",
       "title": "Can I study Aerospace Engineering in Switzerland after 12th?",
       "lead": "After Class 12, you can go for relevant engineering studies, but dedicated bachelor’s programs specifically called Aerospace Engineering are limited. Mechanical engineering is a common alternative basis for later aerospace specialization.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "How long will it take to become an aerospace engineer in Switzerland?",
-      "lead": "A typical route is a three-year bachelor’s degree followed by a specialized master’s degree, which can take another 1.5–2 years depending on the program.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Does Aerospace Engineering require IELTS in Switzerland?",
-      "lead": "No, not at all. Many bachelor’s programs are mainly taught in German or French, so you may need the corresponding language certificate instead. English-language requirements vary according to program, especially at master’s level.",
-      "groups": []
+      "groups": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "How long will it take to become an aerospace engineer in Switzerland?",
+              "desc": "A typical route is a three-year bachelor’s degree followed by a specialized master’s degree, which can take another 1.5–2 years depending on the program."
+            },
+            {
+              "title": "Does Aerospace Engineering require IELTS in Switzerland?",
+              "desc": "No, not at all. Many bachelor’s programs are mainly taught in German or French, so you may need the corresponding language certificate instead. English-language requirements vary according to program, especially at master’s level."
+            }
+          ]
+        }
+      ]
     },
     {
       "slot": "universities",

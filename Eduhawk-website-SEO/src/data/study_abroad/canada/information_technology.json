@@ -166,7 +166,7 @@
         {
           "t": "p",
           "items": [
-            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey.."
+            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey."
           ]
         }
       ]
@@ -188,13 +188,7 @@
           "items": [
             "Information Technology Bachelor's degree",
             "Information Technology Bachelor of Science",
-            "Applied Information Technology Bachelor's degree",
-            "Information Systems Bachelor's degree",
-            "Computer Science Bachelor's degree",
-            "Software Engineering Bachelor's degree",
-            "Cybersecurity Bachelor's degree",
-            "Data Science Bachelor's degree",
-            "Network engineering bachelor's degree",
+            "Applied Information Technology Bachelor's degree Information Systems Bachelor's degree Computer Science Bachelor's degree Software Engineering Bachelor's degree Cybersecurity Bachelor's degree Data Science Bachelor's degree Network engineering bachelor's degree",
             "Business Information Systems Bachelor's degree"
           ]
         },
@@ -213,18 +207,9 @@
         {
           "t": "ul",
           "items": [
-            "Information Technology Master's",
-            "Information Systems Master's",
-            "Applied Computing Master's",
-            "Computer Science Master's degree",
-            "Computer Engineering Master's degree",
-            "Cybersecurity Master's",
-            "Data Science Master's",
-            "Business Analytics Master's Program",
-            "Information Systems Security Master's degree",
-            "Digital Transformation Master",
-            "Software Engineering Master of Engineering",
-            "IT Management Master's degree"
+            "Information Technology Master's Information Systems Master's Applied Computing Master's Computer Science Master's degree Computer Engineering Master's degree Cybersecurity Master's Data Science Master's Business Analytics Master's Program",
+            "Information Systems Security Master's degree Digital Transformation Master",
+            "Software Engineering Master of Engineering IT Management Master's degree"
           ]
         }
       ]
@@ -412,8 +397,7 @@
             "A valid passport number.",
             "A personal statement or a statement of intent, if necessary.",
             "Letters of recommendation, if necessary.",
-            "A portfolio or resume, upon request.",
-            "paid the application fee and finished the online application."
+            "A portfolio or resume, upon request. paid the application fee and finished the online application."
           ]
         },
         {
@@ -468,35 +452,6 @@
       "title": "The cost of studying information technology in Canada",
       "lead": "The institution, program, degree level, location, and lifestyle all affect the overall cost. The following numbers are not official university fee quotes; rather, they represent general planning estimates for overseas students.",
       "groups": [
-        {
-          "t": "table",
-          "headers": [
-            "Annual tuition fees",
-            "CAD 20,000–55,000+"
-          ],
-          "rows": [
-            [
-              "Lodging",
-              "CAD 8,000–18,000 annually"
-            ],
-            [
-              "Food and groceries",
-              "CAD 3,000–6,000 annually"
-            ],
-            [
-              "Transportation",
-              "CAD 800–2,000 annually"
-            ],
-            [
-              "Academic supplies, software",
-              "CAD 500–2,000 annually"
-            ],
-            [
-              "Personal Expenses and Health Insurance",
-              "CAD 1,500–4,000 annually"
-            ]
-          ]
-        },
         {
           "t": "ul",
           "items": [
@@ -675,16 +630,7 @@
         {
           "t": "ul",
           "items": [
-            "IT Support Expert",
-            "Network Supervisor",
-            "Administrator of Systems",
-            "Database Manager",
-            "Web Developer",
-            "Junior Software Developer",
-            "IT Service Desk Analyst",
-            "Junior Analyst for Cybersecurity",
-            "Engineer for Technical Support",
-            "Analyst for IT Operations"
+            "IT Support Expert Network Supervisor Administrator of Systems Database Manager Web Developer Junior Software Developer IT Service Desk Analyst Junior Analyst for Cybersecurity Engineer for Technical Support Analyst for IT Operations"
           ]
         },
         {
@@ -702,18 +648,7 @@
         {
           "t": "ul",
           "items": [
-            "IT Advisor",
-            "Cloud Engineer",
-            "Engineer for Cybersecurity",
-            "Analyst of Information Systems",
-            "Data Engineer",
-            "Architect of Systems",
-            "Network Engineer",
-            "Engineer for DevOps",
-            "Project Manager for IT",
-            "Manager of IT Services",
-            "Database Architect",
-            "Risk Analyst for Technology"
+            "IT Advisor Cloud Engineer Engineer for Cybersecurity Analyst of Information Systems Data Engineer Architect of Systems Network Engineer Engineer for DevOps Project Manager for IT Manager of IT Services Database Architect Risk Analyst for Technology"
           ]
         },
         {

@@ -121,15 +121,8 @@
         {
           "t": "ul",
           "items": [
-            "Process Engineering Chemistry",
-            "Engineering Mathematics and Physics",
-            "Thermodynamics",
-            "Heat Transfer and Fluid Mechanics",
-            "Engineering of Chemical Reactions",
-            "Equipment and Design Processes",
-            "Chemistry of Industry",
-            "Processes of Separation",
-            "Science of Materials",
+            "Process Engineering Chemistry Engineering Mathematics and Physics Thermodynamics",
+            "Heat Transfer and Fluid Mechanics Engineering of Chemical Reactions Equipment and Design Processes Chemistry of Industry Processes of Separation Science of Materials",
             "Environmental Engineering and Waste Disposal"
           ]
         },
@@ -371,14 +364,7 @@
         {
           "t": "ul",
           "items": [
-            "Chemical Engineering Process",
-            "Industrial Production and Manufacturing",
-            "Drug manufacturing",
-            "Quality Control & Assurance",
-            "Management of Environmental Processes",
-            "Food Processing and Technology",
-            "Materials and Energy Industry",
-            "Development and research"
+            "Chemical Engineering Process Industrial Production and Manufacturing Drug manufacturing Quality Control & Assurance Management of Environmental Processes Food Processing and Technology Materials and Energy Industry Development and research"
           ]
         },
         {

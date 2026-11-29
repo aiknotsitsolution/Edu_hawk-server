@@ -143,15 +143,9 @@
           "t": "ul",
           "items": [
             "Electrical and computer engineering master's degree",
-            "Master of Applied Science in Computer and Electrical Engineering",
-            "Electrical engineering master's degree",
+            "Master of Applied Science in Computer and Electrical Engineering Electrical engineering master's degree",
             "Telecommunications Engineering Master of Engineering",
-            "Communication Systems Engineering Master's degree",
-            "Electronics Engineering Master's",
-            "Microelectronics Master's",
-            "Signal Processing Master's",
-            "Embedded Systems Master's",
-            "Wireless Communications Master's"
+            "Communication Systems Engineering Master's degree Electronics Engineering Master's Microelectronics Master's Signal Processing Master's Embedded Systems Master's Wireless Communications Master's"
           ]
         }
       ]
@@ -310,8 +304,7 @@
             "A current curriculum vitae (CV) or resume.",
             "GRE results, if relevant.",
             "A statement of research interests or a research proposal for certain research initiatives.",
-            "Information about relevant work experience, publications, and academic initiatives, if any.",
-            "filled out the online application and covered the application fee."
+            "Information about relevant work experience, publications, and academic initiatives, if any. filled out the online application and covered the application fee."
           ]
         },
         {
@@ -332,19 +325,6 @@
           "t": "p",
           "items": [
             "Annual Costs"
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Tuition Costs",
-            "CAD 20,000–60,000+"
-          ],
-          "rows": [
-            [
-              "Lodging",
-              "CAD 8,000–18,000"
-            ]
           ]
         },
         {

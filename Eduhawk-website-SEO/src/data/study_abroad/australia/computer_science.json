@@ -100,10 +100,8 @@
           "items": [
             "Internationally acknowledged postgraduate degrees",
             "Possibilities for learning about new computing technology",
-            "Projects focused on the industry and hands-on learning",
-            "exposure to cutting-edge computer and artificial intelligence research",
-            "Possibilities for improving programming and problem-solving abilities",
-            "Multicultural educational settings",
+            "Projects focused on the industry and hands-on learning exposure to cutting-edge computer and artificial intelligence research",
+            "Possibilities for improving programming and problem-solving abilities Multicultural educational settings",
             "Possible job paths in the digital and technology sectors",
             "Possibilities to develop professional networks through industry involvement and academic projects",
             "Individual talents, experience, employer demands, and labor market conditions all influence career results."
@@ -162,17 +160,10 @@
         {
           "t": "ul",
           "items": [
-            "Computer Science Master's degree",
-            "Information Technology Master's degree",
-            "Software Engineering Master's degree",
-            "Master of Science in Data",
-            "Artificial Intelligence Master's",
-            "Cybersecurity Master's degree",
-            "Information Systems Master's degree",
-            "Computer Engineering Master's degree",
+            "Computer Science Master's degree Information Technology Master's degree Software Engineering Master's degree",
+            "Master of Science in Data Artificial Intelligence Master's Cybersecurity Master's degree Information Systems Master's degree Computer Engineering Master's degree",
             "Business Information Systems Master's degree",
-            "Information Technology Management Master's degree",
-            "Master of Machine Learning",
+            "Information Technology Management Master's degree Master of Machine Learning",
             "Cloud computing master's degree or similar computer programs"
           ]
         }
@@ -226,10 +217,8 @@
         {
           "t": "ul",
           "items": [
-            "An accredited bachelor's degree in computer science, information technology, software engineering, computer engineering, or a similar field",
-            "Adequate academic achievement",
-            "Prerequisites in programming, math, or computing, if necessary",
-            "Proficiency in English",
+            "An accredited bachelor's degree in computer science, information technology, software engineering, computer engineering, or a similar field Adequate academic achievement",
+            "Prerequisites in programming, math, or computing, if necessary Proficiency in English",
             "Degree certificates and academic records",
             "Extra documents that the university has specified",
             "While technical master's degrees may need prior computing skills, several colleges admit graduates from other fields for specific computing programs.",
@@ -264,9 +253,7 @@
         {
           "t": "ul",
           "items": [
-            "Academic IELTS",
-            "iBT for the TOEFL",
-            "Academic PTE"
+            "Academic IELTS iBT for the TOEFL Academic PTE"
           ]
         },
         {
@@ -339,18 +326,7 @@
         {
           "t": "ul",
           "items": [
-            "High-Level Programming",
-            "Data Structures and Algorithms",
-            "Development of Software",
-            "Systems for Database Management",
-            "Networks of Computers",
-            "Systems of Operations",
-            "Artificial Intelligence",
-            "Learning by Machine",
-            "Analytics and Data Science",
-            "Cybersecurity",
-            "Cloud Computing",
-            "Dispersed Systems",
+            "High-Level Programming Data Structures and Algorithms Development of Software Systems for Database Management Networks of Computers Systems of Operations Artificial Intelligence Learning by Machine Analytics and Data Science Cybersecurity Cloud Computing Dispersed Systems",
             "Methods of Research and Computer Projects",
             "Research dissertations, industry-based assignments, internships, and capstone projects are all part of several curricula.",
             "Each university has different requirements for the duration, curriculum, and projects."
@@ -381,11 +357,8 @@
             "The cost of attending college",
             "Application fee for a student visa",
             "Health Coverage for International Students (OSHC)",
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transportation",
-            "Study materials, software, and a laptop",
-            "Individual costs",
+            "Lodging and utilities Food and groceries Public transportation",
+            "Study materials, software, and a laptop Individual costs",
             "Travel and upfront settlement expenses"
           ]
         },
@@ -423,8 +396,7 @@
         {
           "t": "ul",
           "items": [
-            "Scholarships for academic merit",
-            "Scholarships for international students",
+            "Scholarships for academic merit Scholarships for international students",
             "Scholarships for computing and technology that are unique to a faculty",
             "Research scholarships for qualified candidates seeking a research degree",
             "Opportunities that are financed by the government or unique to a nation, when available",
@@ -459,21 +431,8 @@
         {
           "t": "ul",
           "items": [
-            "Developer of Software",
-            "Engineer for software",
-            "A computer scientist",
-            "Analyst of Data",
-            "A data scientist",
-            "Engineer for Machine Learning",
-            "Engineer for artificial intelligence",
-            "Analyst for Cybersecurity",
-            "Engineer for the Cloud",
-            "Engineer for DevOps",
-            "Analyst of Systems",
-            "Administrator of a Database",
-            "Engineer for Networks",
-            "Engineer for Research and Development",
-            "IT Advisor"
+            "Developer of Software Engineer for software A computer scientist Analyst of Data A data scientist Engineer for Machine Learning Engineer for artificial intelligence Analyst for Cybersecurity Engineer for the Cloud Engineer for DevOps Analyst of Systems Administrator of a Database Engineer for Networks",
+            "Engineer for Research and Development IT Advisor"
           ]
         },
         {
@@ -531,67 +490,6 @@
       ]
     },
     {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "ADMISSION PROCEDURE",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Evaluation of the Profile",
-          "desc": "Examine the student's bachelor's degree, academic standing, programming experience, financial situation, and career goals."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Making a short list of courses",
-          "desc": "Choose appropriate curricula in software engineering, computer science, information technology, or specialized computing."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Verification of Eligibility",
-          "desc": "Examine the course length, available specializations, English language proficiency criteria, and academic prerequisites."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Prepare the Document",
-          "desc": "Organize degree certificates, passport information, English test scores, academic transcripts, and supporting documentation."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Submission of the Application",
-          "desc": "Use the official application procedure provided by the university to submit the application."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Proposal and Acceptance",
-          "desc": "Before accepting, go over the terms of the offer, the tuition costs, the deposit requirements, and the deadlines."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Enrollment Confirmation",
-          "desc": "If applicable, get the Confirmation of Enrollment (CoE) by completing the necessary acceptance and payment procedures."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Applying for a Student Visa",
-          "desc": "As required by the Australian government, prepare the visa application and accompanying documentation."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Getting Ready Before Departure",
-          "desc": "Make travel, lodging, insurance, and arrival plans."
-        }
-      ]
-    },
-    {
       "slot": "documents",
       "eyebrow": "Required Documents",
       "title": "REQUIRED DOCUMENTS",
@@ -606,8 +504,7 @@
           "t": "ul",
           "items": [
             "A valid passport",
-            "Certificate of bachelor's degree or temporary certificate",
-            "Marksheets and academic transcripts",
+            "Certificate of bachelor's degree or temporary certificate Marksheets and academic transcripts",
             "Updated resume or curriculum vitae",
             "If necessary, a statement of purpose",
             "Results of an English language test",
@@ -649,10 +546,8 @@
           "t": "ul",
           "items": [
             "Verification of Enrollment",
-            "Health Coverage for International Students",
-            "Capacity to pay",
-            "Evidence in English, when necessary",
-            "Requirement for genuine students",
+            "Health Coverage for International Students Capacity to pay",
+            "Evidence in English, when necessary Requirement for genuine students",
             "Requirements for character and health",
             "Application fees and identity papers"
           ]
@@ -693,13 +588,11 @@
           "items": [
             "Evaluation of academic eligibility and profile",
             "Shortlisting courses in computer science",
-            "Comparison of universities and specializations",
-            "Advice regarding application materials",
+            "Comparison of universities and specializations Advice regarding application materials",
             "Help with the application process",
             "Details about scholarship opportunities and tuition costs",
             "Advice on comprehending admission offers",
-            "Guidance on student visa documentation",
-            "Planning prior to departure"
+            "Guidance on student visa documentation Planning prior to departure"
           ]
         },
         {

@@ -59,8 +59,7 @@
         {
           "t": "list",
           "items": [
-            "Bachelor's degree certificate in Civil Engineering or a relevant field",
-            "Bachelor's academic transcripts",
+            "Bachelor's degree certificate in Civil Engineering or a relevant field Bachelor's academic transcripts",
             "Required engineering and mathematics coursework",
             "Minimum academic performance specified by the university",
             "Relevant academic background for the chosen specialisation"
@@ -89,11 +88,8 @@
         {
           "t": "list",
           "items": [
-            "Completed online application",
-            "Valid passport",
-            "Curriculum vitae (CV)",
-            "Motivation letter or statement of purpose",
-            "Recommendation letters, if required",
+            "Completed online application Valid passport Curriculum vitae (CV)",
+            "Motivation letter or statement of purpose Recommendation letters, if required",
             "Additional supporting documents requested by the university"
           ]
         },
@@ -109,41 +105,18 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Degree",
-            "Annual Tuition Fee"
-          ],
-          "rows": [
-            [
-              "",
-              ""
-            ],
-            [
-              "Master's Degree",
-              "€17,000 (Approx. ₹17,85,000)"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "The approximate INR amount is calculated using an indicative exchange rate of €1 \\= ₹105.",
             "Tuition fees vary between universities and programmes. Students should confirm the latest fee structure before applying.",
             "INR amounts are approximate and may change depending on exchange rates and university fee updates.",
-            "### Living Expenses",
-            "Students should budget for:"
+            "### Living Expenses Students should budget for:"
           ]
         },
         {
           "t": "list",
           "items": [
-            "Accommodation",
-            "Food and groceries",
-            "Local transportation",
-            "Health insurance",
-            "Study materials",
-            "Personal expenses"
+            "Accommodation Food and groceries Local transportation Health insurance Study materials Personal expenses"
           ]
         },
         {
@@ -184,14 +157,7 @@
         {
           "t": "list",
           "items": [
-            "Structural engineering",
-            "Construction engineering",
-            "Infrastructure development",
-            "Building technology",
-            "Geotechnical engineering",
-            "Transportation engineering",
-            "Construction project management",
-            "Engineering consultancy"
+            "Structural engineering Construction engineering Infrastructure development Building technology Geotechnical engineering Transportation engineering Construction project management Engineering consultancy"
           ]
         },
         {
@@ -211,16 +177,7 @@
         {
           "t": "list",
           "items": [
-            "Civil Engineer",
-            "Structural Engineer",
-            "Construction Engineer",
-            "Site Engineer",
-            "Project Engineer",
-            "Infrastructure Engineer",
-            "Geotechnical Engineer",
-            "Transportation Engineer",
-            "Building Technology Specialist",
-            "Construction Project Manager"
+            "Civil Engineer Structural Engineer Construction Engineer Site Engineer Project Engineer Infrastructure Engineer Geotechnical Engineer Transportation Engineer Building Technology Specialist Construction Project Manager"
           ]
         },
         {
@@ -233,15 +190,7 @@
         {
           "t": "list",
           "items": [
-            "Construction companies",
-            "Infrastructure development",
-            "Engineering consultancy",
-            "Structural design",
-            "Transportation",
-            "Real estate development",
-            "Sustainable construction",
-            "Government infrastructure projects",
-            "Research and development"
+            "Construction companies Infrastructure development Engineering consultancy Structural design Transportation Real estate development Sustainable construction Government infrastructure projects Research and development"
           ]
         },
         {
@@ -260,9 +209,7 @@
           "t": "list",
           "items": [
             "Class 10 marksheet and certificate",
-            "Class 12 marksheet and certificate",
-            "Bachelor's degree certificate",
-            "Bachelor's academic transcripts",
+            "Class 12 marksheet and certificate Bachelor's degree certificate Bachelor's academic transcripts",
             "Additional academic documents, if requested"
           ]
         },
@@ -275,8 +222,7 @@
         {
           "t": "list",
           "items": [
-            "Valid passport",
-            "Passport-size photograph, if required"
+            "Valid passport Passport-size photograph, if required"
           ]
         },
         {
@@ -301,10 +247,8 @@
         {
           "t": "list",
           "items": [
-            "Completed application form",
-            "Curriculum vitae (CV)",
-            "Motivation letter or statement of purpose, if required",
-            "Recommendation letters, if required",
+            "Completed application form Curriculum vitae (CV)",
+            "Motivation letter or statement of purpose, if required Recommendation letters, if required",
             "Additional supporting documents requested by the university"
           ]
         },
@@ -318,11 +262,7 @@
           "t": "list",
           "items": [
             "Admission letter",
-            "Proof of tuition payment or scholarship, as applicable",
-            "Proof of funds",
-            "Required insurance documents",
-            "Residence permit application documents",
-            "Accommodation details, if requested"
+            "Proof of tuition payment or scholarship, as applicable Proof of funds Required insurance documents Residence permit application documents Accommodation details, if requested"
           ]
         },
         {
@@ -355,13 +295,8 @@
             "Civil Engineering in Finland for Indian Students",
             "Study Civil Engineering in Finland",
             "Civil Engineering Universities in Finland",
-            "Civil Engineering Master's Admission in Finland",
-            "Edu-Hawk Worldwide Study Abroad"
+            "Civil Engineering Master's Admission in Finland Edu-Hawk Worldwide Study Abroad"
           ]
-        },
-        {
-          "t": "p",
-          "items": []
         }
       ]
     },

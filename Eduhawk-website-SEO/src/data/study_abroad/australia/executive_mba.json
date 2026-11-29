@@ -217,21 +217,8 @@
         {
           "t": "ul",
           "items": [
-            "Leadership in Strategy",
-            "Business Finance",
-            "Strategy for Business",
-            "International Business Administration",
-            "Management of Marketing",
-            "Management of Human Resources",
-            "Innovation and Entrepreneurship",
-            "Transformation to Digital",
-            "Innovation and Technology Management",
-            "Supply Chain Management and Operations",
-            "Corporate Governance",
-            "Risk Control",
-            "Organizational Transformation",
-            "Analytics for Business",
-            "Sustainability and Conscientious Leadership"
+            "Leadership in Strategy Business Finance Strategy for Business International Business Administration Management of Marketing Management of Human Resources Innovation and Entrepreneurship Transformation to Digital Innovation and Technology Management",
+            "Supply Chain Management and Operations Corporate Governance Risk Control Organizational Transformation Analytics for Business Sustainability and Conscientious Leadership"
           ]
         },
         {
@@ -304,9 +291,7 @@
         {
           "t": "ul",
           "items": [
-            "TOEFL",
-            "iBT IELTS Academic",
-            "PTE Academic",
+            "TOEFL iBT IELTS Academic PTE Academic",
             "Additional exams that the university accepts"
           ]
         },
@@ -347,10 +332,8 @@
             "Degree certificates and academic records",
             "Curriculum vitae or professional resume",
             "Proof of relevant work experience",
-            "Essays for applications or personal statements",
-            "Expert references",
-            "Results of any appropriate English language tests",
-            "Interview or other evaluation"
+            "Essays for applications or personal statements Expert references",
+            "Results of any appropriate English language tests Interview or other evaluation"
           ]
         },
         {
@@ -394,11 +377,8 @@
         {
           "t": "ul",
           "items": [
-            "Tuition costs for the program",
-            "Application costs, if any",
-            "Educational resources",
-            "Accommodation or transportation for required residential modules",
-            "Meals and transportation",
+            "Tuition costs for the program Application costs, if any Educational resources",
+            "Accommodation or transportation for required residential modules Meals and transportation",
             "When applicable, health insurance and visa-related costs"
           ]
         },
@@ -442,10 +422,8 @@
         {
           "t": "ul",
           "items": [
-            "Scholarships depends on university",
-            "Merit-based honors",
-            "Scholarships for leadership or professional accomplishments",
-            "Education funded by employers",
+            "Scholarships depends on university Merit-based honors",
+            "Scholarships for leadership or professional accomplishments Education funded by employers",
             "Tuition refund from the employer",
             "When available, installment payment plans",
             "Opportunities for outside funding for qualified candidates"
@@ -479,11 +457,9 @@
           "t": "ul",
           "items": [
             "Manager of the Business Unit",
-            "General Manager, Senior Operations Manager, and Strategy Manager",
-            "Director of Business Development",
+            "General Manager, Senior Operations Manager, and Strategy Manager Director of Business Development",
             "Director of Marketing, Finance Manager, Management Consultant, Program or Portfolio Manager",
-            "Regional Business Manager, Corporate Strategy Leader, Entrepreneur, or Business Owner",
-            "Senior Executive Positions"
+            "Regional Business Manager, Corporate Strategy Leader, Entrepreneur, or Business Owner Senior Executive Positions"
           ]
         },
         {
@@ -491,73 +467,6 @@
           "items": [
             "Prior experience, industry expertise, professional performance, employer demands, and market conditions all play a role in career advancement. A promotion, senior role, pay raise, or employment in Australia are not assured with an Executive MBA."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Indian Students Admission Procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Evaluate Your Career Profile",
-          "desc": "Examine your educational background, professional experience, managerial duties, and career objectives."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Make a Shortlist of Appropriate Programs",
-          "desc": "Examine Executive MBA programs according to their requirements for professional experience, duration, location, curriculum, and mode of delivery."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Verify Your Eligibility",
-          "desc": "Verify professional experience, educational background, English language proficiency, and any other selection requirements."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Get the paperwork ready",
-          "desc": "Organize the necessary academic records, professional resume, references, English test scores, and application essays."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Send in the application",
-          "desc": "Apply via an approved method or the university's official application webpage."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Finish the Evaluations",
-          "desc": "If asked, participate in an interview or finish any further tests."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Examine the Offer",
-          "desc": "Examine the requirements for enrollment, course layout, tuition costs, deadlines for payments, and admission conditions."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Make Study and Funding Plans",
-          "desc": "Verify the program's funding source and whether the study timetable aligns with professional obligations."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Examine the Visa Requirements",
-          "desc": "Use official Australian Government guidelines to ascertain the relevant visa procedure and documentation requirements if you are moving to Australia."
-        },
-        {
-          "t": "step",
-          "step": 10,
-          "title": "Get Ready to Enrolll",
-          "desc": "Finish the necessary enrollment procedures and, if needed, make travel and lodging arrangements."
         }
       ]
     },
@@ -575,13 +484,10 @@
         {
           "t": "ul",
           "items": [
-            "A valid passport",
-            "Certificate of bachelor's degree",
-            "Transcripts of academic work",
+            "A valid passport Certificate of bachelor's degree Transcripts of academic work",
             "Curriculum vitae or professional resume",
             "Letters of employment or other proof of prior employment",
-            "Application essays or statements of purpose",
-            "Expert references",
+            "Application essays or statements of purpose Expert references",
             "Results of any necessary English language tests",
             "Proof of leadership or management duties, if needed",
             "Financial records for pertinent financing or visa procedures",

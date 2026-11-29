@@ -96,33 +96,28 @@
           "desc": "Located near UN and WHO headquarters, world-famous for international relations, biomedical sciences, and multilateral diplomacy."
         }
       ],
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Do I need IELTS for Chemical Engineering in Switzerland?",
-      "lead": "Not always. Many bachelor’s programs are taught mainly in German or French, so knowledge of the relevant language may be required instead Check out your preferred programme's language policy.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Are there any Chemical Engineering bachelor’s programs taught in English in Switzerland?",
-      "lead": "Not many options are taught fully in English. Some courses are taught in English, but not necessarily the entire bachelor's degree.",
-      "groups": []
+      "groups": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Do I need IELTS for Chemical Engineering in Switzerland?",
+              "desc": "Not always. Many bachelor’s programs are taught mainly in German or French, so knowledge of the relevant language may be required instead Check out your preferred programme's language policy."
+            },
+            {
+              "title": "Are there any Chemical Engineering bachelor’s programs taught in English in Switzerland?",
+              "desc": "Not many options are taught fully in English. Some courses are taught in English, but not necessarily the entire bachelor's degree."
+            }
+          ]
+        }
+      ]
     },
     {
       "slot": "programs",
       "eyebrow": "Academic Guide",
       "title": "What can I do with a Bachelor’s degree in Chemical Engineering in Switzerland?",
       "lead": "You can work in pharmaceutical manufacturing, chemical processing, process design, biotechnology, materials production, and quality control. You can also apply for a relevant master’s degree, subject to admission requirements.",
-      "groups": [
-        {
-          "t": "p",
-          "items": []
-        }
-      ]
+      "groups": []
     }
   ],
   "faqs": [],

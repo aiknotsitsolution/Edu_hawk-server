@@ -123,11 +123,7 @@
         {
           "t": "ul",
           "items": [
-            "Aircraft structures and materials",
-            "\\\\Engines\\\\",
-            "\\\\Flight dynamics and simulation\\\\",
-            "\\\\Finite element method\\\\",
-            "\\\\Aircraft systems and avionics\\\\",
+            "Aircraft structures and materials \\\\Engines\\\\ \\\\Flight dynamics and simulation\\\\ \\\\Finite element method\\\\ \\\\Aircraft systems and avionics\\\\",
             "Flight test and performance evaluation",
             "\\\\Development and research in engineering\\\\"
           ]
@@ -316,10 +312,7 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Accommodation and utility costs\\\\",
-            "Food and groceries",
-            "\\\\Public transit\\\\",
-            "\\\\Medical insurance\\\\",
+            "\\\\Accommodation and utility costs\\\\ Food and groceries \\\\Public transit\\\\ \\\\Medical insurance\\\\",
             "\\\\Visa and immigration expenses\\\\, where applicable",
             "Books, supplies and personal expenses."
           ]
@@ -453,8 +446,7 @@
         {
           "t": "ul",
           "items": [
-            "Aeronautical Engineering",
-            "\\\\Aerospace Design Engineer\\\\"
+            "Aeronautical Engineering \\\\Aerospace Design Engineer\\\\"
           ]
         },
         {
@@ -466,11 +458,7 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Flight Testing Engineer\\\\",
-            "\\\\Aerodynamic Engineer\\\\",
-            "Computational Fluid Dynamics Engineer",
-            "\\\\Aircraft Systems Engineer",
-            "\\\\Engineer (Avionics)"
+            "\\\\Flight Testing Engineer\\\\ \\\\Aerodynamic Engineer\\\\ Computational Fluid Dynamics Engineer \\\\Aircraft Systems Engineer \\\\Engineer (Avionics)"
           ]
         },
         {

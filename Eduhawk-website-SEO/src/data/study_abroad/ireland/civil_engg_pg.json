@@ -773,22 +773,21 @@
           "items": [
             "11 FAQs"
           ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "How long is a Master's in Civil Engineering in Ireland?",
+              "desc": "Many full-time \\\\taught masters programs are one year long\\. Some program structures (including research degrees) may take longer. Refer to the exact course page for its duration."
+            },
+            {
+              "title": "Can I get admission with a BTech in Civil Engineering from India?",
+              "desc": "Yes, a recognized \\\\BE or BTech in Civil Engineering\\\\ is a common qualification for these programs. Admission is subject to the academic requirements of the university, grades and subject content and English-language conditions."
+            }
+          ]
         }
       ]
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "How long is a Master's in Civil Engineering in Ireland?",
-      "lead": "Many full-time \\\\taught masters programs are one year long\\. Some program structures (including research degrees) may take longer. Refer to the exact course page for its duration.",
-      "groups": []
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Application Journey",
-      "title": "Can I get admission with a BTech in Civil Engineering from India?",
-      "lead": "Yes, a recognized \\\\BE or BTech in Civil Engineering\\\\ is a common qualification for these programs. Admission is subject to the academic requirements of the university, grades and subject content and English-language conditions.",
-      "groups": []
     },
     {
       "slot": "tuition",

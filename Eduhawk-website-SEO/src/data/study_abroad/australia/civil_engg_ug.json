@@ -152,8 +152,7 @@
           "t": "ul",
           "items": [
             "Construction engineering, structural engineering, and management",
-            "Geotechnical engineering, transportation engineering, water resources engineering, environmental engineering, and infrastructure engineering",
-            "Engineering Design and Surveying",
+            "Geotechnical engineering, transportation engineering, water resources engineering, environmental engineering, and infrastructure engineering Engineering Design and Surveying",
             "The university and chosen degree determine the availability of specializations."
           ]
         }
@@ -181,10 +180,8 @@
           "items": [
             "Obtaining a Class 12 diploma or a comparable credential",
             "One of the compulsory subjects is mathematics.",
-            "Depending on the university, physics and other science courses may be offered.",
-            "academic standing that satisfies the prerequisites for admission to the program.",
-            "Evidence of fluency in English, if needed.",
-            "a current passport and the necessary paperwork for the application."
+            "Depending on the university, physics and other science courses may be offered. academic standing that satisfies the prerequisites for admission to the program.",
+            "Evidence of fluency in English, if needed. a current passport and the necessary paperwork for the application."
           ]
         }
       ]
@@ -294,13 +291,10 @@
         {
           "t": "ul",
           "items": [
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transportation",
+            "Lodging and utilities Food and groceries Public transportation",
             "Study guides, software, and books",
             "Health Coverage for International Students (OSHC)",
-            "Application for a visa and associated costs",
-            "Emergency and personal costs",
+            "Application for a visa and associated costs Emergency and personal costs",
             "Living expenses differ depending on the city, type of lodging, and way of living. Housing expenses in Sydney and Melbourne could differ from those in smaller cities or rural areas."
           ]
         }
@@ -326,8 +320,7 @@
         {
           "t": "ul",
           "items": [
-            "Scholarships for international merit",
-            "Awards for academic excellence",
+            "Scholarships for international merit Awards for academic excellence",
             "Scholarships for international students tailored to a university",
             "Awards pertaining to engineering or faculty, when applicable",
             "Opportunities for qualified outside funding",
@@ -361,8 +354,7 @@
         {
           "t": "ul",
           "items": [
-            "Civil Engineer Graduate",
-            "Engineer for Civil Design",
+            "Civil Engineer Graduate Engineer for Civil Design",
             "Graduate in structural engineering, site engineer, coordinator of construction projects",
             "Graduate students in geotechnical engineering, transportation engineering, water resources engineering, infrastructure project assistant, estimation or planning engineering",
             "Construction firms, engineering consultancies, infrastructure developers, transportation projects, water utilities, government contractors, and environmental engineering organizations are examples of potential job areas."
@@ -405,67 +397,6 @@
       ]
     },
     {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Indian Students Admission Procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Evaluation of the Profile",
-          "desc": "Examine your grades from class 12, your background in math and physics, your level of English, your budget, and your chosen study space."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Shortlisting courses and universities",
-          "desc": "Examine the course material, prerequisites, cost of tuition, accreditation, and available enrollment."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Prepare the Document",
-          "desc": "Prepare your passport information, academic records, any necessary English test scores, and any supporting documentation."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Submission of the Application",
-          "desc": "Apply using the university's application process, either directly or through an authorized representative."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Letter of Offer",
-          "desc": "The university may make an unconditional or conditional offer to those who qualify. Carefully read each and every condition."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Take the Offer",
-          "desc": "Finish the necessary acceptance procedures and pay the tuition deposit or any additional fees the university specifies."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Enrollment Confirmation",
-          "desc": "Obtain the Confirmation of Enrollment (CoE) by fulfilling the provider's requirements."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Applying for a Student Visa",
-          "desc": "Apply for the appropriate student visa to Australia and submit the necessary documentation."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Getting Ready Before Departure",
-          "desc": "Before leaving, make travel, lodging, health insurance, and other practical arrangements."
-        }
-      ]
-    },
-    {
       "slot": "documents",
       "eyebrow": "Required Documents",
       "title": "Documents Needed",
@@ -480,8 +411,7 @@
           "t": "ul",
           "items": [
             "Marksheet and certificate for Class 10",
-            "Marksheet and certificate for class 12",
-            "A valid passport",
+            "Marksheet and certificate for class 12 A valid passport",
             "Test results in English, if needed",
             "Academic records and supplementary materials",
             "If asked, a personal statement or additional documentation",
@@ -554,13 +484,9 @@
           "items": [
             "Initial evaluation of academic profile",
             "Shortlisting for university courses in civil engineering",
-            "Review of eligibility for Indian Class 12 credentials",
-            "Budgeting and tuition fees",
-            "Advice regarding application materials",
-            "assistance in the admission process for universities",
+            "Review of eligibility for Indian Class 12 credentials Budgeting and tuition fees Advice regarding application materials assistance in the admission process for universities",
             "Offer letter with enrollment instructions",
-            "Guidance on student visa documentation",
-            "Planning prior to departure",
+            "Guidance on student visa documentation Planning prior to departure",
             "Before making a final choice, students should independently evaluate all admission, fee, accreditation, and visa requirements as well as official institution information."
           ]
         }

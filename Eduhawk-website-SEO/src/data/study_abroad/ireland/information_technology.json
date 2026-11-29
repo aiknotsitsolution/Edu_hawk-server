@@ -396,13 +396,6 @@
       ]
     },
     {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Verify requirements: Make sure you have the necessary qualifications and academic performance to be admitted.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "language",
       "eyebrow": "Language Proficiency",
       "title": "Documents: Gather your academic certificates, transcripts, passport details and English language proof, if required.",
@@ -518,7 +511,7 @@
         {
           "t": "ul",
           "items": [
-            "Cloud Engineer..",
+            "Cloud Engineer.",
             "Data analyst."
           ]
         },

@@ -86,15 +86,10 @@
         {
           "t": "ul",
           "items": [
-            "Master of Business Studies, if applicable",
-            "Master of Business",
-            "Master's degree in Commerce",
-            "Master of Management",
+            "Master of Business Studies, if applicable Master of Business Master's degree in Commerce Master of Management",
             "Master's degree in International Business",
             "Master's degree in Business Analytics",
-            "Master's degree in Human Resource Management",
-            "Master's degree in Marketing",
-            "Master's degree in Finance",
+            "Master's degree in Human Resource Management Master's degree in Marketing Master's degree in Finance",
             "Master's Program in Project Management"
           ]
         },
@@ -221,21 +216,7 @@
         {
           "t": "ul",
           "items": [
-            "Management of Businesses",
-            "Accounting",
-            "Money",
-            "Promotion",
-            "Global Commerce",
-            "Management of Human Resources",
-            "Analytics for Business",
-            "Innovation and Entrepreneurship",
-            "Management of Projects",
-            "Logistics and Supply Chain",
-            "Economics",
-            "Systems of Information",
-            "Management of Strategy",
-            "Digital Enterprises",
-            "Management of Operations"
+            "Management of Businesses Accounting Money Promotion Global Commerce Management of Human Resources Analytics for Business Innovation and Entrepreneurship Management of Projects Logistics and Supply Chain Economics Systems of Information Management of Strategy Digital Enterprises Management of Operations"
           ]
         },
         {
@@ -350,8 +331,7 @@
             "GRE or GMAT results for particular classes",
             "An extra evaluation or interview",
             "Work experience that is pertinent",
-            "A curriculum vitae or resume",
-            "Professional or scholarly references",
+            "A curriculum vitae or resume Professional or scholarly references",
             "Subjects required for specialized programs"
           ]
         },
@@ -402,14 +382,10 @@
         {
           "t": "ul",
           "items": [
-            "The cost of tuition",
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transportation",
+            "The cost of tuition Lodging and utilities Food and groceries Public transportation",
             "Health Coverage for International Students (OSHC)",
             "Books and study guides",
-            "The cost of applying for a student visa",
-            "Emergency and personal costs"
+            "The cost of applying for a student visa Emergency and personal costs"
           ]
         },
         {
@@ -441,10 +417,7 @@
           "t": "ul",
           "items": [
             "Possible choices consist of:",
-            "Merit-based scholarships at universities",
-            "Scholarships for international students",
-            "Awards for academic excellence",
-            "Scholarships specific to faculty",
+            "Merit-based scholarships at universities Scholarships for international students Awards for academic excellence Scholarships specific to faculty",
             "Grants for tuition fees related to a course",
             "Scholarships from outside sources for qualified candidates",
             "The university, degree, intake, academic standing, nationality, and other eligibility requirements all affect the availability of scholarships."
@@ -455,67 +428,6 @@
           "items": [
             "While some scholarships may automatically evaluate qualified applicants, others may require a separate application. The most recent award amount, deadline, renewal requirements, and course eligibility should all be verified by students."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "careers",
-      "eyebrow": "Career Prospects",
-      "title": "Career Opportunities Following Graduation",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Evaluation of the Profile",
-          "desc": "Examine educational background, prior coursework, English language skills, financial situation, and professional objectives."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Choosing a Course",
-          "desc": "Examine the curriculum, length, specializations, cost of tuition, and career goals of pertinent postgraduate business schools."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Verify Your Eligibility",
-          "desc": "Verify any job experience or entrance exam requirements, as well as any academic prerequisites and English language proficiency requirements."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Prepare the Document",
-          "desc": "Prepare your passport, diplomas, academic credentials, and any necessary English test results."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Applying to Universities",
-          "desc": "Use an approved application channel or the university's official portal to submit your application."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Letter of Offer",
-          "desc": "Examine the enrollment requirements, deadlines, tuition deposit, and terms of the offer."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Verification of Enrollment",
-          "desc": "Obtain the necessary enrollment paperwork and finish the necessary acceptance procedures."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Applying for a Student Visa",
-          "desc": "If applicable, prepare the necessary documentation and submit an application for an Australian student visa (subclass 500)."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Getting Ready Before Departure",
-          "desc": "Make travel, lodging, insurance, financial planning, and orientation arrangements."
         }
       ]
     },
@@ -534,13 +446,11 @@
           "t": "ul",
           "items": [
             "A valid passport",
-            "Certificate of bachelor's degree or temporary certificate",
-            "Marksheets and academic transcripts",
+            "Certificate of bachelor's degree or temporary certificate Marksheets and academic transcripts",
             "Results of any appropriate English language tests",
             "Current curriculum vitae or resume",
             "If necessary, a statement of purpose",
-            "Letters of recommendation, if necessary",
-            "certifications of employment, if applicable",
+            "Letters of recommendation, if necessary certifications of employment, if applicable",
             "Financial records in order to obtain a visa",
             "When necessary for the visa application, Confirmation of Enrollment (CoE)",
             "Evidence of overseas student health coverage",
@@ -576,8 +486,7 @@
           "t": "ul",
           "items": [
             "Verification of Enrollment from a Qualified Educational Institution",
-            "Proof that satisfies the Genuine Student criterion",
-            "Evidence of financial capacity",
+            "Proof that satisfies the Genuine Student criterion Evidence of financial capacity",
             "Evidence in English, if applicable",
             "Health Coverage for International Students",
             "Requirements for character and health",

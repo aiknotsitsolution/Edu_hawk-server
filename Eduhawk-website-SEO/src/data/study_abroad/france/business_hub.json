@@ -165,35 +165,6 @@
           "items": [
             "Duration of Course"
           ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Bachelor's Degree \\",
-            "03 years"
-          ],
-          "rows": []
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Master's Degree \\",
-            "2 Years"
-          ],
-          "rows": [
-            [
-              "Master in Management (MiM) \\",
-              "Generally 2 years, however, some programs can offer different formats"
-            ],
-            [
-              "MBA \\",
-              "Normally 1–2 years depending on the program"
-            ],
-            [
-              "Specialized Master's Program \\",
-              "Depends on institution"
-            ]
-          ]
         }
       ]
     },
@@ -408,8 +379,7 @@
             "Housing and utilities.",
             "Daily and food costs.",
             "Public transportation.",
-            "Books, study materials and equipment.",
-            "insurance and health-related costs, if applicable.",
+            "Books, study materials and equipment. insurance and health-related costs, if applicable.",
             "Visa related costs and the proper Student and Campus Life Contribution (CVEC)."
           ]
         },
@@ -510,8 +480,7 @@
           "items": [
             "If the program leads to a national Master's degree or a qualification at Master level.",
             "If the institution and the particular program have the appropriate official recognition or accreditation.",
-            "Registration of the qualification in the French national framework of professional certification, where applicable.",
-            "whether the award is adequate for further education or employment in the country where the student intends to work"
+            "Registration of the qualification in the French national framework of professional certification, where applicable. whether the award is adequate for further education or employment in the country where the student intends to work"
           ]
         }
       ]

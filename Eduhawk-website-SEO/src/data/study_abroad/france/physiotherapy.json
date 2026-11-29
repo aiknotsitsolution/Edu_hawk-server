@@ -257,11 +257,9 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Academic transcripts and secondary school certificates\\\\;",
-            "University transcripts (if applicable)",
+            "\\\\Academic transcripts and secondary school certificates\\\\; University transcripts (if applicable)",
             "A \\\\valid passport\\\\ or other accepted ID.",
-            "Proof of \\\\French-language skills\\\\, if required.",
-            "a \\\\motivation letter\\\\ or other application documents, if necessary.",
+            "Proof of \\\\French-language skills\\\\, if required. a \\\\motivation letter\\\\ or other application documents, if necessary.",
             "Certified translations of academic documents if needed.",
             "Details of any prior healthcare education or employment, if applying via a special pathway.",
             "Other health and vaccination records before clinical placements where applicable."
@@ -502,9 +500,7 @@
           "t": "ul",
           "items": [
             "\\\\Transcripts and certificates (academic).",
-            "University Transcripts (for applicants who have studied at a university previously).",
-            "certified French translations where needed.",
-            "proof of French-language proficiency, if necessary.",
+            "University Transcripts (for applicants who have studied at a university previously). certified French translations where needed. proof of French-language proficiency, if necessary.",
             "\\\\Letter of motivation or CV\\\\, as appropriate.",
             "Details of any relevant previous healthcare qualifications and work experience.",
             "\\\\Admission or enrollment proof.",

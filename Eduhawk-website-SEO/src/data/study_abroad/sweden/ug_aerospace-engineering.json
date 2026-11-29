@@ -48,28 +48,14 @@
       "eyebrow": "Academic Guide",
       "title": "Royal Institute of Technology KTH",
       "lead": "KTH provides a solid engineering environment and special studies in aerospace at an advanced level. Students who aspire to pursue aerospace engineering after Class 12 can look for related engineering courses at bachelor’s level and later apply for aerospace master’s program, subject to prerequisites.",
-      "groups": [
-        {
-          "t": "list",
-          "items": [
-            "![][image1]"
-          ]
-        }
-      ]
+      "groups": []
     },
     {
       "slot": "programs",
       "eyebrow": "Academic Guide",
       "title": "Linköpings universitet",
       "lead": "Linköping University has expertise in aeronautics and aircraft research. Undergraduate engineering degrees give students a foundation in mechanics, electronics, materials or related subjects, with the opportunity to specialize in aerospace at a later stage.",
-      "groups": [
-        {
-          "t": "p",
-          "items": [
-            "![][image2]"
-          ]
-        }
-      ]
+      "groups": []
     },
     {
       "slot": "universities",
@@ -121,7 +107,6 @@
         {
           "t": "p",
           "items": [
-            "![][image3]",
             "Note: These universities are not guarantyd to offer a bachelor's degree in aerospace engineering, but they are a place to start your search for aerospace related study. Please verify the precise title of the program, the qualification, language and availability for your intended intake.",
             "## 4\\. How to Study Aerospace Engineering in Sweden",
             "Generally, Indian students must have completed Class 12 or equivalent upper secondary education. Engineering programs typically require mathematics and physics, while some programs may also require chemistry or other subjects. Understanding Aerospace Engineering Eligibility in Sweden is an important step before selecting a university.",
@@ -150,21 +135,13 @@
             "See Bachelor's admission requirements in Sweden for official eligibility guidance.",
             "## 6\\. Tuition Fees for Aerospace Engineering in Sweden",
             "Cost of study varies by university, duration of the course, tuition category, accommodation and lifestyle. Application and tuition fees are normally charged to international students (non-EU/EEA) studying in the UK, unless they are exempt from paying them. Students comparing Aerospace Engineering Fees in Sweden should check the fee structure of their chosen degree and university.",
-            "Price",
-            "Cost Data",
-            "Application fees",
-            "SEK 900 per application semester for those applicants who have to pay",
-            "Tuition",
-            "Depends on university and program",
-            "Accommodations",
-            "Depends on the city, the kind of housing",
-            "Food and grocery",
-            "It is contingent upon how much do you spend",
-            "Transport local",
+            "Price Cost Data Application fees",
+            "SEK 900 per application semester for those applicants who have to pay Tuition",
+            "Depends on university and program Accommodations",
+            "Depends on the city, the kind of housing Food and grocery",
+            "It is contingent upon how much do you spend Transport local",
             "Depends on location and travel needs.",
-            "Books & Study Material",
-            "Depends on course requirements",
-            "Personal expenditures",
+            "Books & Study Material Depends on course requirements Personal expenditures",
             "Vary by way of life",
             "Tuition fees for aerospace engineering in Sweden – There are no tuition fees in Sweden as it is contingent upon the actual degree you select. Could be a mechanical engineering bachelor program and a specialized aerospace master program with different tuition and duration.",
             "Students should contact the university for the current fee schedule and budget separately for living expenses. International students who qualify may be eligible for scholarships. Eligibility, coverage, and deadlines vary.",

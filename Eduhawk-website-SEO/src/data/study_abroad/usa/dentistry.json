@@ -178,14 +178,7 @@
         {
           "t": "pills",
           "items": [
-            "Orthodontics",
-            "Endodontics",
-            "Periodontics",
-            "Prosthodontics",
-            "Children's Dentistry",
-            "Maxillofacial and Oral Surgery",
-            "Public Health in Dentistry",
-            "Maxillofacial and Oral Pathology"
+            "Orthodontics Endodontics Periodontics Prosthodontics Children's Dentistry Maxillofacial and Oral Surgery Public Health in Dentistry Maxillofacial and Oral Pathology"
           ]
         },
         {
@@ -269,8 +262,7 @@
         {
           "t": "ul",
           "items": [
-            "IELTS for dental school admission",
-            "TOEFL for international students",
+            "IELTS for dental school admission TOEFL for international students",
             "Other English tests accepted by the university"
           ]
         },
@@ -304,8 +296,7 @@
           "t": "ul",
           "items": [
             "General Chemistry and Biology",
-            "Biochemistry, Physics, and Organic Chemistry",
-            "Additional mandatory science courses"
+            "Biochemistry, Physics, and Organic Chemistry Additional mandatory science courses"
           ]
         },
         {
@@ -321,13 +312,9 @@
         {
           "t": "ul",
           "items": [
-            "Academic transcripts and degree certificates",
-            "Letters of recommendation",
-            "A personal statement",
-            "Dental shadowing or relevant experience",
-            "Interviews",
-            "Practical or manual dexterity assessments",
-            "Credential evaluation reports"
+            "Academic transcripts and degree certificates Letters of recommendation A personal statement",
+            "Dental shadowing or relevant experience Interviews",
+            "Practical or manual dexterity assessments Credential evaluation reports"
           ]
         },
         {
@@ -413,46 +400,6 @@
           "text": "Estimated Tuition Fees and Living Expenses"
         },
         {
-          "t": "table",
-          "headers": [
-            "Expense",
-            "Estimated Cost (USD)",
-            "Approximate Cost (INR)"
-          ],
-          "rows": [
-            [
-              "Annual tuition fees",
-              "US$60,000 – US$120,000",
-              "₹50,00,000 – ₹1,00,00,000"
-            ],
-            [
-              "Annual living expenses",
-              "US$15,000 – US$30,000",
-              "₹12,50,000 – ₹25,00,000"
-            ],
-            [
-              "Books, dental instruments, and supplies",
-              "Varies by programme",
-              "Varies by programme"
-            ],
-            [
-              "Health insurance",
-              "Varies by university",
-              "Varies by university"
-            ],
-            [
-              "Application and examination fees",
-              "Varies by applicant",
-              "Varies by applicant"
-            ],
-            [
-              "Visa and travel expenses",
-              "Varies by individual",
-              "Varies by individual"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "These are not verified fees for a specific institution, but rather general planning estimates. Students should review the most recent university fee schedules as actual costs may differ from these ranges."
@@ -471,8 +418,7 @@
         {
           "t": "ul",
           "items": [
-            "The total cost of tuition for the program",
-            "Transportation and lodging",
+            "The total cost of tuition for the program Transportation and lodging",
             "Dental supplies and health insurance",
             "Scholarships and institutional funding available",
             "Loans for education and terms of repayment",
@@ -534,16 +480,7 @@
         {
           "t": "pills",
           "items": [
-            "General Dentist",
-            "Orthodontist",
-            "Endodontist",
-            "Periodontist",
-            "Prosthodontist",
-            "Children's Dentist",
-            "Maxillofacial and Oral Surgeon",
-            "Dental Investigator",
-            "Public Health Dentist",
-            "Dental Educator"
+            "General Dentist Orthodontist Endodontist Periodontist Prosthodontist Children's Dentist Maxillofacial and Oral Surgeon Dental Investigator Public Health Dentist Dental Educator"
           ]
         },
         {
@@ -578,13 +515,9 @@
             "Results of any necessary English proficiency tests",
             "DAT results or other necessary test scores",
             "Reports on credential evaluations, upon request",
-            "A personal statement or a statement of purpose",
-            "Letters of recommendation",
-            "Updated resume or CV",
-            "Evidence of clinical experience, dental shadowing, or other pertinent experience, if necessary",
-            "Valid Passport",
-            "Financial records and evidence of funds",
-            "Offer of admission"
+            "A personal statement or a statement of purpose Letters of recommendation Updated resume or CV",
+            "Evidence of clinical experience, dental shadowing, or other pertinent experience, if necessary Valid Passport",
+            "Financial records and evidence of funds Offer of admission"
           ]
         },
         {

@@ -142,13 +142,8 @@
         {
           "t": "ul",
           "items": [
-            "Management principles",
-            "Business Economics and Accountancy",
-            "Marketing management",
-            "Management of Human Resources",
-            "Communication in business",
-            "Supply chain and operations management",
-            "Business strategy and entrepreneurship"
+            "Management principles Business Economics and Accountancy Marketing management Management of Human Resources Communication in business",
+            "Supply chain and operations management Business strategy and entrepreneurship"
           ]
         },
         {
@@ -184,14 +179,8 @@
         {
           "t": "ul",
           "items": [
-            "International Business Management",
-            "Marketing Management",
-            "Finance Management",
-            "Human Resources Management",
-            "Innovation & Entrepenuership",
-            "Operations and Supply Chain Management",
-            "Business Analytics and",
-            "Strategic Planning"
+            "International Business Management Marketing Management Finance Management Human Resources Management Innovation & Entrepenuership",
+            "Operations and Supply Chain Management Business Analytics and Strategic Planning"
           ]
         },
         {
@@ -518,8 +507,7 @@
           "t": "ul",
           "items": [
             "University application and registration fees",
-            "Visa and residence permit charges",
-            "Medical insurance",
+            "Visa and residence permit charges Medical insurance",
             "Accommodation and daily living costs",
             "Books, course materials, project costs",
             "Costs of journey and initial settlement"
@@ -540,8 +528,7 @@
         {
           "t": "ul",
           "items": [
-            "Regional need-based financial aid and scholarships",
-            "University Merit Scholarships",
+            "Regional need-based financial aid and scholarships University Merit Scholarships",
             "Reducing or waiving tuition fees",
             "International Student Awards for a given institution",
             "Other eligible government or institutional funding programs"
@@ -634,14 +621,7 @@
         {
           "t": "ul",
           "items": [
-            "Trainee manager",
-            "Business Development Executive",
-            "Executive Marketing",
-            "Executive, Sales Account",
-            "Assistant HR",
-            "Operations Manager",
-            "Customer Success Associate",
-            "Business Analyst (Junior)"
+            "Trainee manager Business Development Executive Executive Marketing Executive, Sales Account Assistant HR Operations Manager Customer Success Associate Business Analyst (Junior)"
           ]
         },
         {
@@ -653,15 +633,7 @@
         {
           "t": "ul",
           "items": [
-            "Business Analyst",
-            "Management Consultant",
-            "Manager Marketing",
-            "Manager Business Development",
-            "Operations Manager",
-            "Project Manager",
-            "HR Specialist",
-            "GLOBAL BUSINESS DEVELOPMENT SPECIALIST",
-            "Strategy Specialist",
+            "Business Analyst Management Consultant Manager Marketing Manager Business Development Operations Manager Project Manager HR Specialist GLOBAL BUSINESS DEVELOPMENT SPECIALIST Strategy Specialist",
             "Entrepreneurship & Startup Management Professional"
           ]
         },
@@ -779,8 +751,7 @@
           "items": [
             "Valid Passport (",
             "Class 10 and Class 12 marksheets/certificates as applicable",
-            "School Leaving Certificate or equivalent qualification",
-            "If applicable, entrance-test scores",
+            "School Leaving Certificate or equivalent qualification If applicable, entrance-test scores",
             "Certificate of language proficiency, if available",
             "Certified translations or legalized documents, if required",
             "Documents needed for pre-enrolment and student visa application"
@@ -797,8 +768,7 @@
           "items": [
             "Valid passport.",
             "Bachelor's degree or provisional degree certificate",
-            "University transcripts and mark sheets",
-            "Current CV or resume",
+            "University transcripts and mark sheets Current CV or resume",
             "Certificate of competence in English language, where required.",
             "Statement of purpose/motivation letter (if applicable)",
             "Letters of recommendation (if required)",

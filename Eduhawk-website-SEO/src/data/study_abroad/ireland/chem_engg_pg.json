@@ -131,13 +131,8 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Fluid Mechanics and Heat Transfer\\\\",
-            "\\\\Reaction engineering, chemical\\\\",
-            "\\\\Separation processes",
-            "\\\\Instrumentation and process control\\\\",
-            "Sustainability & Environmental Engineering",
-            "\\\\Energy systems and carbon management\\\\",
-            "\\\\Pharmaceutical and bioprocess engineering\\\\",
+            "\\\\Fluid Mechanics and Heat Transfer\\\\ \\\\Reaction engineering, chemical\\\\ \\\\Separation processes \\\\Instrumentation and process control\\\\ Sustainability & Environmental Engineering",
+            "\\\\Energy systems and carbon management\\\\ \\\\Pharmaceutical and bioprocess engineering\\\\",
             "\\\\Research methods, engineering project work"
           ]
         },
@@ -288,9 +283,7 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Housing and utilities: Food and groceries",
-            "\\\\Public transit\\\\",
-            "\\\\Medical insurance\\\\",
+            "\\\\Housing and utilities: Food and groceries \\\\Public transit\\\\ \\\\Medical insurance\\\\",
             "\\\\Visa and immigration related expenses\\\\, where applicable",
             "\\\\Books, equipment and personal expenses\\\\"
           ]
@@ -442,14 +435,7 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Production Engineer\\\\",
-            "Process Engineer",
-            "\\\\Bioprocess Engineer",
-            "\\\\Engineer, pharmaceutical production\\\\",
-            "Engineer Validation",
-            "Quality Engineer",
-            "\\\\Environmental/Sustainability Engineer\\\\",
-            "\\\\R\\&D Engineer\\\\"
+            "\\\\Production Engineer\\\\ Process Engineer \\\\Bioprocess Engineer \\\\Engineer, pharmaceutical production\\\\ Engineer Validation Quality Engineer \\\\Environmental/Sustainability Engineer\\\\ \\\\R\\&D Engineer\\\\"
           ]
         }
       ]
@@ -478,8 +464,7 @@
             "\\\\Academic transcripts and mark sheets.",
             "\\\\Results of English proficiency test\\\\, if applicable",
             "\\\\CV or résumé\\\\, if requested",
-            "If applicable, a \\\\purpose statement\\\\",
-            "References (academic/professional) upon request",
+            "If applicable, a \\\\purpose statement\\\\ References (academic/professional) upon request",
             "Details of relevant engineering projects or work experience (if applicable)",
             "Certified translations for documents that are not accepted in the original language",
             "\\\\Financial and immigration papers\\\\ required for the respective visa or permit"

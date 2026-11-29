@@ -105,10 +105,7 @@
         {
           "t": "ul",
           "items": [
-            "Public health and health sciences, where available",
-            "Health sciences and prevention",
-            "Biology and life sciences",
-            "Statistics and data analysis",
+            "Public health and health sciences, where available Health sciences and prevention Biology and life sciences Statistics and data analysis",
             "Social sciences related to healthcare"
           ]
         },
@@ -121,14 +118,10 @@
         {
           "t": "ul",
           "items": [
-            "Public health and population health, where offered",
-            "Epidemiology and disease prevention",
-            "Health economics and management",
-            "Healthcare administration",
+            "Public health and population health, where offered Epidemiology and disease prevention Health economics and management Healthcare administration",
             "Health policy and public policy",
             "Biostatistics and health data analysis",
-            "Global health and international health, where available",
-            "Environmental and occupational health"
+            "Global health and international health, where available Environmental and occupational health"
           ]
         },
         {
@@ -140,9 +133,7 @@
         {
           "t": "ul",
           "items": [
-            "Public health research",
-            "Epidemiology",
-            "Population health",
+            "Public health research Epidemiology Population health",
             "Health policy and health systems",
             "Biostatistics and health research methods"
           ]
@@ -218,8 +209,7 @@
         {
           "t": "ul",
           "items": [
-            "An approved bachelor's degree in public health, life sciences, medicine, biology, health sciences, statistics, economics or other approved subject, depending on the course.",
-            "academic credits or subject prerequisites that are relevant.",
+            "An approved bachelor's degree in public health, life sciences, medicine, biology, health sciences, statistics, economics or other approved subject, depending on the course. academic credits or subject prerequisites that are relevant.",
             "Minimum academic grade (if applicable).",
             "Knowledge of English or Italian language.",
             "CV, motivation letter or other selection documents, if relevant."
@@ -307,18 +297,6 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Institution type",
-            "Estimated annual tuition",
-            "Approximate INR equivalent"
-          ],
-          "rows": [
-            ["Public universities", "€900 – €4,000", "₹97,200 – ₹4,32,000"],
-            ["Private institutions", "€6,000 – €20,000+", "₹6,48,000 – ₹21,60,000+"]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "These are indicative costs for Italian higher education and not confirmed fees for every public health course. Actual tuition may be higher or lower and some universities offer income-based reductions or waivers.",
@@ -329,20 +307,6 @@
           "t": "h3",
           "items": [
             "Estimated Living Expenses"
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Expense",
-            "Estimated monthly cost"
-          ],
-          "rows": [
-            ["Accommodation", "€300 – €600"],
-            ["Food and groceries", "€150 – €250"],
-            ["Local transport", "€25 – €60"],
-            ["Utilities and personal expenses", "€100 – €200"],
-            ["Estimated total", "€700 – €1,100"]
           ]
         },
         {
@@ -459,15 +423,7 @@
         {
           "t": "ul",
           "items": [
-            "Public health programme assistant or coordinator",
-            "Epidemiology research assistant",
-            "Health policy analyst",
-            "Healthcare management executive",
-            "Public health research associate",
-            "Health data analyst",
-            "Health promotion officer",
-            "Monitoring and evaluation officer",
-            "Research project coordinator",
+            "Public health programme assistant or coordinator Epidemiology research assistant Health policy analyst Healthcare management executive Public health research associate Health data analyst Health promotion officer Monitoring and evaluation officer Research project coordinator",
             "NGO or community health programme officer"
           ]
         },

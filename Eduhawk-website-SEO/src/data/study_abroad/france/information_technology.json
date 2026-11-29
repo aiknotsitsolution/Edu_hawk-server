@@ -133,27 +133,6 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Licence (Bachelor's degree) \\",
-            "3 years"
-          ],
-          "rows": [
-            [
-              "2 years \\",
-              "Master's Degree"
-            ],
-            [
-              "Engineering Diploma \\",
-              "Typically 5 years of post-secondary education, depending on the path"
-            ],
-            [
-              "Postgraduate Specialization \\",
-              "Varies depending on qualification and institution"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "A Master's in Information Technology in France or similar typically requires 120 ECTS credits over two years. Students should check the institution's website for the exact program structure, language of instruction and entry requirements."

@@ -126,10 +126,6 @@
             "Industry Exposure: A few programs provide internships or co-ops with engineering and technology companies.",
             "Prepare for professions in computer systems, electronics, embedded systems, hardware development, and related technical industries."
           ]
-        },
-        {
-          "t": "p",
-          "items": []
         }
       ]
     },
@@ -268,8 +264,7 @@
         {
           "t": "ul",
           "items": [
-            "Academic Requirement - A bachelor's degree in computer science, electrical engineering, computer engineering, or a similar discipline that the program accepts",
-            "Academic Performance",
+            "Academic Requirement - A bachelor's degree in computer science, electrical engineering, computer engineering, or a similar discipline that the program accepts Academic Performance",
             "Relevant Coursework - Depending on the program, prerequisites may include math, programming, digital systems, electronics, or other subjects.",
             "English Proficiency - TOEFL iBT, PTE Academic, IELTS Academic or another recognized exam",
             "IELTS score: Generally between 6.5 and 7.0, depending on the school"
@@ -359,39 +354,6 @@
           "t": "p",
           "items": [
             "Estimated Postgraduate Expenses"
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Annual Tuition Costs",
-            "CAD 20,000–60,000+"
-          ],
-          "rows": [
-            [
-              "Lodging",
-              "CAD 8,000–18,000 annually"
-            ],
-            [
-              "Food and groceries",
-              "CAD 3,000–6,000 annually"
-            ],
-            [
-              "Transportation",
-              "CAD 800–2,000 annually"
-            ],
-            [
-              "Academic supplies, software, and books",
-              "CAD 500–2,000 annually"
-            ],
-            [
-              "Personal Expenses and Health Insurance",
-              "CAD 1,500–4,000 annually"
-            ],
-            [
-              "Total Annual Budget Estimate",
-              "CAD 33,800–92,000+"
-            ]
           ]
         },
         {
@@ -513,17 +475,7 @@
         {
           "t": "ul",
           "items": [
-            "Hardware Engineer for Computers",
-            "Engineer for Embedded Systems",
-            "Engineer for Computer Systems",
-            "Engineer for Digital Design",
-            "Engineer for FPGA Design",
-            "Engineer for Firmware",
-            "Engineer in Electronics",
-            "Engineer for Robotics",
-            "Engineer for Network Systems",
-            "Engineer for Hardware Verification",
-            "Engineer for Telecommunications",
+            "Hardware Engineer for Computers Engineer for Embedded Systems Engineer for Computer Systems Engineer for Digital Design Engineer for FPGA Design Engineer for Firmware Engineer in Electronics Engineer for Robotics Engineer for Network Systems Engineer for Hardware Verification Engineer for Telecommunications",
             "Engineer for Research and Development"
           ]
         },

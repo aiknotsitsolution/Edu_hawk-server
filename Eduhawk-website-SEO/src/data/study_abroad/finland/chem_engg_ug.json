@@ -77,9 +77,7 @@
         {
           "t": "list",
           "items": [
-            "Online application form",
-            "Academic certificates",
-            "Passport",
+            "Online application form Academic certificates Passport",
             "Motivation letter or personal statement, if required",
             "Additional documents requested by the university"
           ]
@@ -96,43 +94,16 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Degree",
-            "Tuition Fee"
-          ],
-          "rows": [
-            [
-              "",
-              ""
-            ],
-            [
-              "Bachelor’s",
-              "€12,000 per academic year"
-            ],
-            [
-              "Master’s",
-              "€17,000 per academic year"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "These are programme-specific fees and should not be treated as the fees for every Finnish university.",
-            "### Living Expenses",
-            "Students should budget for:"
+            "### Living Expenses Students should budget for:"
           ]
         },
         {
           "t": "list",
           "items": [
-            "Accommodation",
-            "Food and groceries",
-            "Local transportation",
-            "Health insurance",
-            "Study materials",
-            "Personal expenses"
+            "Accommodation Food and groceries Local transportation Health insurance Study materials Personal expenses"
           ]
         },
         {
@@ -173,13 +144,7 @@
         {
           "t": "list",
           "items": [
-            "Chemical manufacturing",
-            "Biotechnology",
-            "Materials development",
-            "Energy",
-            "Environmental technology",
-            "Process engineering",
-            "Research and development"
+            "Chemical manufacturing Biotechnology Materials development Energy Environmental technology Process engineering Research and development"
           ]
         },
         {
@@ -199,15 +164,7 @@
         {
           "t": "list",
           "items": [
-            "Chemical Engineer",
-            "Process Engineer",
-            "Production Engineer",
-            "Materials Engineer",
-            "Quality Control Engineer",
-            "Environmental Engineer",
-            "Research Assistant",
-            "Biotechnology Engineer",
-            "Process Development Engineer"
+            "Chemical Engineer Process Engineer Production Engineer Materials Engineer Quality Control Engineer Environmental Engineer Research Assistant Biotechnology Engineer Process Development Engineer"
           ]
         },
         {
@@ -220,14 +177,7 @@
         {
           "t": "list",
           "items": [
-            "Chemical and pharmaceutical manufacturing",
-            "Renewable energy",
-            "Food processing",
-            "Biotechnology",
-            "Materials and polymers",
-            "Environmental solutions",
-            "Industrial research",
-            "Process technology"
+            "Chemical and pharmaceutical manufacturing Renewable energy Food processing Biotechnology Materials and polymers Environmental solutions Industrial research Process technology"
           ]
         },
         {
@@ -246,8 +196,7 @@
           "t": "list",
           "items": [
             "Class 10 marksheet and certificate",
-            "Class 12 marksheet and certificate",
-            "Academic transcripts",
+            "Class 12 marksheet and certificate Academic transcripts",
             "Additional academic documents, if requested"
           ]
         },
@@ -260,8 +209,7 @@
         {
           "t": "list",
           "items": [
-            "Valid passport",
-            "Passport-size photograph, if required"
+            "Valid passport Passport-size photograph, if required"
           ]
         },
         {
@@ -302,11 +250,7 @@
           "t": "list",
           "items": [
             "Admission letter",
-            "Proof of tuition payment or scholarship, as applicable",
-            "Proof of funds",
-            "Required insurance documents",
-            "Residence permit application documents",
-            "Accommodation details, if requested"
+            "Proof of tuition payment or scholarship, as applicable Proof of funds Required insurance documents Residence permit application documents Accommodation details, if requested"
           ]
         },
         {
@@ -342,10 +286,6 @@
             "5. Chemical Engineering Admission in Finland",
             "6. Edu-Hawk Worldwide Study Abroad"
           ]
-        },
-        {
-          "t": "p",
-          "items": []
         }
       ]
     },

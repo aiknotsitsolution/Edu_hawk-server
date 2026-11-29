@@ -123,9 +123,7 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Civil Engineering\\\\ - Structural Engineering",
-            "\\\\Geotechnical Engineering\\\\",
-            "\\\\Transportation Engineering\\"
+            "\\\\Civil Engineering\\\\ - Structural Engineering \\\\Geotechnical Engineering\\\\ \\\\Transportation Engineering\\"
           ]
         },
         {
@@ -138,14 +136,8 @@
           "t": "ul",
           "items": [
             "Engineering math and mechanics.",
-            "Structural design and analysis",
-            "Building materials",
-            "Geotechnical engineering and geotechnics",
-            "Fluid mechanics and hydraulic",
-            "Transportation and highway engineering",
-            "Surveying and measuring land",
-            "Project management and construction planning",
-            "Engineer for the environment",
+            "Structural design and analysis Building materials Geotechnical engineering and geotechnics Fluid mechanics and hydraulic Transportation and highway engineering Surveying and measuring land",
+            "Project management and construction planning Engineer for the environment",
             "Structural modeling and computer aided design"
           ]
         }
@@ -353,15 +345,8 @@
         {
           "t": "ul",
           "items": [
-            "Engineer Civil Structural Engineering",
-            "Engineer, Site",
-            "Geotechnical Engineering",
-            "Engineer, Transportation",
-            "Environmental and Water Engineer",
-            "Engineer - Construction Project",
-            "Quantity Surveying / Cost-Engineering related functions, with suitable further training",
-            "Engineer, Infrastructure Designing",
-            "Project Manager"
+            "Engineer Civil Structural Engineering Engineer, Site Geotechnical Engineering Engineer, Transportation Environmental and Water Engineer Engineer - Construction Project",
+            "Quantity Surveying / Cost-Engineering related functions, with suitable further training Engineer, Infrastructure Designing Project Manager"
           ]
         },
         {

@@ -435,8 +435,7 @@
           "t": "ul",
           "items": [
             "Recognized Bachelor's Degree and Academic Transcripts.",
-            "A professional CV or résumé that lists your employment history and achievements.",
-            "a statement of purpose / MBA application essay",
+            "A professional CV or résumé that lists your employment history and achievements. a statement of purpose / MBA application essay",
             "Letters of reference from employers, supervisors or academic referees.",
             "Results of English language testing (if applicable).",
             "GMAT or GRE scores, if the program needs them.",
@@ -704,16 +703,8 @@
         {
           "t": "ul",
           "items": [
-            "Manager, Business Development",
-            "Consulting Management",
-            "Manager, Marketing",
-            "Financial Analyst or Financial Manager",
-            "Manager of Operations",
-            "Product Manager -",
-            "Project Manager -",
-            "Strategic Advisor",
-            "Manager, Supply Chain",
-            "Entrepreneur / Business Owner"
+            "Manager, Business Development Consulting Management Manager, Marketing",
+            "Financial Analyst or Financial Manager Manager of Operations Product Manager - Project Manager - Strategic Advisor Manager, Supply Chain Entrepreneur / Business Owner"
           ]
         },
         {

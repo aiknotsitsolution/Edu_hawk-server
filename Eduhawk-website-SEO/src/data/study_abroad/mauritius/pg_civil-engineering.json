@@ -45,20 +45,6 @@
   ],
   "sections": [
     {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Recognised bachelor’s degree in Civil Engineering or an accepted equivalent.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Official academic transcripts and mark sheets.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "universities",
       "eyebrow": "Top Mauritian Universities",
       "title": "Top Universities to Consider in Mauritius",
@@ -100,48 +86,6 @@
       "groups": []
     },
     {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Degree certificate or proof of completion.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Evidence of English and French proficiency, as applicable.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Valid passport for international applicants.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Completed application form.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "Application fee payment confirmation.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "CV or résumé, if requested.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "admission",
       "eyebrow": "Application Checklist",
       "title": "Additional academic or professional documents requested by the university.",
@@ -156,80 +100,10 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Expense",
-            "Estimated monthly cost in MUR",
-            "Approx. cost in INR"
-          ],
-          "rows": [
-            [
-              "",
-              "",
-              ""
-            ],
-            [
-              "Accommodation and utilities",
-              "7,000–12,000",
-              "₹13,300–₹22,800"
-            ],
-            [
-              "Food and groceries",
-              "4,000–6,000",
-              "₹7,600–₹11,400"
-            ],
-            [
-              "Local transport",
-              "1,000–2,500",
-              "₹1,900–₹4,750"
-            ],
-            [
-              "Personal and study expenses",
-              "3,000–4,500",
-              "₹5,700–₹8,550"
-            ],
-            [
-              "Estimated total",
-              "15,000–25,000",
-              "₹28,500–₹47,500"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "These are indicative budgeting estimates, not an official cost breakdown for UdM students. Actual costs depend on accommodation and lifestyle.",
             "### Estimated living costs by study duration"
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Duration",
-            "Cost in MUR",
-            "Approx. cost in INR"
-          ],
-          "rows": [
-            [
-              "",
-              "",
-              ""
-            ],
-            [
-              "1 year",
-              "180,000–300,000",
-              "₹3.42–₹5.70 lakh"
-            ],
-            [
-              "1.5 years",
-              "270,000–450,000",
-              "₹5.13–₹8.55 lakh"
-            ],
-            [
-              "3 years",
-              "540,000–900,000",
-              "₹10.26–₹17.10 lakh"
-            ]
           ]
         },
         {
@@ -256,48 +130,6 @@
           ]
         }
       ]
-    },
-    {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Confirm eligibility: Ask UdM to assess your degree, academic transcripts and language qualifications.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "Request the current fee schedule: Confirm tuition, registration and application charges.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Application Checklist",
-      "title": "Prepare documents: Collect your degree certificate, transcripts, passport and language evidence.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Application Process",
-      "title": "Submit your application: Follow the university’s official application procedure.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Receive an admission decision: Review any conditions and confirm the entry semester.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "Arrange accommodation and finances: Plan living costs, insurance and travel.",
-      "lead": "",
-      "groups": []
     },
     {
       "slot": "visa",
@@ -385,55 +217,6 @@
             "Depending on your specialisation and experience, potential roles include structural engineer, civil project engineer, construction engineer, geotechnical engineer, infrastructure consultant and construction project manager. Professional registration may be necessary for certain positions.",
             "Edu-Hawk Worldwide can help students understand international study options, compare university programmes and prepare for admission requirements when planning postgraduate engineering studies abroad."
           ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Keyword",
-            "Usage"
-          ],
-          "rows": [
-            [
-              "",
-              ""
-            ],
-            [
-              "Master’s in Civil Engineering in Mauritius for Indian Students",
-              "3"
-            ],
-            [
-              "Study Civil Engineering in Mauritius",
-              "3"
-            ],
-            [
-              "Civil Engineering Courses in Mauritius",
-              "2"
-            ],
-            [
-              "Civil Engineering Universities in Mauritius",
-              "1"
-            ],
-            [
-              "Civil Engineering Eligibility in Mauritius",
-              "2"
-            ],
-            [
-              "Civil Engineering Admission Requirements in Mauritius",
-              "1"
-            ],
-            [
-              "Civil Engineering Fees in Mauritius",
-              "2"
-            ],
-            [
-              "Edu-Hawk Worldwide",
-              "1"
-            ]
-          ]
-        },
-        {
-          "t": "p",
-          "items": []
         }
       ]
     }

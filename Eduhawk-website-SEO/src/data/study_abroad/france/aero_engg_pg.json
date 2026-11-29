@@ -417,8 +417,7 @@
         {
           "t": "ul",
           "items": [
-            "Title of the degree and the awarding institution.",
-            "whether the program leads to a national master's degree, an engineering diploma or a specialization.",
+            "Title of the degree and the awarding institution. whether the program leads to a national master's degree, an engineering diploma or a specialization.",
             "The institution's accreditation or recognition status.",
             "The length and academic credit.",
             "Recognition requirements for employment or further study in your country of choice."

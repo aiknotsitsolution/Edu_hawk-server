@@ -97,15 +97,13 @@
           "t": "ul",
           "items": [
             "Chemical engineering master's degree",
-            "Advanced Chemical Engineering Master of Science",
-            "Process Engineering Master's degree",
+            "Advanced Chemical Engineering Master of Science Process Engineering Master's degree",
             "Biochemical Engineering Master of Science degree",
             "Pharmaceutical Engineering Master of Science",
             "The master's degree in energy engineering",
             "Sustainable Chemical Engineering Master of Science",
             "Master of Science in Materials Engineering degree",
-            "Petroleum Engineering Master of Science",
-            "Environmental engineering master's degree",
+            "Petroleum Engineering Master of Science Environmental engineering master's degree",
             "Chemical Engineering Master of Philosophy",
             "Chemical Engineering Doctor of Philosophy"
           ]
@@ -127,15 +125,9 @@
           "items": [
             "Advanced Chemical Reaction Engineering",
             "Design and Optimization of Processes",
-            "Modeling and Simulating Chemical Processes",
-            "Transport Phenomena and Thermodynamics",
-            "Procedures for Separation",
-            "Instrumentation and Process Control",
-            "Risk management and process safety",
-            "Pharmaceutical and Biochemical Processing",
-            "Sustainable Chemical Engineering",
-            "Carbon Capture and Energy Systems",
-            "Product Engineering and Materials",
+            "Modeling and Simulating Chemical Processes Transport Phenomena and Thermodynamics Procedures for Separation Instrumentation and Process Control",
+            "Risk management and process safety Pharmaceutical and Biochemical Processing Sustainable Chemical Engineering",
+            "Carbon Capture and Energy Systems Product Engineering and Materials",
             "Methods of Research and Dissertation"
           ]
         }
@@ -496,15 +488,7 @@
         {
           "t": "ul",
           "items": [
-            "Chemical Engineer",
-            "Engineer of Processes",
-            "Engineer for Process Design",
-            "Engineer for Production",
-            "Biochemical Engineer",
-            "Engineer for Pharmaceutical Processes",
-            "An Energy Engineer",
-            "Environmental Engineer",
-            "Engineer for Process Safety",
+            "Chemical Engineer Engineer of Processes Engineer for Process Design Engineer for Production Biochemical Engineer Engineer for Pharmaceutical Processes An Energy Engineer Environmental Engineer Engineer for Process Safety",
             "Engineer for Research and Development"
           ]
         },

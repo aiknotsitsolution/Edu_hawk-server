@@ -59,8 +59,7 @@
         {
           "t": "list",
           "items": [
-            "Bachelor's degree certificate in Mechanical Engineering or a relevant field",
-            "Bachelor's academic transcripts",
+            "Bachelor's degree certificate in Mechanical Engineering or a relevant field Bachelor's academic transcripts",
             "Required engineering and mathematics coursework",
             "Minimum academic performance specified by the university",
             "Relevant academic background for the chosen specialisation"
@@ -89,11 +88,8 @@
         {
           "t": "list",
           "items": [
-            "Completed online application",
-            "Valid passport",
-            "Curriculum vitae (CV)",
-            "Motivation letter or statement of purpose",
-            "Recommendation letters, if required",
+            "Completed online application Valid passport Curriculum vitae (CV)",
+            "Motivation letter or statement of purpose Recommendation letters, if required",
             "Additional supporting documents requested by the university"
           ]
         },
@@ -109,40 +105,17 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Degree",
-            "Annual Tuition Fee"
-          ],
-          "rows": [
-            [
-              "",
-              ""
-            ],
-            [
-              "Master's Degree",
-              "€17,000 (Approx. ₹17,85,000)"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "The approximate INR amount is calculated using an indicative exchange rate of €1 \\= ₹105.",
             "Tuition fees vary between universities and programmes. Students should confirm the latest fee structure before applying.",
-            "### Living Expenses",
-            "Students should budget for:"
+            "### Living Expenses Students should budget for:"
           ]
         },
         {
           "t": "list",
           "items": [
-            "Accommodation",
-            "Food and groceries",
-            "Local transportation",
-            "Health insurance",
-            "Study materials",
-            "Personal expenses"
+            "Accommodation Food and groceries Local transportation Health insurance Study materials Personal expenses"
           ]
         },
         {
@@ -183,14 +156,7 @@
         {
           "t": "list",
           "items": [
-            "Mechanical design",
-            "Manufacturing engineering",
-            "Product development",
-            "Robotics and automation",
-            "Industrial production",
-            "Energy systems",
-            "Engineering research",
-            "Quality assurance"
+            "Mechanical design Manufacturing engineering Product development Robotics and automation Industrial production Energy systems Engineering research Quality assurance"
           ]
         },
         {
@@ -210,16 +176,7 @@
         {
           "t": "list",
           "items": [
-            "Mechanical Engineer",
-            "Design Engineer",
-            "Manufacturing Engineer",
-            "Production Engineer",
-            "Product Development Engineer",
-            "Robotics Engineer",
-            "Mechatronics Engineer",
-            "Quality Assurance Engineer",
-            "Research and Development Engineer",
-            "Project Engineer"
+            "Mechanical Engineer Design Engineer Manufacturing Engineer Production Engineer Product Development Engineer Robotics Engineer Mechatronics Engineer Quality Assurance Engineer Research and Development Engineer Project Engineer"
           ]
         },
         {
@@ -232,15 +189,7 @@
         {
           "t": "list",
           "items": [
-            "Automotive and transportation",
-            "Manufacturing",
-            "Robotics and automation",
-            "Energy and renewable technology",
-            "Industrial machinery",
-            "Aerospace-related industries",
-            "Materials and product development",
-            "Engineering consulting",
-            "Research and development"
+            "Automotive and transportation Manufacturing Robotics and automation Energy and renewable technology Industrial machinery Aerospace-related industries Materials and product development Engineering consulting Research and development"
           ]
         },
         {
@@ -259,9 +208,7 @@
           "t": "list",
           "items": [
             "Class 10 marksheet and certificate",
-            "Class 12 marksheet and certificate",
-            "Bachelor's degree certificate",
-            "Bachelor's academic transcripts",
+            "Class 12 marksheet and certificate Bachelor's degree certificate Bachelor's academic transcripts",
             "Additional academic documents, if requested"
           ]
         },
@@ -274,8 +221,7 @@
         {
           "t": "list",
           "items": [
-            "Valid passport",
-            "Passport-size photograph, if required"
+            "Valid passport Passport-size photograph, if required"
           ]
         },
         {
@@ -300,10 +246,8 @@
         {
           "t": "list",
           "items": [
-            "Completed application form",
-            "Curriculum vitae (CV)",
-            "Motivation letter or statement of purpose, if required",
-            "Recommendation letters, if required",
+            "Completed application form Curriculum vitae (CV)",
+            "Motivation letter or statement of purpose, if required Recommendation letters, if required",
             "Additional supporting documents requested by the university"
           ]
         },
@@ -317,11 +261,7 @@
           "t": "list",
           "items": [
             "Admission letter",
-            "Proof of tuition payment or scholarship, as applicable",
-            "Proof of funds",
-            "Required insurance documents",
-            "Residence permit application documents",
-            "Accommodation details, if requested"
+            "Proof of tuition payment or scholarship, as applicable Proof of funds Required insurance documents Residence permit application documents Accommodation details, if requested"
           ]
         },
         {
@@ -354,13 +294,8 @@
             "Mechanical Engineering in Finland for Indian Students",
             "Study Mechanical Engineering in Finland",
             "Mechanical Engineering Universities in Finland",
-            "Mechanical Engineering Master's Admission in Finland",
-            "Edu-Hawk Worldwide Study Abroad"
+            "Mechanical Engineering Master's Admission in Finland Edu-Hawk Worldwide Study Abroad"
           ]
-        },
-        {
-          "t": "p",
-          "items": []
         }
       ]
     },

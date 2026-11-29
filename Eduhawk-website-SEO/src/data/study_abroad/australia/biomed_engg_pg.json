@@ -119,13 +119,11 @@
           "items": [
             "A master's degree in biomedical engineering",
             "A master's degree in bioengineering",
-            "A master's degree in medical engineering",
-            "Biomedical Science Master's Degree",
+            "A master's degree in medical engineering Biomedical Science Master's Degree",
             "A master's degree in biotechnology",
             "Mechanical Engineering with Biomedical Applications Master's Degree",
             "Electrical engineering master's degree with a focus on medical technology applications",
-            "A master's degree in materials engineering",
-            "Mechatronics Engineering Master's Degree",
+            "A master's degree in materials engineering Mechatronics Engineering Master's Degree",
             "A master's degree in medical device technology or a similar discipline"
           ]
         },
@@ -227,10 +225,8 @@
         {
           "t": "ul",
           "items": [
-            "An accredited bachelor's degree in biotechnology, biomedical engineering, electrical engineering, mechanical engineering, electronics engineering, or a similar discipline",
-            "Adequate academic achievement",
-            "Proficiency in mathematics, engineering, biology, or other relevant fields",
-            "Proficiency in English",
+            "An accredited bachelor's degree in biotechnology, biomedical engineering, electrical engineering, mechanical engineering, electronics engineering, or a similar discipline Adequate academic achievement",
+            "Proficiency in mathematics, engineering, biology, or other relevant fields Proficiency in English",
             "Academic transcripts and degree certificates"
           ]
         },
@@ -274,9 +270,7 @@
         {
           "t": "ul",
           "items": [
-            "IELTS Academic",
-            "The TOEFL iBT",
-            "PTE Academic"
+            "IELTS Academic The TOEFL iBT PTE Academic"
           ]
         },
         {
@@ -338,14 +332,7 @@
           "t": "ul",
           "items": [
             "Principles of Biomedical Engineering",
-            "Image processing and medical imaging",
-            "Biomedical Equipment",
-            "Biomechanics",
-            "Medical Implants and Biomaterials",
-            "Design of Medical Devices",
-            "Engineering and Biological Systems",
-            "Engineering for Rehabilitation",
-            "Signal Processing in Biomedicine",
+            "Image processing and medical imaging Biomedical Equipment Biomechanics Medical Implants and Biomaterials Design of Medical Devices Engineering and Biological Systems Engineering for Rehabilitation Signal Processing in Biomedicine",
             "Engineering Research Projects and Methods"
           ]
         },
@@ -386,9 +373,7 @@
             "The cost of attending university",
             "The cost of applying for a student visa",
             "Overseas Student Health Coverage (OSHC)",
-            "Accommodations and utilities",
-            "Food and groceries",
-            "Public transit",
+            "Accommodations and utilities Food and groceries Public transit",
             "Study supplies and personal costs",
             "Travel and upfront settlement expenses"
           ]
@@ -427,8 +412,7 @@
         {
           "t": "ul",
           "items": [
-            "Scholarships for academic merit",
-            "Scholarships for international students",
+            "Scholarships for academic merit Scholarships for international students",
             "Engineering scholarships tailored to a certain faculty",
             "Scholarships for research that qualify",
             "Opportunities for government-funded or nation-specific scholarships, if applicable"
@@ -470,13 +454,7 @@
           "items": [
             "Engineer in Biomedicine",
             "Design Engineer for Medical Devices",
-            "A professional in clinical engineering",
-            "Engineer for Biomedical Research",
-            "Engineer for Medical Imaging",
-            "Engineer for Biomaterials",
-            "Engineer in Biomechanics",
-            "Engineer for Rehabilitation",
-            "Engineer for Biomedical Instrumentation",
+            "A professional in clinical engineering Engineer for Biomedical Research Engineer for Medical Imaging Engineer for Biomaterials Engineer in Biomechanics Engineer for Rehabilitation Engineer for Biomedical Instrumentation",
             "Medical Technology Quality Assurance Engineer",
             "Associate in Regulatory Affairs for Medical Devices",
             "Engineer for Research and Development"
@@ -543,67 +521,6 @@
       ]
     },
     {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "THE ADMISSION PROCEDURE",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Assessment of Profile",
-          "desc": "Examine the student's educational background, bachelor's degree, financial situation, desired professional path, and prior engineering or research experience."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Make a short list of courses",
-          "desc": "Find appropriate postgraduate courses in medical engineering, bioengineering, biomedical engineering, or similar fields."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Confirm Your Eligibility",
-          "desc": "Verify the course length, available specialties, academic prerequisites, and English language proficiency criteria."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Get Your Documents Ready",
-          "desc": "Arrange degree certificates, passport information, academic transcripts, English test scores, and other supporting documentation."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Send in the application",
-          "desc": "Apply using the university's official application procedure and supply the necessary data."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Examine the Offer",
-          "desc": "Examine the terms, deadlines, deposit requirements, tuition costs, and admission offer carefully."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Verify Enrollment",
-          "desc": "When necessary, receive the Confirmation of Enrollment (CoE) after completing the university's acceptance and payment procedures."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Submit a Student Visa Application",
-          "desc": "As required by the government, prepare the Australian student visa application and supporting documentation."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Get Ready to Leave",
-          "desc": "Prior to visiting Australia, make arrangements for lodging, insurance, travel, money, and arrival."
-        }
-      ]
-    },
-    {
       "slot": "documents",
       "eyebrow": "Required Documents",
       "title": "NEEDED DOCUMENTS",
@@ -618,12 +535,10 @@
           "t": "ul",
           "items": [
             "A valid passport",
-            "A provisional or bachelor's degree certificate",
-            "Marksheets and academic transcripts",
+            "A provisional or bachelor's degree certificate Marksheets and academic transcripts",
             "A current curriculum vitae or resume",
             "If necessary, a statement of purpose",
-            "Results of an English language test",
-            "Recommendation letters, if necessary",
+            "Results of an English language test Recommendation letters, if necessary",
             "Proof of work, internship, or, if relevant, research experience",
             "Information on pertinent research or engineering initiatives, if asked",
             "Prerequisite papers specific to the course",
@@ -662,8 +577,7 @@
             "Verification of Enrollment (CoE)",
             "Overseas Student Health Coverage (OSHC)",
             "The ability to pay",
-            "When necessary, proof in the English language",
-            "A true student's prerequisite",
+            "When necessary, proof in the English language A true student's prerequisite",
             "Requirements for character and health",
             "Identity documents and application fees"
           ]
@@ -703,14 +617,11 @@
           "t": "ul",
           "items": [
             "Evaluation of eligibility and academic profile",
-            "Making a short list of courses linked to biomedical engineering",
-            "Comparing specializations and universities",
-            "Advice regarding application materials",
+            "Making a short list of courses linked to biomedical engineering Comparing specializations and universities Advice regarding application materials",
             "Help with the admission procedure for universities",
             "Details on scholarship opportunities and tuition costs",
             "Advice on comprehending admission offers",
-            "Assistance with student visa paperwork",
-            "Help with pre-departure planning"
+            "Assistance with student visa paperwork Help with pre-departure planning"
           ]
         },
         {

@@ -32,14 +32,14 @@
   "highlights": {
     "degree": "Bachelor & Master in Information Technology",
     "duration": "1 to 2 Years (PG) / 3 Years (UG)",
-    "fee": "\u20ac1,000 \u2013 \u20ac4,000 / Year (Public) | \u20ac6,000 \u2013 \u20ac20,000 / Year (Private)",
+    "fee": "€1,000 – €4,000 / Year (Public) | €6,000 – €20,000 / Year (Private)",
     "eligibility": "Recognised academic qualification + English / Italian proficiency",
     "medium": "English / Italian"
   },
   "overview": [
     "Italy combines historic academic prestige with modern industrial innovation, particularly across its Northern manufacturing, aerospace, and commercial technology belts. Studying Information Technology in Italy offers Indian students rigorous, European-accredited education focused on enterprise computing systems, network telecommunications, and industrial digital transformation.",
-    "Italian polytechnics and public universities deliver English-taught 3-year Bachelor's (Laurea) and 2-year Master of Science (Laurea Magistrale) programs in Information Technology and Telecommunications Engineering. Studies focus on enterprise network administration, cloud infrastructure, database systems, and industrial cybersecurity, with very affordable public tuition (\u20ac1,000 to \u20ac4,000/year) and widespread eligibility for need-based regional DSU scholarships.",
-    "Graduates of Italian universities obtain credentials fully recognized throughout the European Higher Education Area (EHEA). Non-EU Master's and doctoral graduates are eligible to apply for a 12-month post-study residence permit (Permesso di Soggiorno per Ricerca Lavoro o Imprenditorialit\u00e0, Art. 39-bis.1 TUI) to seek skilled IT employment across Italy's Northern industrial technology corridor and European enterprise networks."
+    "Italian polytechnics and public universities deliver English-taught 3-year Bachelor's (Laurea) and 2-year Master of Science (Laurea Magistrale) programs in Information Technology and Telecommunications Engineering. Studies focus on enterprise network administration, cloud infrastructure, database systems, and industrial cybersecurity, with very affordable public tuition (€1,000 to €4,000/year) and widespread eligibility for need-based regional DSU scholarships.",
+    "Graduates of Italian universities obtain credentials fully recognized throughout the European Higher Education Area (EHEA). Non-EU Master's and doctoral graduates are eligible to apply for a 12-month post-study residence permit (Permesso di Soggiorno per Ricerca Lavoro o Imprenditorialità, Art. 39-bis.1 TUI) to seek skilled IT employment across Italy's Northern industrial technology corridor and European enterprise networks."
   ],
   "sections": [
     {
@@ -116,11 +116,7 @@
         {
           "t": "ul",
           "items": [
-            "Data structures and programming",
-            "Computer Networking",
-            "Database administration",
-            "Web design",
-            "OS",
+            "Data structures and programming Computer Networking Database administration Web design OS",
             "Information Systems and Software Development"
           ]
         },
@@ -157,13 +153,10 @@
         {
           "t": "ul",
           "items": [
-            "Software engineering and informatic systems",
-            "Information security and cyber-security",
+            "Software engineering and informatic systems Information security and cyber-security",
             "Cloud computing and distributed systems",
-            "Big Data and data science",
-            "AI (artificial intelligence)",
-            "Telecommunications and computer networking",
-            "Internet of Things(IoT)",
+            "Big Data and data science AI (artificial intelligence)",
+            "Telecommunications and computer networking Internet of Things(IoT)",
             "Information and communications technology"
           ]
         },
@@ -188,7 +181,7 @@
         {
           "t": "ul",
           "items": [
-            "Universita\u0300 di Padova Padua Italy Bachelor's: Information Engineering - a three-year program, taught in English only for the 2026/2027 academic year. It has mathematical foundations, computer science, automation, electronics and telecommunications. This is a relevant option for Indian students who want to do an undergraduate engineering program taught in English in the IT field. Official website: Information Engineering.",
+            "Università di Padova Padua Italy Bachelor's: Information Engineering - a three-year program, taught in English only for the 2026/2027 academic year. It has mathematical foundations, computer science, automation, electronics and telecommunications. This is a relevant option for Indian students who want to do an undergraduate engineering program taught in English in the IT field. Official website: Information Engineering.",
             "Politecnico di Milano Milan, Italy Master's: Computer Science and Engineering - two-year, English-language program in advanced computing and engineering. Study plans can include artificial intelligence, business and innovation and general computer science and engineering. This is a suitable related option for those graduates who wish to continue with advanced IT and computing studies. Computer Science and Engineering. Official site.",
             "Universita' degli Studi of Milano Milan, Italy Master's: Computer Science - a two-year program of advanced study in theoretical, methodological, experimental and applied computing. The course listing for 2026-2027 indicates that the languages of instruction are Italian and English; candidates should check the language required for the course they wish to attend. Computer Science Masters Official site."
           ]
@@ -272,19 +265,19 @@
         {
           "name": "Politecnico di Milano",
           "location": "Milan, Italy",
-          "fee": "\u20ac1,000 \u2013 \u20ac3,900 / Year",
+          "fee": "€1,000 – €3,900 / Year",
           "image": "/uploads/study_abroad/italy/information_technology_Politecnico_di_Milano-image2.png"
         },
         {
-          "name": "Universita\u0300 di Padova",
+          "name": "Università di Padova",
           "location": "Italy",
-          "fee": "\u20ac1,000 \u2013 \u20ac4,000 / Year",
+          "fee": "€1,000 – €4,000 / Year",
           "image": "/uploads/study_abroad/italy/information_technology_Universita_di_Padova-image1.png"
         },
         {
-          "name": "Universita\u2019 degli Studi of Milano",
+          "name": "Universita’ degli Studi of Milano",
           "location": "Italy",
-          "fee": "\u20ac1,000 \u2013 \u20ac4,000 / Year",
+          "fee": "€1,000 – €4,000 / Year",
           "image": "/uploads/study_abroad/italy/information_technology_Universita_degli_Studi_of_Milano-image3.png"
         }
       ],
@@ -478,55 +471,55 @@
         {
           "t": "p",
           "items": [
-            "\u20ac1,000"
+            "€1,000"
           ]
         },
         {
           "t": "p",
           "items": [
-            "\u20b91,08,600"
+            "₹1,08,600"
           ]
         },
         {
           "t": "p",
           "items": [
-            "\u20ac2,500"
+            "€2,500"
           ]
         },
         {
           "t": "p",
           "items": [
-            "\u20b92,71,500"
+            "₹2,71,500"
           ]
         },
         {
           "t": "p",
           "items": [
-            "\u20ac5,000"
+            "€5,000"
           ]
         },
         {
           "t": "p",
           "items": [
-            "\u20b95,43,000"
+            "₹5,43,000"
           ]
         },
         {
           "t": "p",
           "items": [
-            "\u20ac8,000"
+            "€8,000"
           ]
         },
         {
           "t": "p",
           "items": [
-            "\u20b98,68,800"
+            "₹8,68,800"
           ]
         },
         {
           "t": "p",
           "items": [
-            "Conversion: 1\u20ac = \u20b9108.60. University fees and real exchange rates can vary."
+            "Conversion: 1€ = ₹108.60. University fees and real exchange rates can vary."
           ]
         },
         {
@@ -545,9 +538,7 @@
           "t": "ul",
           "items": [
             "Application and enrollment fees",
-            "Visa and residence permit fees",
-            "Medical insurance",
-            "Accommodation and daily costs",
+            "Visa and residence permit fees Medical insurance Accommodation and daily costs",
             "Books, software and study materials",
             "Costs of travel and initial settlement"
           ]
@@ -567,9 +558,7 @@
         {
           "t": "ul",
           "items": [
-            "Regional need-based financial aid and scholarships",
-            "University Merit Scholarships",
-            "Fee waivers or reductions",
+            "Regional need-based financial aid and scholarships University Merit Scholarships Fee waivers or reductions",
             "Other eligible funding schemes from institutions or Government"
           ]
         },
@@ -651,12 +640,7 @@
         {
           "t": "ul",
           "items": [
-            "Junior Software Developer",
-            "IT Support Specialist",
-            "Web Developer",
-            "Network Support Engineer",
-            "Database Support Associate job",
-            "Junior Systems Administrator",
+            "Junior Software Developer IT Support Specialist Web Developer Network Support Engineer Database Support Associate job Junior Systems Administrator",
             "QA & Software Testing Engineer"
           ]
         },
@@ -669,16 +653,9 @@
         {
           "t": "ul",
           "items": [
-            "Software Engineer",
-            "Cybersecurity Analyst/Engineer",
-            "Cloud Engineer",
-            "Data Engineer",
-            "Systems Analyst",
-            "Network Engineer",
-            "IT Consultant",
+            "Software Engineer Cybersecurity Analyst/Engineer Cloud Engineer Data Engineer Systems Analyst Network Engineer IT Consultant",
             "Data Scientist (with the right preparation)",
-            "Information Systems Specialist",
-            "Engineer, Research & Development"
+            "Information Systems Specialist Engineer, Research & Development"
           ]
         },
         {
@@ -720,13 +697,13 @@
         {
           "t": "p",
           "items": [
-            "\u20ac28,000-\u20ac35,000"
+            "€28,000-€35,000"
           ]
         },
         {
           "t": "p",
           "items": [
-            "\u20b930.41-\u20b938.01 lakh"
+            "₹30.41-₹38.01 lakh"
           ]
         },
         {
@@ -738,13 +715,13 @@
         {
           "t": "p",
           "items": [
-            "\u20ac35,000-\u20ac50,000"
+            "€35,000-€50,000"
           ]
         },
         {
           "t": "p",
           "items": [
-            "\u20b938.01-\u20b954.30 lakh"
+            "₹38.01-₹54.30 lakh"
           ]
         },
         {
@@ -756,19 +733,19 @@
         {
           "t": "p",
           "items": [
-            "\u20ac50,000 - \u20ac70,000+"
+            "€50,000 - €70,000+"
           ]
         },
         {
           "t": "p",
           "items": [
-            "\u20b954.30 - \u20b976.02 Lakh+"
+            "₹54.30 - ₹76.02 Lakh+"
           ]
         },
         {
           "t": "p",
           "items": [
-            "INR conversions use \u20ac1 = \u20b9108.60. Salary is determined by location, employer, skills, experience, language skills and work authorization. Figures are gross, before taxes & deductions."
+            "INR conversions use €1 = ₹108.60. Salary is determined by location, employer, skills, experience, language skills and work authorization. Figures are gross, before taxes & deductions."
           ]
         },
         {
@@ -813,8 +790,7 @@
           "items": [
             "Valid passport.",
             "Bachelor's degree or provisional degree certificate",
-            "University transcripts and mark sheets",
-            "Current CV or resume",
+            "University transcripts and mark sheets Current CV or resume",
             "Certificate of competence in English language, where required.",
             "Statement of purpose/motivation letter (if applicable)",
             "Letters of recommendation, as needed",
@@ -836,19 +812,19 @@
     {
       "name": "Politecnico di Milano",
       "location": "Milan, Italy",
-      "fee": "\u20ac1,000 \u2013 \u20ac3,900 / Year",
+      "fee": "€1,000 – €3,900 / Year",
       "image": "/uploads/study_abroad/italy/information_technology_Politecnico_di_Milano-image2.png"
     },
     {
-      "name": "Universita\u0300 di Padova",
+      "name": "Università di Padova",
       "location": "Italy",
-      "fee": "\u20ac1,000 \u2013 \u20ac4,000 / Year",
+      "fee": "€1,000 – €4,000 / Year",
       "image": "/uploads/study_abroad/italy/information_technology_Universita_di_Padova-image1.png"
     },
     {
-      "name": "Universita\u2019 degli Studi of Milano",
+      "name": "Universita’ degli Studi of Milano",
       "location": "Italy",
-      "fee": "\u20ac1,000 \u2013 \u20ac4,000 / Year",
+      "fee": "€1,000 – €4,000 / Year",
       "image": "/uploads/study_abroad/italy/information_technology_Universita_degli_Studi_of_Milano-image3.png"
     }
   ],

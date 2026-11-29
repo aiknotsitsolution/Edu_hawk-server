@@ -321,25 +321,8 @@
         {
           "t": "ul",
           "items": [
-            "Commercial and Corporate Law",
-            "Criminal Law",
-            "Constitutional Law",
-            "International Law",
-            "Human Rights Law",
-            "Business Law",
-            "Contractual Law",
-            "Family Law",
-            "Workplace and Employment Law",
-            "Law Concerning Intellectual Property",
-            "Environmental Law",
-            "Tax Law",
-            "Finance and Banking Law",
-            "Consumer Law and Competition",
-            "Real Estate and Property Law",
-            "Law of Administration",
-            "Law Concerning Immigration",
-            "Arbitration and Dispute Resolution",
-            "Privacy Law and Technology",
+            "Commercial and Corporate Law Criminal Law Constitutional Law International Law Human Rights Law Business Law Contractual Law Family Law Workplace and Employment Law Law Concerning Intellectual Property Environmental Law Tax Law Finance and Banking Law Consumer Law and Competition",
+            "Real Estate and Property Law Law of Administration Law Concerning Immigration Arbitration and Dispute Resolution Privacy Law and Technology",
             "Data Protection and Cybersecurity Law"
           ]
         },
@@ -436,9 +419,7 @@
         {
           "t": "ul",
           "items": [
-            "Academic IELTS",
-            "iBT for the TOEFL",
-            "Academic PTE",
+            "Academic IELTS iBT for the TOEFL Academic PTE",
             "Additional exams that the university accepts"
           ]
         }
@@ -474,8 +455,7 @@
             "Results for postgraduate-entry law courses for bachelor's degrees",
             "Results of English language tests, when needed",
             "If asked, a personal statement",
-            "Extra admissions evaluations, if appropriate",
-            "Certificates and academic transcripts",
+            "Extra admissions evaluations, if appropriate Certificates and academic transcripts",
             "Additional documentation that the institution requires"
           ]
         },
@@ -555,15 +535,11 @@
         {
           "t": "ul",
           "items": [
-            "The cost of tuition",
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transportation",
+            "The cost of tuition Lodging and utilities Food and groceries Public transportation",
             "Health Coverage for International Students",
             "Books and resources for legal education",
             "A laptop and additional study tools",
-            "The cost of applying for a visa",
-            "Emergency and personal costs"
+            "The cost of applying for a visa Emergency and personal costs"
           ]
         },
         {
@@ -606,10 +582,7 @@
         {
           "t": "ul",
           "items": [
-            "Merit grants for international students",
-            "Awards for academic excellence",
-            "Scholarships specific to faculty",
-            "Scholarships for law school",
+            "Merit grants for international students Awards for academic excellence Scholarships specific to faculty Scholarships for law school",
             "Tuition cost reductions related to a course",
             "Scholarships from outside sources for qualified candidates"
           ]
@@ -649,18 +622,9 @@
           "t": "ul",
           "items": [
             "After fulfilling the necessary prerequisites for admission and practice, a lawyer",
-            "Barrister, subject to applicable professional and admissions criteria",
-            "Assistant for Legal Research",
-            "Paralegal",
-            "Officer of Legal Administration",
-            "Analyst for Compliance",
-            "Officer of Contract Management",
-            "Assistant for Corporate Governance",
-            "Officer of Policy Research",
-            "Coordinator of Legal Operations",
+            "Barrister, subject to applicable professional and admissions criteria Assistant for Legal Research Paralegal Officer of Legal Administration Analyst for Compliance Officer of Contract Management Assistant for Corporate Governance Officer of Policy Research Coordinator of Legal Operations",
             "Officer of Risk and Regulatory Compliance",
-            "Professional in Mediation or Dispute Resolution Assistance",
-            "Internal Legal Team Assistance",
+            "Professional in Mediation or Dispute Resolution Assistance Internal Legal Team Assistance",
             "Academic or researcher in law, with other credentials as needed",
             "Certain positions require professional admission, registration, practicing privileges, or other credentials, especially those providing legal advice or representation."
           ]
@@ -674,17 +638,8 @@
         {
           "t": "ul",
           "items": [
-            "Law firms",
-            "Departments of corporate law",
-            "Financial services and banking",
-            "Public administration and government",
-            "Organizations that oversee regulations and compliance",
-            "Insurance",
-            "Advising",
-            "Technology that is legal",
-            "Non-governmental organizations",
-            "International organizations",
-            "Legal research and education"
+            "Law firms Departments of corporate law Financial services and banking Public administration and government",
+            "Organizations that oversee regulations and compliance Insurance Advising Technology that is legal Non-governmental organizations International organizations Legal research and education"
           ]
         },
         {
@@ -692,73 +647,6 @@
           "items": [
             "Subject to the professional recognition regulations of the jurisdiction in which they plan to work, graduates can also investigate legal positions in India or other nations."
           ]
-        }
-      ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Admission Procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Determine Your Career Objective",
-          "desc": "Choose if you wish to study law for a non-practicing job, specialize after an existing legal degree, pursue a postgraduate-entry law qualification, or continue your education after Class 12."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Choose the Correct Qualification",
-          "desc": "Compare the Juris Doctor, Master of Laws, LLB, combined law degrees, and similar credentials."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Make a shortlist of colleges",
-          "desc": "Examine the curriculum, cost of tuition, length of courses, campus, specializations, and professional recognition."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Verify Your Eligibility",
-          "desc": "Examine the English language proficiency requirements, academic admission requirements, and any other selection criteria."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Get Your Documents Ready",
-          "desc": "Gather academic credentials, transcripts, passport information, English language proficiency scores, and any other paperwork the university requests."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Send in Your Application",
-          "desc": "Apply via an approved method or the university's official application webpage."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Examine the Offer",
-          "desc": "Verify the requirements for enrollment, tuition costs, deadlines for payments, and admittance conditions."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Fulfill Enrollment Conditions",
-          "desc": "Accept the offer and finish the necessary paperwork and payment processes."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "If necessary, apply for a student visa",
-          "desc": "Prepare your supporting documentation and adhere to the current Australian government visa application procedure."
-        },
-        {
-          "t": "step",
-          "step": 10,
-          "title": "Make a Study and Career Plan",
-          "desc": "Verify that the course you have selected satisfies the academic standards specific to the state or territory where you plan to apply for admission if your objective is to practice law."
         }
       ]
     },
@@ -778,8 +666,7 @@
           "items": [
             "A valid passport",
             "Certificates in Classes 10 and 12 for undergraduate candidates",
-            "Certificate of bachelor's degree for postgraduate applications",
-            "Transcripts of academic work",
+            "Certificate of bachelor's degree for postgraduate applications Transcripts of academic work",
             "Results of any necessary English language tests",
             "When required, a personal statement or a statement of purpose",
             "Curriculum vitae or resume, if appropriate",
@@ -824,8 +711,7 @@
           "t": "ul",
           "items": [
             "Enrollment records",
-            "Proof that satisfies the Genuine Student criterion",
-            "Evidence of financial capacity",
+            "Proof that satisfies the Genuine Student criterion Evidence of financial capacity",
             "Evidence in English, if applicable",
             "Health Coverage for International Students",
             "Requirements for character and health",

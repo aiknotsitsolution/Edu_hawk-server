@@ -198,52 +198,6 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Course type \\",
-            "Estimated fee \\",
-            "\\",
-            "\\",
-            "\\",
-            "\\",
-            "Short-term course (2–4 weeks) \\",
-            "₹30,000–₹1,20,000 \\",
-            "\\",
-            "Intensive course (1–3 months) \\",
-            "₹80,000–₹3,00,000 \\",
-            "\\",
-            "Longer language program (6 months) \\",
-            "₹2 lakh–₹6 lakh or more \\",
-            "\\",
-            "Private lessons \\",
-            "Varies by provider and teaching hours \\"
-          ],
-          "rows": [
-            [
-              "Expense \\",
-              "Approx. Monthly Cost \\",
-              "\\",
-              "\\",
-              "\\",
-              "\\",
-              "Accommodation \\",
-              "₹60,000–₹1,30,000 \\",
-              "\\",
-              "Food \\",
-              "₹25,000–₹45,000 \\",
-              "\\",
-              "Transport \\",
-              "₹5,000–₹12,000 \\",
-              "\\",
-              "Health insurance \\",
-              "₹15,000–₹35,000 \\",
-              "\\",
-              "Personal expenses \\",
-              "₹10,000–₹25,000 \\"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "Approximate total budget: A short course can be anywhere between ₹1 lakh-₹4 lakh or more, excluding or including living expenses depending on the package. Longer stays can demand considerably more.",
@@ -299,62 +253,6 @@
           "desc": "Located near UN and WHO headquarters, world-famous for international relations, biomedical sciences, and multilateral diplomacy."
         }
       ],
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Select your target language.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Choose a course and check its duration, level and teaching method.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Check eligibility and availability of international students.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Take any placement test that is required.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Application Checklist",
-      "title": "Provide the application and supporting documents.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Pay the course fee or deposit.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Get the confirmation of enrollment.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "visa",
-      "eyebrow": "Visa & Regulations",
-      "title": "Check if you need a visa or residence permit depending on your nationality and the length of your stay.",
-      "lead": "",
       "groups": []
     },
     {

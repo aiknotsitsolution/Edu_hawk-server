@@ -366,8 +366,7 @@
             "\\\\Public transport.",
             "\\\\Mobile phone or Internet.",
             "Medical insurance.",
-            "\\\\Books and study material.\\\\",
-            "\\\\Leisure and personal costs.\\\\"
+            "\\\\Books and study material.\\\\ \\\\Leisure and personal costs.\\\\"
           ]
         },
         {
@@ -612,13 +611,6 @@
           ]
         }
       ]
-    },
-    {
-      "slot": "language",
-      "eyebrow": "Language Proficiency",
-      "title": "English-language test results as required.",
-      "lead": "",
-      "groups": []
     },
     {
       "slot": "overview",

@@ -125,18 +125,7 @@
         {
           "t": "ul",
           "items": [
-            "Marketing Principles",
-            "Managing a Business",
-            "Consumer Behavior",
-            "Marketing Research",
-            "Advertising and Promotion",
-            "Economics of Business",
-            "Finance & Accounting",
-            "Fundamentals of Digital Marketing",
-            "Sales and Marketing Management",
-            "Business Correspondence",
-            "Brand Management",
-            "Market research"
+            "Marketing Principles Managing a Business Consumer Behavior Marketing Research Advertising and Promotion Economics of Business Finance & Accounting Fundamentals of Digital Marketing Sales and Marketing Management Business Correspondence Brand Management Market research"
           ]
         },
         {
@@ -160,18 +149,8 @@
         {
           "t": "ul",
           "items": [
-            "Marketing Management Plan",
-            "Digital Marketing Strategy",
-            "Consumer Insights & Analytics",
-            "Marketing Worldwide",
-            "Strategy for the Brand",
-            "Marketing Communications",
-            "Customer Relationship Management (CRM)",
-            "Measuring Marketing Performance",
-            "E-commerce & Omnichannel Marketing",
-            "Pricing and Product Strategy",
-            "Market Research Methods",
-            "Marketing and Innovation Leadership"
+            "Marketing Management Plan Digital Marketing Strategy Consumer Insights & Analytics Marketing Worldwide Strategy for the Brand Marketing Communications Customer Relationship Management (CRM)",
+            "Measuring Marketing Performance E-commerce & Omnichannel Marketing Pricing and Product Strategy Market Research Methods Marketing and Innovation Leadership"
           ]
         },
         {
@@ -187,76 +166,6 @@
           ]
         }
       ]
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Digital Marketing: Online campaigns, search marketing, social media and digital client engagement.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "International Marketing: Marketing strategies for global markets and consumers of international markets.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Luxury Brand Management: Brand positioning and marketing for premium fashion, cosmetics and luxury products.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Marketing Analytics. Consumer data, market research, campaign measurement, business intelligence.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Advertising & Communications: Advertising strategy, public relations, integrated marketing communications.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Consumer Behaviour: Consumer tastes, consumer psychology and buying decisions.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Retail and E-commerce: online sales, omnichannel strategies and customer experience",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Product and Brand Management Product development, brand positioning and market launches.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Social Media Marketing: Social platforms, content strategy, and online communities.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Customer Experience Management - Customer journeys, loyalty and relationship management.",
-      "lead": "",
-      "groups": []
     },
     {
       "slot": "universities",
@@ -354,11 +263,8 @@
         {
           "t": "ul",
           "items": [
-            "IELTS Academic Training",
-            "Internet-Based TOEFL (TOEFL iBT)",
-            "TOEIC",
-            "Cambridge English Exams",
-            "Another approved institutional assessment"
+            "IELTS Academic Training Internet-Based TOEFL (TOEFL iBT)",
+            "TOEIC Cambridge English Exams Another approved institutional assessment"
           ]
         },
         {
@@ -385,16 +291,14 @@
         {
           "t": "ul",
           "items": [
-            "Filled in online application form",
-            "School transcripts",
+            "Filled in online application form School transcripts",
             "Bachelor's degree certificate or class 12 certificate, as per the program",
             "Passport or recognized identity document",
             "Results of English or French language tests, if applicable",
             "CV or resume for postgraduate study",
             "Letter of intent or motivation letter",
             "Letter of recommendation (when requested)",
-            "Interview or motivation video if required",
-            "proof of payment of the application fee"
+            "Interview or motivation video if required proof of payment of the application fee"
           ]
         },
         {
@@ -456,13 +360,9 @@
         {
           "t": "ul",
           "items": [
-            "Utilities and accommodation",
-            "Groceries and food",
-            "Public transport",
-            "Medical/health costs",
+            "Utilities and accommodation Groceries and food Public transport Medical/health costs",
             "Learning materials and software & books",
-            "Visa or residence related costs, if applicable",
-            "personal and travel expenses"
+            "Visa or residence related costs, if applicable personal and travel expenses"
           ]
         },
         {
@@ -673,19 +573,8 @@
         {
           "t": "ul",
           "items": [
-            "Marketing Executive",
-            "Digital Marketing Expert",
-            "Executive Brand",
-            "Social Media Administrator",
-            "Market Research Analyst",
-            "MarCom Specialist",
-            "Search Marketing Specialist or SEO",
-            "Content Marketing Manager",
-            "Marketing Specialist, Product",
-            "CRM/Customer Insights Analyst",
-            "International Marketing Co-ordinator",
-            "Brand Manager-",
-            "Marketing Advisor"
+            "Marketing Executive Digital Marketing Expert Executive Brand Social Media Administrator Market Research Analyst MarCom Specialist",
+            "Search Marketing Specialist or SEO Content Marketing Manager Marketing Specialist, Product CRM/Customer Insights Analyst International Marketing Co-ordinator Brand Manager- Marketing Advisor"
           ]
         },
         {
@@ -787,9 +676,7 @@
             "Results of English or French language test, if required",
             "Letter of motivation or personal statement",
             "Letter of reference (if asked for)",
-            "CV, if needed",
-            "Application Fee Verification",
-            "Photo on request"
+            "CV, if needed Application Fee Verification Photo on request"
           ]
         }
       ]
@@ -803,16 +690,12 @@
         {
           "t": "ul",
           "items": [
-            "Valid passport or recognized identity document",
-            "Bachelor's Degree Certificate",
+            "Valid passport or recognized identity document Bachelor's Degree Certificate",
             "Academic transcripts from the university",
-            "Results of an English or French language test, if necessary",
-            "CV or resume updated",
+            "Results of an English or French language test, if necessary CV or resume updated",
             "Letter of intent / statement of purpose",
             "Letters of recommendation, if required",
-            "Evidence of work experience, if asked for",
-            "Motivational/interview video, if applicable",
-            "Confirmation of application fee"
+            "Evidence of work experience, if asked for Motivational/interview video, if applicable Confirmation of application fee"
           ]
         }
       ]

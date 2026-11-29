@@ -145,6 +145,19 @@
           "items": [
             "Below are three universities to consider. These rankings are not global and applicants should check the most up to date program information for the intake they are considering."
           ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Who can Study Computer Engineering in Spain?",
+              "desc": "To pursue a bachelor's degree in Computer Engineering in India, students need to fulfilll the academic and admission criteria of their chosen university."
+            },
+            {
+              "title": "Admission Requirements for Computer Engineering in Spain",
+              "desc": "Entry requirements differ between universities and programs. Indian students need to prepare their academic records and supporting documents well in advance."
+            }
+          ]
         }
       ],
       "unis": [
@@ -173,20 +186,6 @@
           "desc": "The Polytechnic University of Catalonia offers undergraduate studies in Informatics Engineering and other computing disciplines. It has degree programs in computer systems, software and information technology. The university's bachelor's degree in Informatics Engineering is included in the official qualification list of the Spanish university register. Website: upc.edu"
         }
       ]
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Who can Study Computer Engineering in Spain?",
-      "lead": "To pursue a bachelor's degree in Computer Engineering in India, students need to fulfilll the academic and admission criteria of their chosen university.",
-      "groups": []
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Application Journey",
-      "title": "Admission Requirements for Computer Engineering in Spain",
-      "lead": "Entry requirements differ between universities and programs. Indian students need to prepare their academic records and supporting documents well in advance.",
-      "groups": []
     },
     {
       "slot": "admission",

@@ -209,15 +209,9 @@
         {
           "t": "ul",
           "items": [
-            "General Management",
-            "Global Business Administration",
-            "Entrepreneurship and Innovation",
-            "Finance and Strategy",
-            "Digital Disruption",
-            "Business Management",
+            "General Management Global Business Administration Entrepreneurship and Innovation Finance and Strategy Digital Disruption Business Management",
             "Operations Mgt.",
-            "Corporate Strategy",
-            "International Business Management"
+            "Corporate Strategy International Business Management"
           ]
         },
         {
@@ -465,20 +459,6 @@
       "eyebrow": "Application Journey",
       "title": "Documents needed for Executive MBA admission in France",
       "lead": "Applicants may need to prepare the following documents depending on the requirements of their chosen institution:",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Valid passport or other acceptable identification.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Pathways",
-      "title": "Certificate of Bachelor's degree or equivalent qualification.",
-      "lead": "",
       "groups": []
     }
   ],

@@ -183,8 +183,7 @@
             "Program structures: course-based versus thesis-based.",
             "Specializations and optional courses are offered.",
             "Supervisors of research and laboratory facilities.",
-            "Internships, industry projects, and co-ops.",
-            "the program's duration and the overall tuition cost.",
+            "Internships, industry projects, and co-ops. the program's duration and the overall tuition cost.",
             "Scholarships, teaching assistantships, and research assistantships are available.",
             "Accreditation status for undergraduate engineering, if applicable to your career goals.",
             "Location, cost of living, and job prospects."
@@ -313,8 +312,7 @@
             "GRE scores, if relevant.",
             "A study proposal or, if necessary, a declaration of research interests.",
             "Writing a technical portfolio or example, upon request.",
-            "If necessary for the research program, confirmation from a potential supervisor.",
-            "paid the application fee and finished the online application."
+            "If necessary for the research program, confirmation from a potential supervisor. paid the application fee and finished the online application."
           ]
         }
       ]
@@ -325,39 +323,6 @@
       "title": "How much a postgraduate mechanical engineering degree costs in Canada",
       "lead": "The university, program length, location, housing, and financing availability all affect the cost of studying mechanical engineering in Canada . The following numbers are not official fee quotes; rather, they represent general planning estimates for overseas students.",
       "groups": [
-        {
-          "t": "table",
-          "headers": [
-            "Annual Tuition Costs",
-            "CAD 20,000–60,000+"
-          ],
-          "rows": [
-            [
-              "Lodging",
-              "CAD 8,000–18,000 annually"
-            ],
-            [
-              "Food and groceries",
-              "CAD 3,000–6,000 annually"
-            ],
-            [
-              "Transportation",
-              "CAD 800–2,000 annually"
-            ],
-            [
-              "Academic supplies, software, and books",
-              "CAD 500–2,000 annually"
-            ],
-            [
-              "Personal Expenses and Health Insurance",
-              "CAD 1,500–4,000 annually"
-            ],
-            [
-              "Total Annual Budget Estimate",
-              "CAD 33,800–92,000+"
-            ]
-          ]
-        },
         {
           "t": "h4",
           "text": "Funding Opportunities and Scholarships"
@@ -483,18 +448,8 @@
         {
           "t": "ul",
           "items": [
-            "Engineer for Mechanical Design",
-            "Engineer for Product Development",
-            "Engineer for Manufacturing",
-            "Engineer for Thermal Systems",
-            "Engineer for Robotics",
-            "Engineer in Mechatronics",
-            "Engineer for Automobiles",
-            "Engineer for Aerospace",
-            "Engineer of Materials",
-            "Engineer for Energy Systems",
-            "Engineer for Research and Development",
-            "Engineer for Projects",
+            "Engineer for Mechanical Design Engineer for Product Development Engineer for Manufacturing Engineer for Thermal Systems Engineer for Robotics Engineer in Mechatronics Engineer for Automobiles Engineer for Aerospace Engineer of Materials Engineer for Energy Systems",
+            "Engineer for Research and Development Engineer for Projects",
             "Certain jobs can need professional registration, particular software abilities, or industry experience."
           ]
         },

@@ -49,7 +49,7 @@
   },
   "overview": [
     "Business principles, leadership, strategic planning, and practical decision-making are all included in Canada's business management programs in Canada . Careers in management, marketing, finance, human resources, operations, and entrepreneurship can be developed by students.",
-    "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey..",
+    "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey.",
     "Business-related undergraduate courses include the Bachelor of Business Administration (BBA), Bachelor of Commerce (B.Com), Bachelor of Management, and Bachelor of International Business, which typically take 3-4 years to complete. The Bachelor of Entrepreneurship is another option, with the duration varying by university."
   ],
   "universities": [
@@ -109,7 +109,7 @@
         {
           "t": "p",
           "items": [
-            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey.."
+            "Edu Hawk worldwide consultancy assists students in exploring international study options, comprehending university admission standards, and getting ready for the overseas education journey."
           ]
         }
       ]
@@ -263,10 +263,6 @@
             "Letters of recommendation, if necessary.",
             "A current resume for applicants to postgraduate programs."
           ]
-        },
-        {
-          "t": "h4",
-          "text": "Institutions and programs have different requirements."
         }
       ]
     },
@@ -322,62 +318,6 @@
           ]
         }
       ]
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Application Journey",
-      "title": "The Canadian Admission Process for Business Management",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Pathways",
-      "title": "Choose a Canadian business management course and a specialization.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Admission Step",
-      "title": "Make a shortlist of colleges based on factors including tuition, content, and location.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Verify the English language and academic qualifications.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "documents",
-      "eyebrow": "Documentation Checklist",
-      "title": "Prepare supporting documentation and transcripts.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Send in the online application.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Admission Step",
-      "title": "Monitor the application and reply to inquiries from the university.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Application Journey",
-      "title": "Examine and accept the offer of admission.",
-      "lead": "",
-      "groups": []
     },
     {
       "slot": "admission",
@@ -441,8 +381,7 @@
         {
           "t": "ul",
           "items": [
-            "Business strategy and organizational improvement",
-            "Partnerships and revenue growth"
+            "Business strategy and organizational improvement Partnerships and revenue growth"
           ]
         }
       ]

@@ -147,15 +147,10 @@
         {
           "t": "ul",
           "items": [
-            "Mathematics and mechanics for engineers",
-            "Heat Transfer and Thermodynamics",
-            "Fluid dynamics",
-            "Material engineering",
-            "Production processes",
+            "Mathematics and mechanics for engineers Heat Transfer and Thermodynamics Fluid dynamics Material engineering Production processes",
             "Mechanical design and \\\\CAD (Computer-Aided Design)\\\\",
             "Controls & dynamics Computer Aided Engineering and Simulation (CAE)",
-            "Energy systems and sustainable development",
-            "Project management engineering"
+            "Energy systems and sustainable development Project management engineering"
           ]
         }
       ]
@@ -288,9 +283,7 @@
         {
           "t": "ul",
           "items": [
-            "Academic transcripts and certificates",
-            "Statement of purpose",
-            "Recommendation Letters",
+            "Academic transcripts and certificates Statement of purpose Recommendation Letters",
             "CV or résumé for postgraduate admission",
             "Proof of relevant employment or projects available on request",
             "Proof of payment of application fee, if applicable"
@@ -337,11 +330,7 @@
         {
           "t": "ul",
           "items": [
-            "Housing and utilities",
-            "Food & groceries",
-            "Public transportation",
-            "books, laptop and study materials",
-            "Health insurance coverage",
+            "Housing and utilities Food & groceries Public transportation books, laptop and study materials Health insurance coverage",
             "Immigration and registration fees (if applicable)",
             "Personal expenses/Emergency money"
           ]
@@ -443,16 +432,7 @@
         {
           "t": "ul",
           "items": [
-            "Mechanical DesignEngineer",
-            "Engineer, Production",
-            "Maintenance Engineer",
-            "Quality Engineer",
-            "Engineer - Project",
-            "Engineer - Process",
-            "Energy Engineering",
-            "Engineer HVAC",
-            "Engineer, Robotics and Automation",
-            "R\\&D Engineer"
+            "Mechanical DesignEngineer Engineer, Production Maintenance Engineer Quality Engineer Engineer - Project Engineer - Process Energy Engineering Engineer HVAC Engineer, Robotics and Automation R\\&D Engineer"
           ]
         },
         {
@@ -507,13 +487,9 @@
         {
           "t": "ul",
           "items": [
-            "\\\\CAD tools and 3D modelling\\\\",
-            "Simulation and engineering analysis",
-            "Manufacturing and quality procedure",
-            "Selection of materials - Managing projects",
-            "Data analysis and coding",
-            "Sustainable design and energy efficiency",
-            "Communication and team work"
+            "\\\\CAD tools and 3D modelling\\\\ Simulation and engineering analysis Manufacturing and quality procedure",
+            "Selection of materials - Managing projects Data analysis and coding",
+            "Sustainable design and energy efficiency Communication and team work"
           ]
         },
         {

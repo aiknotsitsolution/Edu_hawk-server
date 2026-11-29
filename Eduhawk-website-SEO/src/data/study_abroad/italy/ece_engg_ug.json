@@ -131,20 +131,7 @@
         {
           "t": "ul",
           "items": [
-            "Engineering Maths",
-            "Physics , chemistry",
-            "Programming computers",
-            "Theory of electrical circuits",
-            "Electronic devices and elements",
-            "Analog electronics",
-            "Digital electronic",
-            "Electro magnetism",
-            "Electronic and electrical measurements",
-            "Systems and Signals",
-            "Microprocessors and embedded systems",
-            "Instrumentation and Sensors",
-            "Communication systems",
-            "Laboratory and electronic design"
+            "Engineering Maths Physics , chemistry Programming computers Theory of electrical circuits Electronic devices and elements Analog electronics Digital electronic Electro magnetism Electronic and electrical measurements Systems and Signals Microprocessors and embedded systems Instrumentation and Sensors Communication systems Laboratory and electronic design"
           ]
         },
         {
@@ -463,10 +450,7 @@
         {
           "t": "ul",
           "items": [
-            "Maths",
-            "Logic and rationality",
-            "Basic sciences",
-            "Problem solving skills",
+            "Maths Logic and rationality Basic sciences Problem solving skills",
             "Other subjects in the official syllabus for the examination"
           ]
         },
@@ -685,9 +669,7 @@
           "t": "ul",
           "items": [
             "University scholarships based on merit",
-            "Student grants and regional scholarships",
-            "Tuition remission or discounts",
-            "need-based financial assistance, when available",
+            "Student grants and regional scholarships Tuition remission or discounts need-based financial assistance, when available",
             "Other funding schemes for eligible students."
           ]
         },
@@ -860,17 +842,7 @@
           "t": "ul",
           "items": [
             "Electronics Engineer (Junior)",
-            "Electronic Design Assistant",
-            "Assistant Hardware Engineer",
-            "Electronics Testing Technician",
-            "Semiconductor Engineering Assistant",
-            "Embedded Systems Helper",
-            "PCB Design Assistant",
-            "Assistant Instrumenter",
-            "Telecommunications Engineer Assistant",
-            "Trainee Quality Test Engineer",
-            "Electronics Manufacturing Engineer Training",
-            "Technical Support Technician"
+            "Electronic Design Assistant Assistant Hardware Engineer Electronics Testing Technician Semiconductor Engineering Assistant Embedded Systems Helper PCB Design Assistant Assistant Instrumenter Telecommunications Engineer Assistant Trainee Quality Test Engineer Electronics Manufacturing Engineer Training Technical Support Technician"
           ]
         }
       ]
@@ -899,8 +871,7 @@
             "Official translations of academic documents, if required.",
             "Qualification-verification documents (if required).",
             "Filled out the university application.",
-            "Letter of enrollment or admission.",
-            "proof of financial means, accommodation and insurance as required by the visa.",
+            "Letter of enrollment or admission. proof of financial means, accommodation and insurance as required by the visa.",
             "Any other documents required by the university or consular authority."
           ]
         },

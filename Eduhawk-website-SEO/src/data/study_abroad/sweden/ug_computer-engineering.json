@@ -47,13 +47,6 @@
     {
       "slot": "programs",
       "eyebrow": "Programs & Specializations",
-      "title": "Choose your program. Information and communication technology and computer engineering etc.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
       "title": "Check the medium of instruction. Indicate whether the course is given in English or Swedish.",
       "lead": "",
       "groups": [
@@ -105,34 +98,6 @@
           "desc": "The oldest university in Sweden and the entire Nordic region (founded 1477), renowned for scientific research, medicine, and humanities."
         }
       ],
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Apply on-line. Apply via the official admissions portal, according to the programme-specific instructions.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Application Checklist",
-      "title": "Complete application formalities. Submit documents and pay applicable fees by the published deadline.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Get your admission decision. If you get an offer, follow the instructions provided by the university.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "Arrange money and accommodation. Plan for school fees, everyday costs and getting around.",
-      "lead": "",
       "groups": []
     },
     {
@@ -230,51 +195,6 @@
             "Graduates may seek positions in software development, computer systems, embedded technology, networking, hardware, cybersecurity and other information technology fields. The career options available depend on technical skills, experience, requirements of the employer and applicable work authorization.",
             "For guidance on Computer Engineering Universities in Sweden, eligibility, admission procedures and Computer Engineering Fees in Sweden, students can connect with Edu-Hawk Worldwide for study-abroad assistance."
           ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "SEO keyword",
-            "Usage"
-          ],
-          "rows": [
-            [
-              "Computer Engineering in Sweden for Indian Students (Primary)",
-              "3"
-            ],
-            [
-              "Study Computer Engineering in Sweden",
-              "3"
-            ],
-            [
-              "Computer Engineering Courses in Sweden",
-              "2"
-            ],
-            [
-              "Computer Engineering Universities in Sweden",
-              "2"
-            ],
-            [
-              "Computer Engineering Eligibility in Sweden",
-              "2"
-            ],
-            [
-              "Computer Engineering Admission Requirements in Sweden",
-              "1"
-            ],
-            [
-              "Computer Engineering Fees in Sweden",
-              "2"
-            ],
-            [
-              "Edu-Hawk Worldwide",
-              "3"
-            ]
-          ]
-        },
-        {
-          "t": "p",
-          "items": []
         }
       ]
     }

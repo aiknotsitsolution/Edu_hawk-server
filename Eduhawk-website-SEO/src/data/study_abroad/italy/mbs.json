@@ -552,8 +552,7 @@
           "items": [
             "The official title of the qualification.",
             "The institutional and programmatic status.",
-            "The level, length & credits.",
-            "whether the program is appropriate for further academic study.",
+            "The level, length & credits. whether the program is appropriate for further academic study.",
             "Whether the qualification is recognized by employers in the intended industry.",
             "Whether the qualification is recognized in India or any other country for the further education or for the professional recognition."
           ]
@@ -591,8 +590,7 @@
             "Management Analyst.",
             "Operations Coordinator / Operations Manager.",
             "The Human Resources Specialist.",
-            "Financial Market Analyst",
-            "Executive International Business",
+            "Financial Market Analyst Executive International Business",
             "Supply Chain Analyst.",
             "Project Coordinator",
             "Entrepreneur or Business Proprietor."

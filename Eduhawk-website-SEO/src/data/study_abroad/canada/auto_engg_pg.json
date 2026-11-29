@@ -375,8 +375,7 @@
             "A current curriculum vitae or resume.",
             "GRE scores, if relevant.",
             "A research proposal for specific programs or a declaration of research interests.",
-            "Details regarding publications, internships, scholarly endeavors, and related career experience.",
-            "filled out the online application and covered the application fee."
+            "Details regarding publications, internships, scholarly endeavors, and related career experience. filled out the online application and covered the application fee."
           ]
         }
       ]
@@ -391,35 +390,6 @@
           "t": "p",
           "items": [
             "Projected Annual Costs"
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Annual Tuition Fees",
-            "CAD 20,000–60,000+"
-          ],
-          "rows": [
-            [
-              "Lodging",
-              "CAD 8,000–18,000 annually"
-            ],
-            [
-              "Food and groceries",
-              "CAD 3,000–6,000 annually"
-            ],
-            [
-              "Transportation",
-              "CAD 800–2,000 annually"
-            ],
-            [
-              "Academic supplies, software, and books",
-              "CAD 500–2,000 annually"
-            ],
-            [
-              "Personal Expenses and Health Insurance",
-              "CAD 1,500–4,000 annually"
-            ]
           ]
         },
         {
@@ -559,18 +529,7 @@
         {
           "t": "ul",
           "items": [
-            "Engineer for Automobiles",
-            "Engineer for Vehicle Design",
-            "Engineer for Electric Vehicles",
-            "Engineer for Powertrain",
-            "Engineer for Vehicle Dynamics",
-            "Engineer for Automotive Systems",
-            "Automotive Test Engineer",
-            "Engineer for Battery Systems",
-            "Engineer in Mechatronics",
-            "Engineer for Manufacturing",
-            "Engineer for Quality Assurance",
-            "Engineer for Autonomous Vehicles",
+            "Engineer for Automobiles Engineer for Vehicle Design Engineer for Electric Vehicles Engineer for Powertrain Engineer for Vehicle Dynamics Engineer for Automotive Systems Automotive Test Engineer Engineer for Battery Systems Engineer in Mechatronics Engineer for Manufacturing Engineer for Quality Assurance Engineer for Autonomous Vehicles",
             "Engineer for Research and Development"
           ]
         },

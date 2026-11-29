@@ -168,10 +168,6 @@
           "items": [
             "Edu Hawk Worldwide Consultancy helps students prepare for their foreign education adventure, understand university admission requirements, and explore international study possibilities. Students can make well-informed choices about their winter study programs in Canada and future academic objectives with the right preparation and direction."
           ]
-        },
-        {
-          "t": "h4",
-          "text": "Key Advantages of Winter Courses in Canada"
         }
       ]
     },
@@ -221,49 +217,37 @@
           "desc": "York University is one of Canada's top recognized institutions offering advanced academic and research programs."
         }
       ],
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Global Educational Setting",
-      "lead": "Students can engage with students from diverse cultural and educational backgrounds while honing their communication and teamwork abilities while studying in Canada.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Practical and Skill-Based Education",
-      "lead": "Applied learning, projects, presentations, workshops, and industry-relevant skills are the main topics of many professional and continuing education courses.",
-      "groups": []
-    },
-    {
-      "slot": "language",
-      "eyebrow": "Language Proficiency",
-      "title": "Enhancement of the English Language",
-      "lead": "Students can improve their speaking, listening, reading, writing, and academic communication skills by taking English-language courses in Canada.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Academic Investigation",
-      "lead": "Eligible students may be able to explore topics relating to their desired degree or academic interests through university winter-term courses.",
-      "groups": []
-    },
-    {
-      "slot": "careers",
-      "eyebrow": "Career Opportunities",
-      "title": "Career Development",
-      "lead": "Students can acquire additional skills related to their job aspirations by taking short courses in business, technology, marketing, communication, and design.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Exposure to Culture",
-      "lead": "International students can learn about Canadian culture while experiencing local communities, winter festivals, university life, and leisure activities.",
-      "groups": []
+      "groups": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Global Educational Setting",
+              "desc": "Students can engage with students from diverse cultural and educational backgrounds while honing their communication and teamwork abilities while studying in Canada."
+            },
+            {
+              "title": "Practical and Skill-Based Education",
+              "desc": "Applied learning, projects, presentations, workshops, and industry-relevant skills are the main topics of many professional and continuing education courses."
+            },
+            {
+              "title": "Enhancement of the English Language",
+              "desc": "Students can improve their speaking, listening, reading, writing, and academic communication skills by taking English-language courses in Canada."
+            },
+            {
+              "title": "Academic Investigation",
+              "desc": "Eligible students may be able to explore topics relating to their desired degree or academic interests through university winter-term courses."
+            },
+            {
+              "title": "Career Development",
+              "desc": "Students can acquire additional skills related to their job aspirations by taking short courses in business, technology, marketing, communication, and design."
+            },
+            {
+              "title": "Exposure to Culture",
+              "desc": "International students can learn about Canadian culture while experiencing local communities, winter festivals, university life, and leisure activities."
+            }
+          ]
+        }
+      ]
     },
     {
       "slot": "programs",
@@ -290,12 +274,8 @@
         {
           "t": "ul",
           "items": [
-            "English in general",
-            "English-intensive",
-            "English for Academic Objectives",
-            "English as a Communication Language",
-            "English for Business",
-            "Preparing for the IELTS",
+            "English in general English-intensive English for Academic Objectives",
+            "English as a Communication Language English for Business Preparing for the IELTS",
             "Proficiency in Academic Writing and Presentation"
           ]
         },
@@ -318,15 +298,7 @@
         {
           "t": "ul",
           "items": [
-            "Administration of Business",
-            "International Commerce",
-            "Management of Marketing",
-            "Management of Human Resources",
-            "The management of projects",
-            "Entrepreneurship",
-            "Communication in Business",
-            "Management and Leadership",
-            "Fundamentals of Accounting",
+            "Administration of Business International Commerce Management of Marketing Management of Human Resources The management of projects Entrepreneurship Communication in Business Management and Leadership Fundamentals of Accounting",
             "Management of the Supply Chain"
           ]
         },
@@ -349,16 +321,8 @@
         {
           "t": "ul",
           "items": [
-            "Fundamentals of Programming",
-            "The creation of websites",
-            "Analytics of Data",
-            "The Basics of Cybersecurity",
-            "Fundamentals of Artificial Intelligence",
-            "The Basics of Cloud Computing",
-            "Database Administration",
-            "Fundamentals of Software Development",
-            "Information Systems",
-            "Proficiency in Digital Technology"
+            "Fundamentals of Programming The creation of websites Analytics of Data The Basics of Cybersecurity Fundamentals of Artificial Intelligence",
+            "The Basics of Cloud Computing Database Administration Fundamentals of Software Development Information Systems Proficiency in Digital Technology"
           ]
         },
         {
@@ -380,16 +344,8 @@
         {
           "t": "ul",
           "items": [
-            "Graphic Design",
-            "Digital Media",
-            "Photography",
-            "The Basics of Animation",
-            "Production of Videos",
-            "Designing User Experiences",
-            "The Basics of Interior Design",
-            "An illustration",
-            "Innovative Writing",
-            "Creation of Digital Content"
+            "Graphic Design Digital Media Photography The Basics of Animation Production of Videos Designing User Experiences",
+            "The Basics of Interior Design An illustration Innovative Writing Creation of Digital Content"
           ]
         },
         {
@@ -413,16 +369,7 @@
         {
           "t": "ul",
           "items": [
-            "Science of the Environment",
-            "Biology",
-            "Chemistry",
-            "Mathematics",
-            "Psychology",
-            "Statistics",
-            "Methods of Research",
-            "Writing for Academic Purposes",
-            "Foundations of Public Health",
-            "General Science"
+            "Science of the Environment Biology Chemistry Mathematics Psychology Statistics Methods of Research Writing for Academic Purposes Foundations of Public Health General Science"
           ]
         },
         {
@@ -446,13 +393,8 @@
         {
           "t": "ul",
           "items": [
-            "Programs for winter enrichment",
-            "Educational camps for youth",
-            "Programs for cultural immersion",
-            "Workshops on language and communication",
-            "Programs for leadership",
-            "Workshops for creativity",
-            "Wintertime recreational activities"
+            "Programs for winter enrichment Educational camps for youth Programs for cultural immersion",
+            "Workshops on language and communication Programs for leadership Workshops for creativity Wintertime recreational activities"
           ]
         }
       ]
@@ -603,8 +545,7 @@
           "t": "ul",
           "items": [
             "The title and duration of the course.",
-            "Start and finish dates.",
-            "tuition and other fees.",
+            "Start and finish dates. tuition and other fees.",
             "Deadlines for payments.",
             "Refund and withdrawal policies.",
             "The offer is subject to certain conditions."
@@ -767,11 +708,7 @@
         {
           "t": "ul",
           "items": [
-            "Communication in business",
-            "Coordination of the project",
-            "Fundamentals of marketing",
-            "Relations with customers",
-            "Entrepreneurship"
+            "Communication in business Coordination of the project Fundamentals of marketing Relations with customers Entrepreneurship"
           ]
         },
         {
@@ -783,11 +720,7 @@
         {
           "t": "ul",
           "items": [
-            "Fundamentals of programming",
-            "Analyzing data",
-            "Digital instruments",
-            "Fundamentals of web development",
-            "Awareness of cybersecurity"
+            "Fundamentals of programming Analyzing data Digital instruments Fundamentals of web development Awareness of cybersecurity"
           ]
         },
         {
@@ -799,9 +732,7 @@
         {
           "t": "ul",
           "items": [
-            "Writing for academic purposes",
-            "Speaking English",
-            "Presentation abilities",
+            "Writing for academic purposes Speaking English Presentation abilities",
             "Intercultural dialog."
           ]
         },

@@ -44,20 +44,6 @@
   ],
   "sections": [
     {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Select the subject and winter program you like.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Check the length, schedule, eligibility and language of instruction.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "universities",
       "eyebrow": "Top Swiss Universities",
       "title": "Top Universities to Consider in Switzerland",
@@ -96,55 +82,6 @@
           "desc": "Located near UN and WHO headquarters, world-famous for international relations, biomedical sciences, and multilateral diplomacy."
         }
       ],
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Verify the application deadline.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Application Checklist",
-      "title": "Gather the required academic and personal documents.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Complete the online application.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Attend any required interview/assessment.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Pay the application fee or course deposit.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Provide proof of admission or enrollment.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "visa",
-      "eyebrow": "Visa & Regulations",
-      "title": "Check relevant Swiss visa and entry conditions.",
-      "lead": "",
       "groups": []
     },
     {

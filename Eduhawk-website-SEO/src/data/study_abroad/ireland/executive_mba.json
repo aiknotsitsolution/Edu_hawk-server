@@ -463,9 +463,7 @@
           "items": [
             "Senior Manager, Business.",
             "\\\\Director of Operations.\\\\",
-            "\\\\Manager / Director of Strategy.\\\\",
-            "\\\\Director, Business Development.\\\\",
-            "\\\\Consultant, Management.\\\\",
+            "\\\\Manager / Director of Strategy.\\\\ \\\\Director, Business Development.\\\\ \\\\Consultant, Management.\\\\",
             "\\\\Portfolio or Program Manager."
           ]
         },
@@ -558,13 +556,6 @@
           ]
         }
       ]
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "If applicable, evidence of \\\\leadership responsibilities or professional achievements.\\\\",
-      "lead": "",
-      "groups": []
     }
   ],
   "faqs": [

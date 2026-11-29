@@ -348,8 +348,7 @@
           "items": [
             "Applicants may be required to demonstrate adequate English language proficiency to qualify to be admitted to courses that are taught in English . Some programs require an intermediate or expert level, and some are open to beginners.",
             "Acceptable evidence may consist of: Take the IELTS or equivalent approved English language test if required",
-            "Proficiency in English.",
-            "additional evidence that the organization has authorized"
+            "Proficiency in English. additional evidence that the organization has authorized"
           ]
         },
         {
@@ -365,13 +364,9 @@
         {
           "t": "ul",
           "items": [
-            "A completed application.",
-            "valid identity document or passport.",
-            "credentials or academic transcripts",
+            "A completed application. valid identity document or passport. credentials or academic transcripts",
             "Short motivation letter or personal statement.",
-            "A cv for a pro course",
-            "a portfolio for some design, architecture or art programs.",
-            "references for particular advanced courses."
+            "A cv for a pro course a portfolio for some design, architecture or art programs. references for particular advanced courses."
           ]
         }
       ]
@@ -458,10 +453,8 @@
             "Both local transfers and international flights.",
             "The visa application fee, where applicable.",
             "Travel insurance.",
-            "Course Equipment and Materials.",
-            "accommodation deposits.",
-            "Meals are not included in the course.",
-            "travel and personal spending"
+            "Course Equipment and Materials. accommodation deposits.",
+            "Meals are not included in the course. travel and personal spending"
           ]
         }
       ]
@@ -574,13 +567,11 @@
         {
           "t": "ul",
           "items": [
-            "Business and Management Marketing and Communications",
-            "Information Technology",
+            "Business and Management Marketing and Communications Information Technology",
             "Data Science and Digital Skills",
             "Tourism and Hospitality English Language Teaching",
             "Administration and Research Related to Law",
-            "Design and Architecture Support for Science and Research",
-            "International Relations",
+            "Design and Architecture Support for Science and Research International Relations",
             "Creative Arts & Media Project Coordinator"
           ]
         },
@@ -610,21 +601,16 @@
           "t": "ul",
           "items": [
             "Academic and Personal Records",
-            "A valid passport or any other valid form of ID.",
-            "filled out the application.",
-            "certificates or academic transcripts, as the case may be.",
+            "A valid passport or any other valid form of ID. filled out the application. certificates or academic transcripts, as the case may be.",
             "Results of the English language test, if applicable.",
             "Motivational letter or personal statement.",
-            "For professional programs, use a CV or a resume.",
-            "portfolio for some architecture, design or art courses.",
-            "References, when needed.",
-            "forms for accommodations and supervision, as appropriate.",
+            "For professional programs, use a CV or a resume. portfolio for some architecture, design or art courses.",
+            "References, when needed. forms for accommodations and supervision, as appropriate.",
             "Additional safeguarding papers as needed.",
             "Documents for Immigration Application valid passport or travel document.",
             "Proof of enrollment or CAS in the course, if applicable.",
             "Proof of funds, if applicable.",
-            "Proof of proficiency in the English language, if needed.",
-            "supporting documentation required for the visa application process."
+            "Proof of proficiency in the English language, if needed. supporting documentation required for the visa application process."
           ]
         }
       ]

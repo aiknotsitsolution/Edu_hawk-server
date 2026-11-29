@@ -96,21 +96,21 @@
           "desc": "Located near UN and WHO headquarters, world-famous for international relations, biomedical sciences, and multilateral diplomacy."
         }
       ],
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "What is the estimated cost for two years?",
-      "lead": "Planning estimates in this guide indicate that the cost of tuition and living expenses for a two-year program may be between ₹42.42 lakh and ₹69.70 lakh. Actual costs will vary depending on the university, accommodation and personal spending.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Can I apply if I have a Bachelor’s in Electronics and Communication Engineering?",
-      "lead": "Maybe yeah. Related undergraduate degrees will be considered depending on the courses taken, the academic performance and the university’s requirements. Applicants must compare their transcripts with the programme’s academic requirements.",
-      "groups": []
+      "groups": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "What is the estimated cost for two years?",
+              "desc": "Planning estimates in this guide indicate that the cost of tuition and living expenses for a two-year program may be between ₹42.42 lakh and ₹69.70 lakh. Actual costs will vary depending on the university, accommodation and personal spending."
+            },
+            {
+              "title": "Can I apply if I have a Bachelor’s in Electronics and Communication Engineering?",
+              "desc": "Maybe yeah. Related undergraduate degrees will be considered depending on the courses taken, the academic performance and the university’s requirements. Applicants must compare their transcripts with the programme’s academic requirements."
+            }
+          ]
+        }
+      ]
     },
     {
       "slot": "programs",

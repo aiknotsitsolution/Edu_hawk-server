@@ -104,18 +104,10 @@
           "t": "ul",
           "items": [
             "Advanced Aerodynamics",
-            "Design and Performance of Aircraft",
-            "Aerospace Materials and Structures",
-            "Propulsion Systems for Aircraft",
-            "Flight Dynamics and Mechanics",
-            "Fluid Dynamics Computation",
-            "Flight Stability and Control Systems",
-            "Analysis of Finite Elements",
-            "The engineering of spacecraft",
+            "Design and Performance of Aircraft Aerospace Materials and Structures Propulsion Systems for Aircraft Flight Dynamics and Mechanics Fluid Dynamics Computation",
+            "Flight Stability and Control Systems Analysis of Finite Elements The engineering of spacecraft",
             "The study of orbital mechanics",
-            "Systems for Autonomous and Unmanned Aircraft",
-            "Eco-Friendly Aviation Technologies",
-            "Engineering for Aerospace Systems",
+            "Systems for Autonomous and Unmanned Aircraft Eco-Friendly Aviation Technologies Engineering for Aerospace Systems",
             "Methods of Research and Dissertation"
           ]
         }
@@ -504,10 +496,7 @@
         {
           "t": "ul",
           "items": [
-            "Engineer for Aerospace",
-            "Engineer for Aeronautics",
-            "Engineer for Aircraft Design",
-            "Engineer for Aerodynamics"
+            "Engineer for Aerospace Engineer for Aeronautics Engineer for Aircraft Design Engineer for Aerodynamics"
           ]
         },
         {
@@ -522,10 +511,8 @@
         {
           "t": "ul",
           "items": [
-            "Engineer for Aerospace Structures",
-            "Engineer for Flight Dynamics",
-            "Engineer for Computational Fluid Dynamics",
-            "Engineer for Spacecraft Systems",
+            "Engineer for Aerospace Structures Engineer for Flight Dynamics",
+            "Engineer for Computational Fluid Dynamics Engineer for Spacecraft Systems",
             "Engineer for Research and Development"
           ]
         },

@@ -96,21 +96,21 @@
           "desc": "Located near UN and WHO headquarters, world-famous for international relations, biomedical sciences, and multilateral diplomacy."
         }
       ],
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Is IELTS necessary for Mechanical Engineering in Switzerland?",
-      "lead": "Nope. Not always. Many bachelor programs are taught primarily in German or French, so you may need a language certificate in the relevant language instead. Check the rules for the specific program.",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Are there any Mechanical Engineering bachelor's programs in English in Switzerland?",
-      "lead": "There are not many options in English at the bachelor level. Some programs do offer individual English language modules, or an international study profile. But that doesn’t automatically mean the whole degree is taught in English.",
-      "groups": []
+      "groups": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Is IELTS necessary for Mechanical Engineering in Switzerland?",
+              "desc": "Nope. Not always. Many bachelor programs are taught primarily in German or French, so you may need a language certificate in the relevant language instead. Check the rules for the specific program."
+            },
+            {
+              "title": "Are there any Mechanical Engineering bachelor's programs in English in Switzerland?",
+              "desc": "There are not many options in English at the bachelor level. Some programs do offer individual English language modules, or an international study profile. But that doesn’t automatically mean the whole degree is taught in English."
+            }
+          ]
+        }
+      ]
     },
     {
       "slot": "programs",

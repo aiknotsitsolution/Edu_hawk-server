@@ -65,51 +65,6 @@
       "lead": "Biotechnology Courses in Spain are offered at both undergraduate and postgraduate levels.",
       "groups": [
         {
-          "t": "table",
-          "headers": [
-            "Course",
-            "Normal Duration",
-            "Best Suited For"
-          ],
-          "rows": [
-            [
-              "Bachelor's in Biotechnology",
-              "4 years",
-              "Students after Class 12"
-            ],
-            [
-              "Master of Science in Biotechnology",
-              "1–2 years",
-              "Degree in biotechnology or related science"
-            ],
-            [
-              "MSc Biomedical Biotechnology",
-              "1–2 years",
-              "Students interested in medical/biomedical research"
-            ],
-            [
-              "Master of Health Biotechnology",
-              "1 year (some programs)",
-              "Healthcare applications for science graduates"
-            ],
-            [
-              "MSc in Pharmaceutical Biotechnology",
-              "1–2 years",
-              "Students studying drug development and pharmaceutical research"
-            ],
-            [
-              "MSc Molecular and Cellular Biotechnology",
-              "1–2 years",
-              "Students interested in molecular biology and cellular processes"
-            ],
-            [
-              "PhD in Biotechnology",
-              "3–5 years (typical)",
-              "Research students at an advanced level"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "Duration varies with university, credit requirements and program structure."
@@ -124,10 +79,8 @@
         {
           "t": "ul",
           "items": [
-            "Genetics and Molecular Biology",
-            "Microbiology and Biochemistry",
-            "Cell Biology and Genetic Manipulation",
-            "Bioinformatics and immunology",
+            "Genetics and Molecular Biology Microbiology and Biochemistry",
+            "Cell Biology and Genetic Manipulation Bioinformatics and immunology",
             "Engineering in Life and Environment",
             "Biotechnology in Pharmaceuticals and Biomedicine",
             "Biotechnology in Agriculture and Environment",
@@ -259,26 +212,6 @@
       "lead": "Biotechnology Fees in Spain vary by university, program, region and student fee category.",
       "groups": [
         {
-          "t": "table",
-          "headers": [
-            "Type of University",
-            "Sample Annual Tuition",
-            "Approx. in INR p.a."
-          ],
-          "rows": [
-            [
-              "Public University",
-              "€1,000 – €8,000",
-              "₹1.09 – ₹8.69 lakh"
-            ],
-            [
-              "Private University",
-              "€6,000 – €15,000+",
-              "₹6.52 – ₹16.29 lakh+"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "These are broad planning estimates, not guaranteed fees. Some universities charge non-EU students a different rate and some courses may fall outside of these ranges."
@@ -368,39 +301,6 @@
       "title": "Biotechnology Salary and Job Prospects in Spain",
       "lead": "Biotechnology degrees can lead to careers in research, pharmaceuticals, healthcare technology, agriculture, food science, and industrial production.",
       "groups": [
-        {
-          "t": "table",
-          "headers": [
-            "Job Title",
-            "Illustrative Gross Annual Base Salary"
-          ],
-          "rows": [
-            [
-              "Laboratory Technician",
-              "€20,000 – €28,000"
-            ],
-            [
-              "Biotechnology Research Assistant",
-              "€22,000 – €32,000"
-            ],
-            [
-              "Quality Control Analyst",
-              "€23,000 – €34,000"
-            ],
-            [
-              "Bioprocess / Production Specialist",
-              "€25,000 – €38,000"
-            ],
-            [
-              "Research Scientist",
-              "€28,000 – €45,000"
-            ],
-            [
-              "Senior Biotechnology Specialist",
-              "€40,000 – €60,000+"
-            ]
-          ]
-        },
         {
           "t": "p",
           "items": [

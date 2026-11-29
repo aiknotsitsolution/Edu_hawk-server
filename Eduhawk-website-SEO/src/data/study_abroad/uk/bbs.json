@@ -83,14 +83,9 @@
           "t": "ul",
           "items": [
             "Bachelor of Business Studies (BBS)",
-            "BA in Business Management",
-            "BSc in Business Management",
-            "BA International Business",
-            "BA Management and Business",
-            "BSc in Business and Marketing",
-            "BSc in Business Analytics",
-            "BA in Innovation and Entrepreneurship",
-            "BA Human Resource Management",
+            "BA in Business Management BSc in Business Management BA International Business BA Management and Business",
+            "BSc in Business and Marketing BSc in Business Analytics",
+            "BA in Innovation and Entrepreneurship BA Human Resource Management",
             "Business Management with Year of Placement"
           ]
         },
@@ -104,17 +99,10 @@
           "t": "ul",
           "items": [
             "The field of business management",
-            "The field of international business",
-            "The management of marketing",
-            "Accounting and Finance",
-            "The management of human resources",
-            "Entrepreneurship",
-            "Business Analytics",
-            "Supply Chain Management and Operations",
-            "\"Digital Business\"",
-            "The management of projects",
-            "Business and Economics",
-            "Retail Management"
+            "The field of international business The management of marketing Accounting and Finance",
+            "The management of human resources Entrepreneurship Business Analytics",
+            "Supply Chain Management and Operations \"Digital Business\"",
+            "The management of projects Business and Economics Retail Management"
           ]
         }
       ]
@@ -260,8 +248,7 @@
         {
           "t": "ul",
           "items": [
-            "IELTS Academic",
-            "The TOEFL iBT",
+            "IELTS Academic The TOEFL iBT",
             "The Pearson Academic English Test (PTE Academic)"
           ]
         },
@@ -332,10 +319,8 @@
           "t": "ul",
           "items": [
             "A valid passport number",
-            "Results of an English language exam",
-            "Extra academic credentials",
-            "If necessary, an interview or other evaluation",
-            "Additional course-specific materials"
+            "Results of an English language exam Extra academic credentials",
+            "If necessary, an interview or other evaluation Additional course-specific materials"
           ]
         }
       ]
@@ -417,9 +402,7 @@
           "t": "ul",
           "items": [
             "When appropriate, the Immigration Health Surcharge",
-            "Traveling locally and by air",
-            "Deposits for lodging",
-            "Books and educational resources",
+            "Traveling locally and by air Deposits for lodging Books and educational resources",
             "The expense of an English language test if necessary",
             "Any applicable application fees or university deposits"
           ]
@@ -524,36 +507,29 @@
           "items": [
             "What Do Students Need to Verify?"
           ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Degree-Granting Organization",
+              "desc": "Verify the university's or institution's official recognition and authorization to provide the degree."
+            },
+            {
+              "title": "Title of Exact Qualification",
+              "desc": "Verify if the degree granted is a BBS, BA, BSc, or another designation. All degree titles are not the same just because the course material is similar."
+            },
+            {
+              "title": "Recognition for Additional Research",
+              "desc": "The admission requirements of the postgraduate universities they desire to attend should be reviewed by students who intend to pursue a master's degree or MBA."
+            },
+            {
+              "title": "Acknowledgment in Other Nations",
+              "desc": "Check the requirements of relevant businesses, universities, professional associations, or credential evaluation authorities if you intend to use the degree in India or another nation."
+            }
+          ]
         }
       ]
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Pathways",
-      "title": "Degree-Granting Organization",
-      "lead": "Verify the university's or institution's official recognition and authorization to provide the degree.",
-      "groups": []
-    },
-    {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Title of Exact Qualification",
-      "lead": "Verify if the degree granted is a BBS, BA, BSc, or another designation. All degree titles are not the same just because the course material is similar.",
-      "groups": []
-    },
-    {
-      "slot": "scope",
-      "eyebrow": "Accreditation & Recognition",
-      "title": "Recognition for Additional Research",
-      "lead": "The admission requirements of the postgraduate universities they desire to attend should be reviewed by students who intend to pursue a master's degree or MBA.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Acknowledgment in Other Nations",
-      "lead": "Check the requirements of relevant businesses, universities, professional associations, or credential evaluation authorities if you intend to use the degree in India or another nation.",
-      "groups": []
     },
     {
       "slot": "careers",
@@ -568,15 +544,7 @@
         {
           "t": "ul",
           "items": [
-            "Executive in Business Development",
-            "Executive in Marketing",
-            "Trainee Business Analyst",
-            "Assistant for Human Resources",
-            "Coordinator of Operations",
-            "Sales Executive",
-            "Coordinator of the Project",
-            "Customer Success Executive",
-            "The Administrative Officer"
+            "Executive in Business Development Executive in Marketing Trainee Business Analyst Assistant for Human Resources Coordinator of Operations Sales Executive Coordinator of the Project Customer Success Executive The Administrative Officer"
           ]
         },
         {
@@ -624,16 +592,8 @@
         {
           "t": "ul",
           "items": [
-            "Financial services and banking",
-            "Consumer goods and retail",
-            "Digital business and technology",
-            "Advertising and marketing",
-            "Professional services and consulting",
-            "The supply chain and logistics",
-            "Manufacturing",
-            "The administration of healthcare",
-            "The human resources department",
-            "Entrepreneurship and start-ups"
+            "Financial services and banking Consumer goods and retail Digital business and technology Advertising and marketing Professional services and consulting",
+            "The supply chain and logistics Manufacturing The administration of healthcare The human resources department Entrepreneurship and start-ups"
           ]
         }
       ]
@@ -666,8 +626,7 @@
         {
           "t": "ul",
           "items": [
-            "A valid passport",
-            "\"Personal statement\"",
+            "A valid passport \"Personal statement\"",
             "Academic citation, if necessary",
             "When necessary, the results of the English language test",
             "Evidence of extra credentials, if any",

@@ -91,7 +91,7 @@
         {
           "t": "p",
           "items": [
-            "Programming, digital systems, computer hardware, and engineering principles are all combined in the Bachelor of Engineering in Computer Engineering undergraduate degree.."
+            "Programming, digital systems, computer hardware, and engineering principles are all combined in the Bachelor of Engineering in Computer Engineering undergraduate degree."
           ]
         },
         {
@@ -103,15 +103,7 @@
         {
           "t": "ul",
           "items": [
-            "Programming computers",
-            "Electronics that are digital",
-            "The Architecture of Computers",
-            "Microcontrollers and microprocessors",
-            "Embedded Systems",
-            "Operating Systems",
-            "Networks of Computers",
-            "Mathematics for Engineering",
-            "Design of Digital Systems",
+            "Programming computers Electronics that are digital The Architecture of Computers Microcontrollers and microprocessors Embedded Systems Operating Systems Networks of Computers Mathematics for Engineering Design of Digital Systems",
             "Integration of Hardware and Software"
           ]
         },
@@ -250,9 +242,7 @@
         {
           "t": "ul",
           "items": [
-            "IELTS Academic",
-            "The TOEFL iBT",
-            "PTE Academic",
+            "IELTS Academic The TOEFL iBT PTE Academic",
             "Additional exams that the institution has approved"
           ]
         },
@@ -319,12 +309,8 @@
         {
           "t": "ul",
           "items": [
-            "Accommodations and utilities",
-            "Food and groceries",
-            "Transportation within the local area",
-            "Internet and mobile services",
-            "Books and study guides",
-            "Personal costs",
+            "Accommodations and utilities Food and groceries",
+            "Transportation within the local area Internet and mobile services Books and study guides Personal costs",
             "Costs associated with laboratories or equipment, if relevant"
           ]
         }
@@ -345,8 +331,7 @@
         {
           "t": "ul",
           "items": [
-            "Scholarships for international students at universities",
-            "Awards for academic merit",
+            "Scholarships for international students at universities Awards for academic merit",
             "Scholarships for teachers in engineering or technology",
             "Scholarship programs that are country-specific",
             "Opportunities for outside funding for qualified candidates"
@@ -477,16 +462,9 @@
         {
           "t": "ul",
           "items": [
-            "A computer engineer",
-            "Engineer for Computer Systems",
-            "Engineer for Embedded Systems",
-            "A Hardware Engineer",
-            "Engineer in Electronics",
-            "A software engineer",
-            "The Network Engineer",
+            "A computer engineer Engineer for Computer Systems Engineer for Embedded Systems A Hardware Engineer Engineer in Electronics A software engineer The Network Engineer",
             "A robotics engineer.",
-            "Engineer for Cybersecurity",
-            "Engineer for Systems Integration"
+            "Engineer for Cybersecurity Engineer for Systems Integration"
           ]
         },
         {
@@ -529,17 +507,8 @@
           "t": "ul",
           "items": [
             "Technology and software",
-            "Development of semiconductors and electronics",
-            "Telecommunications",
-            "Transportation and automotive technologies",
-            "Industrial automation and robotics",
-            "Defense and aerospace",
-            "Electronics for consumers",
-            "Infrastructure for computers and the cloud",
-            "Medical equipment",
-            "Manufacturing",
-            "Investigation and advancement",
-            "Consultancy for engineering"
+            "Development of semiconductors and electronics Telecommunications Transportation and automotive technologies Industrial automation and robotics Defense and aerospace Electronics for consumers",
+            "Infrastructure for computers and the cloud Medical equipment Manufacturing Investigation and advancement Consultancy for engineering"
           ]
         }
       ]
@@ -567,12 +536,9 @@
           "items": [
             "A valid passport",
             "Class 10 grade report and certificate",
-            "Class 12 grade report and certificate",
-            "Academic records",
+            "Class 12 grade report and certificate Academic records",
             "The results of any necessary English language tests",
-            "The university's application form or the UCAS application details",
-            "Reactions to personal statements",
-            "A scholarly source",
+            "The university's application form or the UCAS application details Reactions to personal statements A scholarly source",
             "The institution has sought additional documents."
           ]
         },

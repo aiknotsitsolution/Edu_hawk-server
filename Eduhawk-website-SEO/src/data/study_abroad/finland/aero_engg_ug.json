@@ -44,20 +44,6 @@
   ],
   "sections": [
     {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Choose a related bachelor’s programme, such as Mechanical Engineering.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Review the official course structure and confirm whether its subjects align with your aerospace career goals.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "universities",
       "eyebrow": "Top Finnish Universities",
       "title": "Top Universities to Consider in Finland",
@@ -99,27 +85,6 @@
       "groups": []
     },
     {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Check academic eligibility and English language requirements.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Application Checklist",
-      "title": "Prepare your educational documents and any required test results.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Submit the application through the university’s designated application system.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "admission",
       "eyebrow": "Application Process",
       "title": "Follow the university’s instructions for admission decisions, tuition payments and residence permit procedures.",
@@ -134,13 +99,7 @@
         {
           "t": "list",
           "items": [
-            "Mechanical Design Engineer",
-            "CAD Design Engineer",
-            "Manufacturing Engineer",
-            "Materials and Testing Technician",
-            "Robotics and Automation Engineer",
-            "Product Development Engineer",
-            "Aerospace Engineering Support Roles"
+            "Mechanical Design Engineer CAD Design Engineer Manufacturing Engineer Materials and Testing Technician Robotics and Automation Engineer Product Development Engineer Aerospace Engineering Support Roles"
           ]
         },
         {
@@ -161,8 +120,7 @@
             "A Mechanical Engineering degree can provide relevant foundational knowledge, but aerospace-specific jobs may require specialised skills, additional qualifications or further study. Check individual job requirements and the curriculum of your chosen programme.",
             "Bachelor’s in Aerospace Engineering in Finland",
             "Bachelor’s programmes in Mechanical Engineering",
-            "Aerospace Engineering after 12th in Finland",
-            "Edu-Hawk Worldwide"
+            "Aerospace Engineering after 12th in Finland Edu-Hawk Worldwide"
           ]
         }
       ]

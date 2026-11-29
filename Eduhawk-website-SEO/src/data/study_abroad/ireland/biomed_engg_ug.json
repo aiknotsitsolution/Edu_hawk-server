@@ -102,12 +102,8 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Engineering mathematics, physics and computing\\\\",
-            "\\Human Anatomy & Physiology\\",
-            "\\\\Biomechanics and biomaterials\\\\",
-            "\\\\Medical device design and manufacture\\\\",
-            "Medical imaging and modeling",
-            "\\\\Regulatory and quality systems\\\\",
+            "\\\\Engineering mathematics, physics and computing\\\\ \\Human Anatomy & Physiology\\ \\\\Biomechanics and biomaterials\\\\",
+            "\\\\Medical device design and manufacture\\\\ Medical imaging and modeling \\\\Regulatory and quality systems\\\\",
             "\\\\Biomedical Engineering Design and Research Projects"
           ]
         },
@@ -229,10 +225,6 @@
           "items": [
             "\\\\Mathematics grades and science subjects relevant to\\."
           ]
-        },
-        {
-          "t": "h4",
-          "text": "Overall any institution specific subject or grade requirements."
         },
         {
           "t": "h4",

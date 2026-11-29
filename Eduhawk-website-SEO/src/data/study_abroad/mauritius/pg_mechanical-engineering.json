@@ -45,20 +45,6 @@
   ],
   "sections": [
     {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Bachelor’s degree certificate.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Official academic transcripts and mark sheets.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "universities",
       "eyebrow": "Top Mauritian Universities",
       "title": "Top Universities to Consider in Mauritius",
@@ -100,55 +86,6 @@
       "groups": []
     },
     {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Valid passport for international applicants.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Updated CV or résumé, if required.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Statement of purpose or motivation letter, where requested.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Proof of English proficiency, if applicable.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Letters of recommendation, if required.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Research proposal for research-based programmes, where applicable.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Academic Guide",
-      "title": "Completed application form.",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "fees",
       "eyebrow": "Tuition Fees & Expenses",
       "title": "Application fee payment confirmation, where applicable.",
@@ -163,75 +100,10 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Expense",
-            "Estimated monthly cost in MUR",
-            "Approx. monthly cost in INR"
-          ],
-          "rows": [
-            [
-              "",
-              "",
-              ""
-            ],
-            [
-              "Accommodation and utilities",
-              "7,000–12,000",
-              "₹13,300–₹22,800"
-            ],
-            [
-              "Food and groceries",
-              "4,000–6,000",
-              "₹7,600–₹11,400"
-            ],
-            [
-              "Local transport",
-              "1,000–2,500",
-              "₹1,900–₹4,750"
-            ],
-            [
-              "Personal and study expenses",
-              "3,000–4,500",
-              "₹5,700–₹8,550"
-            ],
-            [
-              "Estimated total",
-              "15,000–25,000",
-              "₹28,500–₹47,500"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "These are indicative living-cost estimates, not a confirmed official breakdown. Actual costs vary by accommodation and lifestyle.",
             "### Estimated living costs by duration"
-          ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Duration",
-            "Cost in MUR",
-            "Approx. cost in INR"
-          ],
-          "rows": [
-            [
-              "",
-              "",
-              ""
-            ],
-            [
-              "1 year",
-              "180,000–300,000",
-              "₹3.42–₹5.70 lakh"
-            ],
-            [
-              "2 years",
-              "360,000–600,000",
-              "₹6.84–₹11.40 lakh"
-            ]
           ]
         },
         {
@@ -250,55 +122,6 @@
           ]
         }
       ]
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Compare available programmes: Review official course descriptions and module lists.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Confirm eligibility: Check degree requirements, grades, subject prerequisites and English-language conditions.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "Check the tuition fee: Request the current fee schedule for international students.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "admission",
-      "eyebrow": "Application Checklist",
-      "title": "Prepare your documents: Gather academic certificates, transcripts, passport details and supporting documents.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "Apply through the official portal: Complete the university’s application process and pay applicable fees.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "programs",
-      "eyebrow": "Programs & Specializations",
-      "title": "Review your offer: Confirm the course title, duration, fees and any conditions attached to admission.",
-      "lead": "",
-      "groups": []
-    },
-    {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "Arrange accommodation and finances: Budget for living expenses, insurance and travel.",
-      "lead": "",
-      "groups": []
     },
     {
       "slot": "visa",
@@ -388,55 +211,6 @@
             "Depending on your qualification and experience, potential careers include mechanical design engineer, manufacturing engineer, energy engineer, building services engineer, quality engineer and research and development engineer.",
             "Edu-Hawk Worldwide helps students explore international education options and understand course availability, eligibility and admission planning. Students interested in postgraduate engineering programmes can seek guidance before choosing a university and submitting an application."
           ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Keyword",
-            "Usage"
-          ],
-          "rows": [
-            [
-              "",
-              ""
-            ],
-            [
-              "Master’s in Mechanical Engineering in Mauritius for Indian Students",
-              "3"
-            ],
-            [
-              "Study Mechanical Engineering in Mauritius",
-              "3"
-            ],
-            [
-              "Mechanical Engineering Courses in Mauritius",
-              "2"
-            ],
-            [
-              "Mechanical Engineering Universities in Mauritius",
-              "1"
-            ],
-            [
-              "Mechanical Engineering Eligibility in Mauritius",
-              "1"
-            ],
-            [
-              "Mechanical Engineering Admission Requirements in Mauritius",
-              "1"
-            ],
-            [
-              "Mechanical Engineering Fees in Mauritius",
-              "1"
-            ],
-            [
-              "Edu-Hawk Worldwide",
-              "1"
-            ]
-          ]
-        },
-        {
-          "t": "p",
-          "items": []
         }
       ]
     }

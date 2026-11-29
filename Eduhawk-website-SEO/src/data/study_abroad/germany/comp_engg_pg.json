@@ -60,17 +60,6 @@
       ]
     },
     {
-      "slot": "fees",
-      "eyebrow": "Tuition Fees & Expenses",
-      "title": "Cost of living for Master students in Germany",
-      "groups": [
-        {
-          "t": "p",
-          "items": []
-        }
-      ]
-    },
-    {
       "slot": "universities",
       "eyebrow": "Top German Universities",
       "title": "Top Universities to Consider in Germany",

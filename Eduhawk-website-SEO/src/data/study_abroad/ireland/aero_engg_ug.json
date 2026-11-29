@@ -147,14 +147,9 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Aircraft Structures and Materials",
-            "\\\\Propulsive systems\\\\",
-            "\\\\Aircraft stability and flight dynamics\\\\",
-            "\\\\Conceptual design of aircraft",
-            "\\\\Embedded systems and avionics\\\\",
-            "\\\\Flight control system\\\\",
-            "\\\\Systems for airplanes and spaceships\\\\",
-            "\\\\CAD and simulation\\\\",
+            "\\\\Aircraft Structures and Materials \\\\Propulsive systems\\\\",
+            "\\\\Aircraft stability and flight dynamics\\\\ \\\\Conceptual design of aircraft \\\\Embedded systems and avionics\\\\ \\\\Flight control system\\\\",
+            "\\\\Systems for airplanes and spaceships\\\\ \\\\CAD and simulation\\\\",
             "\\\\Research and design work in engineering\\\\"
           ]
         }
@@ -535,12 +530,8 @@
         {
           "t": "ul",
           "items": [
-            "Aerospace Engineer",
-            "Aeronautical Designer Engineer",
-            "\\\\Systems Engineer - Aircraft",
-            "\\\\Engineer (Avionics)",
-            "\\\\Flight Test Engineer\\\\",
-            "Aircraft Engineer"
+            "Aerospace Engineer Aeronautical Designer Engineer \\\\Systems Engineer - Aircraft \\\\Engineer (Avionics)",
+            "\\\\Flight Test Engineer\\\\ Aircraft Engineer"
           ]
         },
         {
@@ -553,10 +544,7 @@
           "t": "ul",
           "items": [
             "\\\\Propulsion Systems Engineer",
-            "\\\\Engineering of UAV and Drone Systems\\\\",
-            "Aerospace Manufacturing Engineer",
-            "\\\\Simulation Analyst, Engineering\\\\",
-            "\\\\Engineer, Research and Development"
+            "\\\\Engineering of UAV and Drone Systems\\\\ Aerospace Manufacturing Engineer \\\\Simulation Analyst, Engineering\\\\ \\\\Engineer, Research and Development"
           ]
         },
         {

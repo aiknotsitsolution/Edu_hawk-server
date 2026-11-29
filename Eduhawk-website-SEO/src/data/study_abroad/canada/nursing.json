@@ -305,8 +305,7 @@
             "Minimum Marks : Each university sets its own prerequisite grade standards and minimum percentage.",
             "English Proficiency: You may need to take the TOEFL iBT, IELTS Academic, or another recognized English language exam.",
             "Academic Evaluation: Indian credentials must satisfy the admission and equivalence standards of the university.",
-            "Health Requirements : For clinical placements, students may require health evaluations and immunization documents.",
-            "further Requirements: Interviews, further applications, or other evaluations may be necessary for certain universities."
+            "Health Requirements : For clinical placements, students may require health evaluations and immunization documents. further Requirements: Interviews, further applications, or other evaluations may be necessary for certain universities."
           ]
         }
       ]
@@ -320,8 +319,7 @@
         {
           "t": "ul",
           "items": [
-            "Certificates for Classes 10 and 12",
-            "academic credentials and grades.",
+            "Certificates for Classes 10 and 12 academic credentials and grades.",
             "Academic Achievement",
             "The institution sets minimum scores and required grades.",
             "Proficiency in English — if necessary, take the TOEFL iBT, IELTS Academic or a recognized substitute.",
@@ -486,14 +484,9 @@
           "t": "ul",
           "items": [
             "Finish a nursing education program that qualifies you.",
-            "In the province or territory where you plan to practice, submit an application to the nursing regulatory body.",
-            "fulfill the educational, linguistic, moral, and other registration standards set forth by the regulator.",
+            "In the province or territory where you plan to practice, submit an application to the nursing regulatory body. fulfill the educational, linguistic, moral, and other registration standards set forth by the regulator.",
             "Finish the necessary license exam. While Quebec has its own professional examination process, the majority of Canadian jurisdictions employ the NCLEX-RN for registered nurses."
           ]
-        },
-        {
-          "t": "h4",
-          "text": "Provinces and nursing specialties have different requirements."
         },
         {
           "t": "h3",
@@ -640,15 +633,11 @@
           "items": [
             "valid identity documents and a passport.",
             "Certificate and mark sheet for Class 10.",
-            "Mark sheet and certificate for class 12.",
-            "academic records and, if relevant, certificates for additional education.",
+            "Mark sheet and certificate for class 12. academic records and, if relevant, certificates for additional education.",
             "Verification of the necessary courses and academic requirements.",
-            "Results from the TOEFL iBT, IELTS Academic, or recognized English tests, if necessary.",
-            "filled out the application for a university.",
-            "If necessary, a personal statement or additional application.",
-            "referral letters, if necessary.",
-            "Evidence of finances and supporting documentation.",
-            "acceptance letter from the university.",
+            "Results from the TOEFL iBT, IELTS Academic, or recognized English tests, if necessary. filled out the application for a university.",
+            "If necessary, a personal statement or additional application. referral letters, if necessary.",
+            "Evidence of finances and supporting documentation. acceptance letter from the university.",
             "Examine the application materials for permits.",
             "Records of health and immunizations, if necessary.",
             "If necessary for clinical placements, police or vulnerable-sector screening documentation."

@@ -58,36 +58,6 @@
           ]
         },
         {
-          "t": "table",
-          "headers": [
-            "Cost",
-            "Cost in MUR",
-            "Cost INR (estimated)"
-          ],
-          "rows": [
-            [
-              "",
-              "",
-              ""
-            ],
-            [
-              "Open University BSc (Hons) Hotel Management and Catering Technologies — international non-SADC tuition, total US\\$5,750",
-              "equivalent",
-              "₹5 lakh"
-            ],
-            [
-              "Monthly living expenses",
-              "MUR 15,000-30,000",
-              "₹30,000-60,000"
-            ],
-            [
-              "Yearly living expense",
-              "MUR 180,000-360,000",
-              "₹3.6-7.2 lakhs"
-            ]
-          ]
-        },
-        {
           "t": "p",
           "items": [
             "The Open University of Mauritius states that the total tuition fee for the undergraduate program mentioned is US\\$5,750 for international students from outside the SADC region. This is a published fee reference only and not a confirmed fee per each hospitality program.",
@@ -115,13 +85,10 @@
             "Graduates in Hospitality Management can find opportunities in hotels, resorts, restaurants, travel companies, event businesses and tourism related organizations.",
             "Possible careers are:",
             "Operations Executive (Hotel)",
-            "Front Office Supervisor",
-            "Guest Relations Executive",
-            "Food and Beverage Supervisor \\-",
-            "Supervisor, Restaurant",
+            "Front Office Supervisor Guest Relations Executive",
+            "Food and Beverage Supervisor \\- Supervisor, Restaurant",
             "Housekeeping In-charge, Resort Operations In-charge, Event Management Officer, Tourism Operations Officer",
-            "Sales & Marketing Hospitality, Executive",
-            "Assistant Revenue Manager",
+            "Sales & Marketing Hospitality, Executive Assistant Revenue Manager",
             "Hotel / Resort Manager with relevant experience",
             "Work experience, communication skills, customer service ability and knowledge of hospitality software can improve career possibilities. Work opportunities and work permit eligibility differ by country and employer.",
             "## Required Documents",
@@ -151,55 +118,6 @@
             "Graduates may find work in hotel operations, front office services, food and beverage management, resort administration, event planning, tourism operations, hospitality marketing, and other areas. Career advancement is based on your qualifications, experience, skills, and your eligibility to work.",
             "Choosing Hospitality Management in Mauritius can help students build academic knowledge and practical skills for the hospitality and tourism industry. Before applying, compare the available Hospitality Management courses in Mauritius, check university requirements and confirm the latest tuition fees."
           ]
-        },
-        {
-          "t": "table",
-          "headers": [
-            "Keyword",
-            "Type",
-            "Usage"
-          ],
-          "rows": [
-            [
-              "",
-              "",
-              ""
-            ],
-            [
-              "Hospitality Management in Mauritius",
-              "Primary",
-              "7"
-            ],
-            [
-              "Bachelor's in Hospitality Management in Mauritius",
-              "Secondary",
-              "4"
-            ],
-            [
-              "Master's in Hospitality Management in Mauritius",
-              "Secondary",
-              "3"
-            ],
-            [
-              "Hospitality Management courses in Mauritius",
-              "Secondary",
-              "3"
-            ],
-            [
-              "Hospitality Management universities in Mauritius",
-              "Secondary",
-              "2"
-            ],
-            [
-              "Hospitality Management eligibility in Mauritius",
-              "Secondary",
-              "2"
-            ]
-          ]
-        },
-        {
-          "t": "p",
-          "items": []
         }
       ]
     },

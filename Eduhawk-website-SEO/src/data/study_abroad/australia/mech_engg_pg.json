@@ -69,8 +69,7 @@
           "items": [
             "Internationally acknowledged credentials",
             "Engineering projects and hands-on learning",
-            "Availability of contemporary labs and research facilities",
-            "Curriculum focused on industry",
+            "Availability of contemporary labs and research facilities Curriculum focused on industry",
             "Possibilities to investigate cutting-edge technical technology",
             "Career paths in several engineering fields"
           ]
@@ -84,8 +83,7 @@
         {
           "t": "ul",
           "items": [
-            "Mechanical Engineering Master's degree",
-            "Professional Engineering Master's degree",
+            "Mechanical Engineering Master's degree Professional Engineering Master's degree",
             "Master of Mechatronic Engineering Master of Engineering Science",
             "Master of Engineering in Manufacturing",
             "Renewable Energy Engineering Master's Program",
@@ -172,11 +170,7 @@
         {
           "t": "ul",
           "items": [
-            "a valid bachelor's degree in mechanical engineering or a similar field.",
-            "academic standing that meets university requirements.",
-            "prerequisite courses that are pertinent, if any.",
-            "proof of English language competency, unless there is an exception.",
-            "extra credentials or expertise for particular programs."
+            "a valid bachelor's degree in mechanical engineering or a similar field. academic standing that meets university requirements. prerequisite courses that are pertinent, if any. proof of English language competency, unless there is an exception. extra credentials or expertise for particular programs."
           ]
         },
         {
@@ -194,10 +188,7 @@
         {
           "t": "ul",
           "items": [
-            "IELTS Academic",
-            "TOEFL iBT",
-            "PTE Academic",
-            "and other recognized exams may be accepted by universities."
+            "IELTS Academic TOEFL iBT PTE Academic and other recognized exams may be accepted by universities."
           ]
         },
         {
@@ -258,15 +249,8 @@
         {
           "t": "ul",
           "items": [
-            "Advanced Mathematics for Engineering",
-            "Mechanical Analysis and Design",
-            "Thermodynamics",
-            "Mechanics of Fluids",
-            "Transfer of Heat",
-            "Manufacturing and Materials",
-            "Control Systems for Computer-Aided Engineering",
-            "Project Management in Engineering",
-            "Capstone Project"
+            "Advanced Mathematics for Engineering Mechanical Analysis and Design Thermodynamics Mechanics of Fluids Transfer of Heat Manufacturing and Materials",
+            "Control Systems for Computer-Aided Engineering Project Management in Engineering Capstone Project"
           ]
         },
         {
@@ -328,9 +312,7 @@
         {
           "t": "ul",
           "items": [
-            "Merit grants for international students",
-            "Scholarships for academic achievement",
-            "Scholarships for engineering faculty",
+            "Merit grants for international students Scholarships for academic achievement Scholarships for engineering faculty",
             "Tuition fee reductions at universities",
             "Opportunities for qualified outside funding"
           ]
@@ -363,13 +345,8 @@
         {
           "t": "ul",
           "items": [
-            "Engineer for Mechanical Design",
-            "Engineer for Manufacturing",
-            "Engineer for Projects and Maintenance",
-            "Engineer for Thermal Systems",
-            "Robotics Engineer Automotive Engineer",
-            "Engineer for Product Development",
-            "Engineer of Quality",
+            "Engineer for Mechanical Design Engineer for Manufacturing",
+            "Engineer for Projects and Maintenance Engineer for Thermal Systems Robotics Engineer Automotive Engineer Engineer for Product Development Engineer of Quality",
             "Engineering consultant, research and development engineer, and energy systems engineer"
           ]
         },
@@ -401,67 +378,6 @@
       ]
     },
     {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "THE ADMISSION PROCEDURE",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Choose an appropriate specialization in mechanical engineering.",
-          "desc": "Choose an appropriate specialization in mechanical engineering."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Verify prerequisite courses and academic eligibility.",
-          "desc": "Verify prerequisite courses and academic eligibility."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Make a short list of colleges and evaluate their programs, costs, and financial aid.",
-          "desc": "Make a short list of colleges and evaluate their programs, costs, and financial aid."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Prepare results in English, passport information, certifications, and academic transcripts.",
-          "desc": "Prepare results in English, passport information, certifications, and academic transcripts."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Use an authorized education agent or the university's official portal to submit the application.",
-          "desc": "Use an authorized education agent or the university's official portal to submit the application."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Examine the terms, tuition costs, and offer letter.",
-          "desc": "Examine the terms, tuition costs, and offer letter."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Finish the enrollment criteria and, if necessary, acquire the Confirmation of Enrollment (CoE).",
-          "desc": "Finish the enrollment criteria and, if necessary, acquire the Confirmation of Enrollment (CoE)."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Get the Australian student visa application ready and submit it.",
-          "desc": "Get the Australian student visa application ready and submit it."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Make travel, lodging, health insurance, and pre-departure arrangements.",
-          "desc": "Make travel, lodging, health insurance, and pre-departure arrangements."
-        }
-      ]
-    },
-    {
       "slot": "documents",
       "eyebrow": "Required Documents",
       "title": "NEEDED DOCUMENTS",
@@ -472,8 +388,7 @@
             "A valid passport",
             "Certificates for Classes 10 and 12, upon request",
             "Certificate of bachelor's degree or temporary certificate",
-            "Marksheets and academic transcripts English language test scores, if necessary",
-            "updated curriculum vitae or resume",
+            "Marksheets and academic transcripts English language test scores, if necessary updated curriculum vitae or resume",
             "If requested, a statement of purpose",
             "Letters of recommendation, if necessary",
             "Certificates of employment or internship, if applicable Scholarship documentation"
@@ -507,14 +422,9 @@
         {
           "t": "ul",
           "items": [
-            "Shortlisting for courses and universities",
-            "Evaluation of academic eligibility",
-            "Curriculum comparison and specialization",
-            "Advice on tuition and scholarships",
-            "Preparing applications and documents",
-            "Guidance on offer letters",
-            "Advice on applying for a student visa",
-            "Planning prior to departure",
+            "Shortlisting for courses and universities Evaluation of academic eligibility Curriculum comparison and specialization",
+            "Advice on tuition and scholarships Preparing applications and documents Guidance on offer letters",
+            "Advice on applying for a student visa Planning prior to departure",
             "Universities decide who gets admitted, and the Australian government decides who gets a visa."
           ]
         }

@@ -105,19 +105,7 @@
         {
           "t": "ul",
           "items": [
-            "Engineering Maths",
-            "Physics and chemistry",
-            "Computer science CS",
-            "Theory of electric circuits",
-            "Electricity and magnetism",
-            "Electrical characterization",
-            "Electrical machines",
-            "Electricity production and distribution",
-            "Power electronic",
-            "Control systems",
-            "Fundamentals of Industrial Automation",
-            "Electrical installations and safety",
-            "Active systems",
+            "Engineering Maths Physics and chemistry Computer science CS Theory of electric circuits Electricity and magnetism Electrical characterization Electrical machines Electricity production and distribution Power electronic Control systems Fundamentals of Industrial Automation Electrical installations and safety Active systems",
             "Technical drawing and engineering design"
           ]
         },
@@ -327,11 +315,7 @@
         {
           "t": "ul",
           "items": [
-            "Mathematics",
-            "Logic and rationality",
-            "Basic sciences",
-            "Problem solving skills",
-            "and other topics in the official syllabus of examination"
+            "Mathematics Logic and rationality Basic sciences Problem solving skills and other topics in the official syllabus of examination"
           ]
         },
         {
@@ -548,9 +532,7 @@
           "t": "ul",
           "items": [
             "University scholarships based on merit",
-            "Student grants and regional scholarships",
-            "Tuition remission or discounts",
-            "need-based financial assistance, when available",
+            "Student grants and regional scholarships Tuition remission or discounts need-based financial assistance, when available",
             "Other funding schemes for eligible students"
           ]
         },
@@ -655,18 +637,10 @@
         {
           "t": "ul",
           "items": [
-            "Graduate Engineer Electrical",
-            "Junior Electrical Design Enginner",
-            "Maintenance Engineer - Electrical",
-            "Assistant, Power Systems Engineering",
-            "Electric Testing Technician",
-            "Assistant, Industrial Automation",
+            "Graduate Engineer Electrical Junior Electrical Design Enginner Maintenance Engineer - Electrical Assistant, Power Systems Engineering Electric Testing Technician Assistant, Industrial Automation",
             "Trainee Electrical Project Engineer (",
             "Assistant Engineer - Energy (Renewable)",
-            "Assistant Electrical Equipment Designer",
-            "Assistant Power Distribution Engineer",
-            "Assistant Control Systems",
-            "Technician Project Coordinator"
+            "Assistant Electrical Equipment Designer Assistant Power Distribution Engineer Assistant Control Systems Technician Project Coordinator"
           ]
         },
         {

@@ -171,16 +171,7 @@
         {
           "t": "ul",
           "items": [
-            "Design of Electronic Circuits",
-            "Systems of Communication",
-            "Mobile and Wireless Communication",
-            "Processing Signals",
-            "Systems with Embedded",
-            "Semiconductor Technology and Microelectronics",
-            "Engineering for Telecommunications",
-            "The Internet of Things",
-            "Automation and Robotics",
-            "Digital and Computer Systems",
+            "Design of Electronic Circuits Systems of Communication Mobile and Wireless Communication Processing Signals Systems with Embedded Semiconductor Technology and Microelectronics Engineering for Telecommunications The Internet of Things Automation and Robotics Digital and Computer Systems",
             "The curriculum and elective options offered by the university determine whether these subjects are available."
           ]
         }
@@ -287,13 +278,10 @@
         {
           "t": "ul",
           "items": [
-            "Lodging and utilities",
-            "Food and groceries",
-            "Public transportation",
+            "Lodging and utilities Food and groceries Public transportation",
             "Study guides, software, and books",
             "Health Coverage for International Students (OSHC)",
-            "Costs associated with applying for a visa",
-            "Emergency and personal costs",
+            "Costs associated with applying for a visa Emergency and personal costs",
             "Living costs differ depending on the city, type of lodging, and lifestyle."
           ]
         }
@@ -319,8 +307,7 @@
         {
           "t": "ul",
           "items": [
-            "Scholarships for international merit",
-            "Awards for academic excellence",
+            "Scholarships for international merit Awards for academic excellence",
             "Scholarships for international students tailored to a university",
             "Opportunities for qualified outside funding",
             "Academic achievement, nationality, the chosen program, admission, and application deadlines may all affect one's eligibility for a scholarship.",
@@ -337,9 +324,7 @@
           "t": "ul",
           "items": [
             "Availability of scholarships for overseas students",
-            "Give a sum or a percentage",
-            "Academic qualifications",
-            "Deadline for applications",
+            "Give a sum or a percentage Academic qualifications Deadline for applications",
             "Documents that must be supported",
             "Conditions for academic advancement and renewal"
           ]
@@ -366,8 +351,7 @@
         {
           "t": "ul",
           "items": [
-            "Engineer in Electronics",
-            "Graduate Engineer in Communications",
+            "Engineer in Electronics Graduate Engineer in Communications",
             "Engineers that work in telecommunications, embedded systems, electronic design, signal processing, network systems, hardware development, test and validation, instrumentation, and control"
           ]
         }
@@ -408,67 +392,6 @@
       ]
     },
     {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Indian Students Admission Procedure",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Evaluation of Academic Profile",
-          "desc": "Examine your grades from Class 12, your knowledge in math and physics, your command of the English language, your budget, and your preferred study space."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Shortlisting courses and universities",
-          "desc": "Examine the available intakes, entrance requirements, accreditation, course title, content, and tuition costs."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Prepare the Document",
-          "desc": "Prepare academic credentials, passport information, the results of any necessary English tests, and any other supporting documentation."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Submission of the Application",
-          "desc": "Apply via an authorized representative or the university's official application system, adhering to the application process."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Letter of Offer",
-          "desc": "The university may make an unconditional or conditional offer to those who qualify. Carefully read each and every condition."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Make an Acceptance Offer",
-          "desc": "Finish the necessary acceptance procedures and pay the tuition deposit or any additional fees the university specifies."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Enrollment Confirmation",
-          "desc": "Obtain the Confirmation of Enrollment (CoE) by fulfilling the provider's requirements."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Applying for a Student Visa",
-          "desc": "Submit the necessary supporting documentation along with your application for the relevant Australian student visa."
-        },
-        {
-          "t": "step",
-          "step": 9,
-          "title": "Getting Ready Before Departure",
-          "desc": "Before leaving, make travel, lodging, health insurance, and other practical arrangements. The university's evaluation and the relevant Australian Government regulations determine admissions and visa decisions."
-        }
-      ]
-    },
-    {
       "slot": "documents",
       "eyebrow": "Required Documents",
       "title": "Documents Needed",
@@ -483,13 +406,10 @@
           "t": "ul",
           "items": [
             "Marksheet and certificate for Class 10",
-            "Marksheet and certificate for class 12",
-            "A valid passport",
-            "Test results in English, if needed",
-            "Academic records and transcripts",
+            "Marksheet and certificate for class 12 A valid passport",
+            "Test results in English, if needed Academic records and transcripts",
             "If asked, a personal statement or additional documentation",
-            "When necessary, financial documentation and a letter of offer from the university",
-            "Verification of Enrollment",
+            "When necessary, financial documentation and a letter of offer from the university Verification of Enrollment",
             "Health of International Students Cover the evidence",
             "Application materials for a student visa",
             "Any further documentation that the university or other appropriate authorities seek"
@@ -557,13 +477,9 @@
             "Initial evaluation of academic profile",
             "Shortlisting courses pertaining to electronics and communication",
             "Comparing universities according to funding and curriculum",
-            "Guidelines for Indian Class 12 qualifying eligibility",
-            "Budgeting and tuition fees",
-            "Guidelines for application documents",
-            "assistance in the admission process for universities",
+            "Guidelines for Indian Class 12 qualifying eligibility Budgeting and tuition fees Guidelines for application documents assistance in the admission process for universities",
             "Offer letter with enrollment instructions",
-            "Guidance on student visa documentation",
-            "Planning prior to departure",
+            "Guidance on student visa documentation Planning prior to departure",
             "Before making a final selection, students should evaluate all admission, fee, accreditation, and visa requirements as well as official institution information."
           ]
         }

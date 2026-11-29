@@ -498,61 +498,6 @@
       ]
     },
     {
-      "slot": "admission",
-      "eyebrow": "How to Apply",
-      "title": "Aerospace Engineering Admission Process in Italy",
-      "groups": [
-        {
-          "t": "step",
-          "step": 1,
-          "title": "Choose Your University",
-          "desc": "Research universities offering Aerospace Engineering or related programs according to your qualifications and career goals."
-        },
-        {
-          "t": "step",
-          "step": 2,
-          "title": "Check Eligibility",
-          "desc": "Review requirements, entrance examinations, language requirements and application deadlines."
-        },
-        {
-          "t": "step",
-          "step": 3,
-          "title": "Prepare Your Documents",
-          "desc": "Arrange certificates, transcripts, passport, language test results and other required documents."
-        },
-        {
-          "t": "step",
-          "step": 4,
-          "title": "Apply to the University",
-          "desc": "Complete the university application process. Submit the required documents."
-        },
-        {
-          "t": "step",
-          "step": 5,
-          "title": "Complete Admission Assessments",
-          "desc": "Appear for entrance examinations, interviews or other assessments if required."
-        },
-        {
-          "t": "step",
-          "step": 6,
-          "title": "Receive Your Admission Decision",
-          "desc": "If selected review your admission offer and complete the universitys enrollment requirements."
-        },
-        {
-          "t": "step",
-          "step": 7,
-          "title": "Apply for Your Student Visa",
-          "desc": "Prepare the required documents and follow the Italian student visa procedure."
-        },
-        {
-          "t": "step",
-          "step": 8,
-          "title": "Prepare for Your Journey",
-          "desc": "Arrange accommodation, travel, insurance and other necessary preparations before departure. Edu-Hawk Worldwide supports students in exploring university options understanding application requirements and preparing for their study abroad journey."
-        }
-      ]
-    },
-    {
       "slot": "recognition",
       "eyebrow": "Degree Recognition & Accreditation",
       "title": "Aerospace Engineering Licensing in Italy",

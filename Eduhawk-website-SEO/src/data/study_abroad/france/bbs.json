@@ -244,13 +244,6 @@
       ]
     },
     {
-      "slot": "eligibility",
-      "eyebrow": "Admission Criteria",
-      "title": "Eligibility to Study B.B.S in France",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "programs",
       "eyebrow": "Academic Pathways",
       "title": "Eligibility for BBS in France depends on the institution, the program and the educational background of the applicant.",
@@ -507,14 +500,6 @@
         },
         {
           "t": "h4",
-          "text": "Financial Aid and Scholarships"
-        },
-        {
-          "t": "h4",
-          "text": "Students can look into a range of financial support options."
-        },
-        {
-          "t": "h4",
           "text": "Possible options are:"
         },
         {
@@ -666,16 +651,8 @@
         {
           "t": "ul",
           "items": [
-            "Assistant Business Development",
-            "Marketing Assistant",
-            "Sales Executives",
-            "Customer Relations Representative",
-            "HR Associate",
-            "Business Operations Coordinator",
-            "Business Analyst Junior\\\\",
-            "Account Co-ordinator",
-            "Logistics or Supply Chain Assistant",
-            "Entrepreneur/Small Business Owner"
+            "Assistant Business Development Marketing Assistant Sales Executives Customer Relations Representative HR Associate Business Operations Coordinator Business Analyst Junior\\\\ Account Co-ordinator",
+            "Logistics or Supply Chain Assistant Entrepreneur/Small Business Owner"
           ]
         },
         {
@@ -736,19 +713,8 @@
             "If the career path they choose requires additional specialization, then pursuing a master's degree.",
             "Checking work authorization and post-study residence rules using official French government sources."
           ]
-        },
-        {
-          "t": "h4",
-          "text": "Documents required for admission to a BBS in France"
         }
       ]
-    },
-    {
-      "slot": "tuition",
-      "eyebrow": "Tuition & Living Costs",
-      "title": "Payment of the application fee, if any.",
-      "lead": "",
-      "groups": []
     },
     {
       "slot": "documents",

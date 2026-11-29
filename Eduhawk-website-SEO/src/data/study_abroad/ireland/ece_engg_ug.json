@@ -141,18 +141,9 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Design of electronic circuits\\\\",
-            "\\\\Digital logic & microprocessors",
-            "Electronics - Digital & Analog",
-            "Signals & Systems",
-            "\\\\Processing of digital signals\\\\",
-            "\\\\Communication systems\\\\",
-            "\\\\Mobile and Wireless Communications\\\\",
-            "\\\\Basics of radio frequency and antennas\\\\",
-            "Microcontrollers & Embedded Systems",
-            "\\\\Networks of computers\\\\",
-            "\\\\Devices semiconductors",
-            "\\\\Programming and Engineer's Mathematics\\\\"
+            "\\\\Design of electronic circuits\\\\ \\\\Digital logic & microprocessors",
+            "Electronics - Digital & Analog Signals & Systems \\\\Processing of digital signals\\\\ \\\\Communication systems\\\\ \\\\Mobile and Wireless Communications\\\\",
+            "\\\\Basics of radio frequency and antennas\\\\ Microcontrollers & Embedded Systems \\\\Networks of computers\\\\ \\\\Devices semiconductors \\\\Programming and Engineer's Mathematics\\\\"
           ]
         }
       ]
@@ -472,13 +463,6 @@
       ]
     },
     {
-      "slot": "scope",
-      "eyebrow": "Accreditation & Recognition",
-      "title": "Accreditation and Recognition in Ireland",
-      "lead": "",
-      "groups": []
-    },
-    {
       "slot": "programs",
       "eyebrow": "Academic Pathways",
       "title": "Accreditation is an important factor when selecting an engineering degree.",
@@ -547,15 +531,7 @@
         {
           "t": "ul",
           "items": [
-            "\\\\Engineer, Embedded Systems\\\\",
-            "\\\\Firmware Engineer\\\\",
-            "\\\\Radio Frequency (RF) Engineer\\\\",
-            "Signal Process Engineer",
-            "Network engineer",
-            "\\\\Test Engineer - Semiconductors\\\\",
-            "\\\\Hardware Validation Engineers\\\\",
-            "\\\\Research & Development Engineer\\\\",
-            "\\\\Systems Engineer - IoT\\\\"
+            "\\\\Engineer, Embedded Systems\\\\ \\\\Firmware Engineer\\\\ \\\\Radio Frequency (RF) Engineer\\\\ Signal Process Engineer Network engineer \\\\Test Engineer - Semiconductors\\\\ \\\\Hardware Validation Engineers\\\\ \\\\Research & Development Engineer\\\\ \\\\Systems Engineer - IoT\\\\"
           ]
         },
         {

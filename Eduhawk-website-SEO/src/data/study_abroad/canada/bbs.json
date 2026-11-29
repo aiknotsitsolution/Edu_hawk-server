@@ -93,12 +93,7 @@
       "eyebrow": "Why Canada",
       "title": "Why Come to Canada to Study BBS?",
       "lead": "Studying a Bachelor of Business Studies in Canada offers an interdisciplinary curriculum connecting foundational commercial theories with modern industry practice and global business applications.",
-      "groups": [
-        {
-          "t": "h4",
-          "text": "Key Advantages of Studying Business in Canada"
-        }
-      ]
+      "groups": []
     },
     {
       "slot": "overview",
@@ -146,63 +141,45 @@
           "desc": "Toronto Metropolitan University is one of Canada's top recognized institutions offering advanced academic and research programs."
         }
       ],
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "The Basis of Management",
-      "lead": "Organizational structures, leadership concepts, planning, collaboration, and decision-making are all introduced to students in business studies.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Analytical and Financial Skills",
-      "lead": "Accounting, economics, finance, and statistics are among the subjects that aid students in comprehending financial data and evaluating the success of businesses.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Communication and Marketing Skills",
-      "lead": "Students gain knowledge of sales, market research, business communication, customer behavior, and promotional tactics.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Practical Education",
-      "lead": "Students may take part in case studies, group projects, presentations, simulations, and applicable tasks, depending on the curriculum.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "A Global Viewpoint",
-      "lead": "Students can be exposed to various business methods and global viewpoints by studying in Canada's multicultural academic environment.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Getting Ready for Work",
-      "lead": "A business undergraduate degree in Canada can serve as a starting point for entry-level positions in finance support, operations, sales, marketing, administration, and related fields.",
-      "groups": []
-    },
-    {
-      "slot": "careers",
-      "eyebrow": "Career Opportunities",
-      "title": "Opportunities for Additional Study",
-      "lead": "Depending on entrance requirements, graduates may pursue postgraduate studies in management, finance, marketing, business analytics, or other subjects.",
-      "groups": []
-    },
-    {
-      "slot": "overview",
-      "eyebrow": "Course Overview",
-      "title": "Development of Entrepreneurship",
-      "lead": "Students who study business can learn how to assess company concepts, investigate markets, create budgets, and formulate business plans.",
-      "groups": []
+      "groups": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "The Basis of Management",
+              "desc": "Organizational structures, leadership concepts, planning, collaboration, and decision-making are all introduced to students in business studies."
+            },
+            {
+              "title": "Analytical and Financial Skills",
+              "desc": "Accounting, economics, finance, and statistics are among the subjects that aid students in comprehending financial data and evaluating the success of businesses."
+            },
+            {
+              "title": "Communication and Marketing Skills",
+              "desc": "Students gain knowledge of sales, market research, business communication, customer behavior, and promotional tactics."
+            },
+            {
+              "title": "Practical Education",
+              "desc": "Students may take part in case studies, group projects, presentations, simulations, and applicable tasks, depending on the curriculum."
+            },
+            {
+              "title": "A Global Viewpoint",
+              "desc": "Students can be exposed to various business methods and global viewpoints by studying in Canada's multicultural academic environment."
+            },
+            {
+              "title": "Getting Ready for Work",
+              "desc": "A business undergraduate degree in Canada can serve as a starting point for entry-level positions in finance support, operations, sales, marketing, administration, and related fields."
+            },
+            {
+              "title": "Opportunities for Additional Study",
+              "desc": "Depending on entrance requirements, graduates may pursue postgraduate studies in management, finance, marketing, business analytics, or other subjects."
+            },
+            {
+              "title": "Development of Entrepreneurship",
+              "desc": "Students who study business can learn how to assess company concepts, investigate markets, create budgets, and formulate business plans."
+            }
+          ]
+        }
+      ]
     },
     {
       "slot": "programs",
@@ -219,26 +196,8 @@
         {
           "t": "ul",
           "items": [
-            "Overview of Business",
-            "Fundamentals of Management",
-            "Accounting for finances",
-            "Accounting for Managers",
-            "Economics of Business",
-            "Microeconomics",
-            "The macroeconomic",
-            "The study of business mathematics",
-            "Business Statistics",
-            "Management of Marketing",
-            "Organizational Conduct",
-            "Management of Human Resources",
-            "Communication in Business",
-            "Business Finance",
-            "Business Law",
-            "Management of Operations",
-            "Entrepreneurship",
-            "Information Systems for Businesses",
-            "Methods of Business Research",
-            "The Management of Strategy"
+            "Overview of Business Fundamentals of Management Accounting for finances Accounting for Managers Economics of Business Microeconomics The macroeconomic",
+            "The study of business mathematics Business Statistics Management of Marketing Organizational Conduct Management of Human Resources Communication in Business Business Finance Business Law Management of Operations Entrepreneurship Information Systems for Businesses Methods of Business Research The Management of Strategy"
           ]
         },
         {
@@ -250,15 +209,7 @@
         {
           "t": "ul",
           "items": [
-            "Accounting",
-            "Promotion",
-            "Management of Human Resources",
-            "Global Commerce",
-            "Management of Businesses",
-            "Entrepreneurship",
-            "Analytics for Business",
-            "Operations and Supply Chain",
-            "Economics"
+            "Accounting Promotion Management of Human Resources Global Commerce Management of Businesses Entrepreneurship Analytics for Business Operations and Supply Chain Economics"
           ]
         }
       ]
@@ -388,10 +339,7 @@
         {
           "t": "ul",
           "items": [
-            "Particular prerequisites",
-            "Additional responses to applications",
-            "Scholarly references",
-            "Information about school grades",
+            "Particular prerequisites Additional responses to applications Scholarly references Information about school grades",
             "An extra evaluation or interview, if necessary"
           ]
         }
@@ -419,8 +367,7 @@
           "t": "ul",
           "items": [
             "Class 10 grade report and certificate",
-            "Class 12 grade report and certificate",
-            "Official transcripts of education",
+            "Class 12 grade report and certificate Official transcripts of education",
             "Predicted grades, if submitted prior to final results and approved by the school"
           ]
         },
@@ -447,10 +394,8 @@
         {
           "t": "ul",
           "items": [
-            "A filled-out application form",
-            "A valid passport number",
-            "If necessary, a personal statement or further essays",
-            "Academic references, upon request",
+            "A filled-out application form A valid passport number",
+            "If necessary, a personal statement or further essays Academic references, upon request",
             "The receipt for the application fee"
           ]
         }
@@ -504,14 +449,8 @@
           "items": [
             "The cost of applying to universities",
             "The cost of the English language exam",
-            "Campus fees and student service",
-            "Software and a laptop",
-            "Books and educational resources",
-            "Airfare",
-            "Insurance for health",
-            "Examine the costs associated with permits",
-            "Deposits for lodging",
-            "Emergency and personal costs"
+            "Campus fees and student service Software and a laptop Books and educational resources Airfare Insurance for health",
+            "Examine the costs associated with permits Deposits for lodging Emergency and personal costs"
           ]
         },
         {
@@ -527,12 +466,7 @@
         {
           "t": "ul",
           "items": [
-            "Scholarships for admission",
-            "Awards for academic merit",
-            "Scholarships for international students",
-            "Faculty-specific honors",
-            "When available, need-based bursaries",
-            "Outside scholarships"
+            "Scholarships for admission Awards for academic merit Scholarships for international students Faculty-specific honors When available, need-based bursaries Outside scholarships"
           ]
         }
       ]
@@ -663,18 +597,7 @@
         {
           "t": "ul",
           "items": [
-            "Associate in Business Development",
-            "A marketing assistant",
-            "Coordinator of Sales",
-            "Coordinator of Administration",
-            "Assistant for Human Resources",
-            "Coordinator of Recruitment",
-            "Assistant for Operations",
-            "A customer service agent",
-            "A junior business analyst",
-            "Assistant for Accounts",
-            "Coordinator of Project Support",
-            "An entrepreneur"
+            "Associate in Business Development A marketing assistant Coordinator of Sales Coordinator of Administration Assistant for Human Resources Coordinator of Recruitment Assistant for Operations A customer service agent A junior business analyst Assistant for Accounts Coordinator of Project Support An entrepreneur"
           ]
         },
         {
@@ -692,12 +615,7 @@
         {
           "t": "ul",
           "items": [
-            "Accounting",
-            "The financial sector",
-            "Marketing",
-            "Human Resources",
-            "Administration",
-            "International Commerce"
+            "Accounting The financial sector Marketing Human Resources Administration International Commerce"
           ]
         },
         {
@@ -709,15 +627,8 @@
         {
           "t": "ul",
           "items": [
-            "Financial services and banking",
-            "E-commerce and retail",
-            "Technology",
-            "The supply chain and logistics",
-            "Manufacturing",
-            "Professional services and consulting",
-            "Tourism and hospitality",
-            "Administration of healthcare",
-            "Nonprofits and education"
+            "Financial services and banking E-commerce and retail Technology",
+            "The supply chain and logistics Manufacturing Professional services and consulting Tourism and hospitality Administration of healthcare Nonprofits and education"
           ]
         }
       ]
