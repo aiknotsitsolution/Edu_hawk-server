@@ -22,12 +22,32 @@ import {
 } from "lucide-react";
 
 export default function Contact() {
+  const content = contactData.content || {};
+  const formContent = content.form || {};
+  const validationContent = formContent.validation || {};
+  const feedbackContent = formContent.feedback || {};
+  const subjectOptions = formContent.subjects || [
+    { value: "MBBS Abroad Admission", label: "MBBS Abroad Admission" },
+    { value: "MBBS in Russia", label: "MBBS in Russia" },
+    { value: "MBBS in Georgia", label: "MBBS in Georgia" },
+    { value: "MBBS in Uzbekistan", label: "MBBS in Uzbekistan" },
+    { value: "MBBS in Kazakhstan", label: "MBBS in Kazakhstan" },
+    {
+      value: "Study Abroad Programs (USA, UK, Canada)",
+      label: "Study Abroad Programs (USA, UK, Canada)",
+    },
+    { value: "Visa & Scholarship Inquiry", label: "Visa & Scholarship Inquiry" },
+    { value: "General Inquiry", label: "General Inquiry" },
+  ];
+  const defaultSubject = subjectOptions[0]?.value || "MBBS Abroad Admission";
+  const contactInfo = contactData.contactInfo || {};
+
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
     email: "",
     phone: "",
-    subject: "MBBS Abroad Admission",
+    subject: defaultSubject,
     message: "",
   });
 
@@ -56,18 +76,31 @@ export default function Contact() {
       ? message.split(/\s+/).filter(Boolean).length
       : 0;
 
-    if (!firstName) nextErrors.firstName = "First name is required";
-    if (!lastName) nextErrors.lastName = "Last name is required";
-    if (!email) nextErrors.email = "Email is required";
-    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      nextErrors.email = "Enter a valid email address";
+    if (!firstName) {
+      nextErrors.firstName =
+        validationContent.firstNameRequired || "First name is required";
+    }
+    if (!lastName) {
+      nextErrors.lastName =
+        validationContent.lastNameRequired || "Last name is required";
+    }
+    if (!email) {
+      nextErrors.email = validationContent.emailRequired || "Email is required";
+    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      nextErrors.email =
+        validationContent.emailInvalid || "Enter a valid email address";
     }
     if (phone && !/^\+?[0-9\s-]{7,15}$/.test(phone)) {
-      nextErrors.phone = "Enter a valid phone number";
+      nextErrors.phone =
+        validationContent.phoneInvalid || "Enter a valid phone number";
     }
-    if (!message) nextErrors.message = "Message is required";
-    else if (wordCount < 5) {
-      nextErrors.message = "Message must contain at least 5 words";
+    if (!message) {
+      nextErrors.message =
+        validationContent.messageRequired || "Message is required";
+    } else if (wordCount < 5) {
+      nextErrors.message =
+        validationContent.messageMinWords ||
+        "Message must contain at least 5 words";
     }
 
     return nextErrors;
@@ -88,7 +121,9 @@ export default function Contact() {
       setErrors(nextErrors);
       setStatus({
         loading: false,
-        message: "Please fill in all required fields correctly.",
+        message:
+          validationContent.formInvalid ||
+          "Please fill in all required fields correctly.",
         error: true,
       });
       return;
@@ -100,7 +135,9 @@ export default function Contact() {
     if (!captchaToken) {
       setStatus({
         loading: false,
-        message: "Please complete the reCAPTCHA verification below.",
+        message:
+          validationContent.captchaRequired ||
+          "Please complete the reCAPTCHA verification below.",
         error: true,
       });
       return;
@@ -129,6 +166,7 @@ export default function Contact() {
         setStatus({
           loading: false,
           message:
+            feedbackContent.success ||
             "Thank you! Your message has been sent successfully. Our counselling team will contact you within 24 hours.",
           error: false,
         });
@@ -137,7 +175,7 @@ export default function Contact() {
           lastName: "",
           email: "",
           phone: "",
-          subject: "MBBS Abroad Admission",
+          subject: defaultSubject,
           message: "",
         });
         setErrors({});
@@ -145,7 +183,10 @@ export default function Contact() {
       } else {
         setStatus({
           loading: false,
-          message: data.message || "Failed to send message. Please try again.",
+          message:
+            data.message ||
+            feedbackContent.failure ||
+            "Failed to send message. Please try again.",
           error: true,
         });
       }
@@ -154,6 +195,7 @@ export default function Contact() {
       setStatus({
         loading: false,
         message:
+          feedbackContent.networkError ||
           "Network error. Please check your internet connection or call us directly.",
         error: true,
       });
@@ -214,14 +256,15 @@ export default function Contact() {
       <div className="min-h-screen bg-white font-sans text-slate-800">
         {/* Page heading visually hidden for SEO architecture */}
         <h1 className="sr-only">
-          Contact Edu-Hawk Worldwide - MBBS Abroad Admission & Counselling
+          {content.pageTitle ||
+            "Contact Edu-Hawk Worldwide - MBBS Abroad Admission & Counselling"}
         </h1>
 
         {/* ─── HERO HEADER ─────────────────────────────────────────────────── */}
         <section className="relative min-h-[420px] sm:min-h-[480px] lg:h-[55vh] flex items-center justify-center overflow-hidden bg-[#071d38]">
           <img
             src={contactData.hero?.image || contactHero}
-            alt="Edu Hawk Worldwide corporate office"
+            alt={contactData.hero?.imageAlt || "Edu Hawk Worldwide corporate office"}
             width={1920}
             height={1282}
             loading="eager"
@@ -245,25 +288,25 @@ export default function Contact() {
             {/* Quick Pills */}
             <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
               <a
-                href="tel:+919630736070"
+                href={`tel:${(contactInfo.phone || "+91 96307 36070").replace(/\s/g, "")}`}
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/25 text-white text-xs sm:text-sm font-semibold transition"
               >
                 <Phone size={14} className="text-amber-400" />
-                <span>+91 96307 36070</span>
+                <span>{contactInfo.phone || "+91 96307 36070"}</span>
               </a>
               <a
-                href={`mailto:${contactData.contactInfo?.email || "info@eduhawk.in"}`}
+                href={`mailto:${contactInfo.email || "info@eduhawk.in"}`}
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/25 text-white text-xs sm:text-sm font-semibold transition"
               >
                 <Mail size={14} className="text-amber-400" />
-                <span>{contactData.contactInfo?.email || "info@eduhawk.in"}</span>
+                <span>{contactInfo.email || "info@eduhawk.in"}</span>
               </a>
               <a
-                href={`mailto:${contactData.contactInfo?.admissionsEmail || "admissions@eduhawk.in"}`}
+                href={`mailto:${contactInfo.admissionsEmail || "admissions@eduhawk.in"}`}
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/25 text-white text-xs sm:text-sm font-semibold transition"
               >
                 <Mail size={14} className="text-teal-300" />
-                <span>{contactData.contactInfo?.admissionsEmail || "admissions@eduhawk.in"}</span>
+                <span>{contactInfo.admissionsEmail || "admissions@eduhawk.in"}</span>
               </a>
 
             </div>
@@ -279,14 +322,14 @@ export default function Contact() {
                 <div className="mb-8">
                   <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 text-amber-900 text-xs font-bold uppercase tracking-wider mb-2 border border-amber-200/70">
                     <Send size={13} className="text-amber-600" />
-                    Quick Enquiry Form
+                    {content.quickEnquiryLabel || "Quick Enquiry Form"}
                   </span>
                   <h3 className="text-2xl sm:text-3xl font-extrabold text-[#0a2342] leading-tight">
-                    Send Us a Message
+                    {formContent.title || "Send Us a Message"}
                   </h3>
                   <p className="text-slate-600 text-sm mt-1.5">
-                    Fill out the form and our experienced MBBS abroad counselor
-                    will reach out to you within 24 hours.
+                    {formContent.description ||
+                      "Fill out the form and our experienced MBBS abroad counselor will reach out to you within 24 hours."}
                   </p>
                 </div>
 
@@ -295,7 +338,8 @@ export default function Contact() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
                     <div>
                       <label className="block text-xs font-semibold text-slate-700 mb-1.5">
-                        First Name <span className="text-rose-500 font-bold">*</span>
+                        {formContent.firstNameLabel || "First Name"}{" "}
+                        <span className="text-rose-500 font-bold">*</span>
                       </label>
                       <input
                         type="text"
@@ -307,7 +351,7 @@ export default function Contact() {
                             ? "border-rose-400 focus:ring-2 focus:ring-rose-200"
                             : "border-slate-200 hover:border-slate-300 focus:border-teal-600 focus:ring-2 focus:ring-teal-500/15"
                         }`}
-                        placeholder="e.g. Rahul"
+                        placeholder={formContent.firstNamePlaceholder || "e.g. Rahul"}
                       />
                       {errors.firstName && (
                         <p className="mt-1 text-xs text-rose-500">
@@ -318,7 +362,8 @@ export default function Contact() {
 
                     <div>
                       <label className="block text-xs font-semibold text-slate-700 mb-1.5">
-                        Last Name <span className="text-rose-500 font-bold">*</span>
+                        {formContent.lastNameLabel || "Last Name"}{" "}
+                        <span className="text-rose-500 font-bold">*</span>
                       </label>
                       <input
                         type="text"
@@ -330,7 +375,7 @@ export default function Contact() {
                             ? "border-rose-400 focus:ring-2 focus:ring-rose-200"
                             : "border-slate-200 hover:border-slate-300 focus:border-teal-600 focus:ring-2 focus:ring-teal-500/15"
                         }`}
-                        placeholder="e.g. Sharma"
+                        placeholder={formContent.lastNamePlaceholder || "e.g. Sharma"}
                       />
                       {errors.lastName && (
                         <p className="mt-1 text-xs text-rose-500">
@@ -344,7 +389,8 @@ export default function Contact() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
                     <div>
                       <label className="block text-xs font-semibold text-slate-700 mb-1.5">
-                        Email Address <span className="text-rose-500 font-bold">*</span>
+                        {formContent.emailLabel || "Email Address"}{" "}
+                        <span className="text-rose-500 font-bold">*</span>
                       </label>
                       <input
                         type="email"
@@ -356,7 +402,9 @@ export default function Contact() {
                             ? "border-rose-400 focus:ring-2 focus:ring-rose-200"
                             : "border-slate-200 hover:border-slate-300 focus:border-teal-600 focus:ring-2 focus:ring-teal-500/15"
                         }`}
-                        placeholder="your.email@gmail.com"
+                        placeholder={
+                          formContent.emailPlaceholder || "your.email@gmail.com"
+                        }
                       />
                       {errors.email && (
                         <p className="mt-1 text-xs text-rose-500">
@@ -367,7 +415,7 @@ export default function Contact() {
 
                     <div>
                       <label className="block text-xs font-semibold text-slate-700 mb-1.5">
-                        Phone Number (+91)
+                        {formContent.phoneLabel || "Phone Number (+91)"}
                       </label>
                       <input
                         type="tel"
@@ -379,7 +427,9 @@ export default function Contact() {
                             ? "border-rose-400 focus:ring-2 focus:ring-rose-200"
                             : "border-slate-200 hover:border-slate-300 focus:border-teal-600 focus:ring-2 focus:ring-teal-500/15"
                         }`}
-                        placeholder="+91 9630736070"
+                        placeholder={
+                          formContent.phonePlaceholder || "+91 9630736070"
+                        }
                       />
                       {errors.phone && (
                         <p className="mt-1 text-xs text-rose-500">
@@ -392,7 +442,7 @@ export default function Contact() {
                   {/* Subject */}
                   <div>
                     <label className="block text-xs font-semibold text-slate-700 mb-1.5">
-                      Interested Course / Subject
+                      {formContent.subjectLabel || "Interested Course / Subject"}
                     </label>
                     <select
                       name="subject"
@@ -400,14 +450,11 @@ export default function Contact() {
                       onChange={handleChange}
                       className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-white text-slate-800 text-sm shadow-xs outline-none hover:border-slate-300 focus:border-teal-600 focus:ring-2 focus:ring-teal-500/15 transition cursor-pointer"
                     >
-                      <option value="MBBS Abroad Admission">MBBS Abroad Admission</option>
-                      <option value="MBBS in Russia">MBBS in Russia</option>
-                      <option value="MBBS in Georgia">MBBS in Georgia</option>
-                      <option value="MBBS in Uzbekistan">MBBS in Uzbekistan</option>
-                      <option value="MBBS in Kazakhstan">MBBS in Kazakhstan</option>
-                      <option value="Study Abroad Programs (USA, UK, Canada)">Study Abroad Programs (USA, UK, Canada)</option>
-                      <option value="Visa & Scholarship Inquiry">Visa &amp; Scholarship Inquiry</option>
-                      <option value="General Inquiry">General Inquiry</option>
+                      {subjectOptions.map((option) => (
+                        <option key={option.value} value={option.value}>
+                          {option.label}
+                        </option>
+                      ))}
                     </select>
                   </div>
 
@@ -415,14 +462,15 @@ export default function Contact() {
                   <div>
                     <div className="flex items-center justify-between mb-1.5">
                       <label className="block text-xs font-semibold text-slate-700">
-                        Your Query or Message <span className="text-rose-500 font-bold">*</span>
+                        {formContent.messageLabel || "Your Query or Message"}{" "}
+                        <span className="text-rose-500 font-bold">*</span>
                       </label>
                       <span className="text-[11px] text-slate-400">
                         {
                           formData.message.trim().split(/\s+/).filter(Boolean)
                             .length
                         }{" "}
-                        words
+                        {formContent.wordCountLabel || "words"}
                       </span>
                     </div>
                     <textarea
@@ -435,7 +483,10 @@ export default function Contact() {
                           ? "border-rose-400 focus:ring-2 focus:ring-rose-200"
                           : "border-slate-200 hover:border-slate-300 focus:border-teal-600 focus:ring-2 focus:ring-teal-500/15"
                       }`}
-                      placeholder="Tell us about your NEET status, preferred country, budget, or questions..."
+                      placeholder={
+                        formContent.messagePlaceholder ||
+                        "Tell us about your NEET status, preferred country, budget, or questions..."
+                      }
                     />
                     {errors.message && (
                       <p className="mt-1 text-xs text-rose-500">
@@ -492,18 +543,20 @@ export default function Contact() {
                     {status.loading ? (
                       <div className="flex items-center gap-2">
                         <span className="w-4 h-4 rounded-full border-2 border-[#0a2342] border-t-transparent animate-spin" />
-                        <span>Sending Query...</span>
+                        <span>{formContent.submittingLabel || "Sending Query..."}</span>
                       </div>
                     ) : (
                       <>
-                        <span>Submit Enquiry</span>
+                        <span>{formContent.submitLabel || "Submit Enquiry"}</span>
                         <ArrowRight size={16} />
                       </>
                     )}
                   </button>
 
                   <p className="text-center text-[11px] text-slate-400">
-                    🔒 Your details are 100% confidential. Zero spam guaranteed.
+                    🔒{" "}
+                    {formContent.privacyNotice ||
+                      "Your details are 100% confidential. Zero spam guaranteed."}
                   </p>
                 </form>
               </div>
@@ -515,26 +568,32 @@ export default function Contact() {
                   <div className="flex items-center justify-between mb-4">
                     <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 text-slate-800 text-xs font-bold uppercase tracking-wider">
                       <Building2 size={13} className="text-amber-600" />
-                      Corporate Head Office
+                      {contactData.officeCard?.badge || "Corporate Head Office"}
                     </span>
                     <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold border border-emerald-200">
-                      Open Mon - Sat
+                      {contactData.officeCard?.hours || "Open Mon - Sat"}
                     </span>
                   </div>
 
                   <h3 className="text-2xl font-bold text-[#0a2342] mb-2">
-                    New Delhi Office
+                    {contactData.officeCard?.title || "New Delhi Office"}
                   </h3>
                   <p className="text-slate-600 text-sm leading-relaxed mb-5">
-                    Bajrang House, N-5, next to Aakash Institute, South Extension
-                    I, Block N, New Delhi - 110049
+                    {contactInfo.address ||
+                      "Bajrang House, N-5, next to Aakash Institute, South Extension I, Block N, New Delhi - 110049"}
                   </p>
 
                   {/* Interactive Map Embed */}
                   <div className="relative aspect-video w-full overflow-hidden rounded-2xl shadow-inner border border-slate-200 mb-6 bg-slate-100">
                     <iframe
-                      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.036209217567!2d77.2195!3d28.5685!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce33e1bb0f49f%3A0x187a2bd73bcafa58!2sEdu%20Hawk%20Worldwide%20-%20MBBS%20Abroad%20Consultants%20in%20Delhi!5e0!3m2!1sen!2sin!4v1790078295489!5m2!1sen!2sin"
-                      title="EduHawk New Delhi main office location on Google Maps"
+                      src={
+                        contactInfo.mapEmbedUrl ||
+                        "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.036209217567!2d77.2195!3d28.5685!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce33e1bb0f49f%3A0x187a2bd73bcafa58!2sEdu%20Hawk%20Worldwide%20-%20MBBS%20Abroad%20Consultants%20in%20Delhi!5e0!3m2!1sen!2sin!4v1790078295489!5m2!1sen!2sin"
+                      }
+                      title={
+                        contactData.officeCard?.mapTitle ||
+                        "EduHawk New Delhi main office location on Google Maps"
+                      }
                       className="absolute inset-0 block h-full w-full border-0"
                       allowFullScreen
                       loading="lazy"
@@ -545,7 +604,7 @@ export default function Contact() {
                   {/* Contact List */}
                   <div className="space-y-3.5 text-sm">
                     <a
-                      href="tel:+917632949984"
+                      href={`tel:${(contactInfo.altPhone || "+91 76329 49984").replace(/\s/g, "")}`}
                       className="flex items-center gap-3 p-3 rounded-xl bg-slate-50 hover:bg-amber-50/60 border border-slate-100 hover:border-amber-200 transition group"
                     >
                       <div className="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-amber-600 shadow-2xs group-hover:scale-105 transition">
@@ -553,17 +612,19 @@ export default function Contact() {
                       </div>
                       <div>
                         <div className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">
-                          Direct Helpline
+                          {contactData.officeCard?.directHelplineLabel ||
+                            "Direct Helpline"}
                         </div>
                         <div className="font-bold text-[#0a2342]">
-                          +91 76329 49984 / +91 96307 36070
+                          {contactInfo.altPhone || "+91 76329 49984"} /{" "}
+                          {contactInfo.phone || "+91 96307 36070"}
                         </div>
                       </div>
                     </a>
 
                     <div className="space-y-2.5">
                       <a
-                        href={`mailto:${contactData.contactInfo?.email || "info@eduhawk.in"}`}
+                        href={`mailto:${contactInfo.email || "info@eduhawk.in"}`}
                         className="flex items-center gap-3 p-3 rounded-xl bg-slate-50 hover:bg-amber-50/60 border border-slate-100 hover:border-amber-200 transition group"
                       >
                         <div className="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-amber-600 shadow-2xs group-hover:scale-105 transition">
@@ -571,16 +632,17 @@ export default function Contact() {
                         </div>
                         <div>
                           <div className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">
-                            General Enquiries
+                            {content.officeContact?.generalEnquiriesLabel ||
+                              "General Enquiries"}
                           </div>
                           <div className="font-bold text-[#0a2342]">
-                            {contactData.contactInfo?.email || "info@eduhawk.in"}
+                            {contactInfo.email || "info@eduhawk.in"}
                           </div>
                         </div>
                       </a>
 
                       <a
-                        href={`mailto:${contactData.contactInfo?.admissionsEmail || "admissions@eduhawk.in"}`}
+                        href={`mailto:${contactInfo.admissionsEmail || "admissions@eduhawk.in"}`}
                         className="flex items-center gap-3 p-3 rounded-xl bg-slate-50 hover:bg-amber-50/60 border border-slate-100 hover:border-amber-200 transition group"
                       >
                         <div className="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-amber-600 shadow-2xs group-hover:scale-105 transition">
@@ -588,16 +650,17 @@ export default function Contact() {
                         </div>
                         <div>
                           <div className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">
-                            Admissions & Guidance
+                            {content.officeContact?.admissionsLabel ||
+                              "Admissions & Guidance"}
                           </div>
                           <div className="font-bold text-[#0a2342]">
-                            {contactData.contactInfo?.admissionsEmail || "admissions@eduhawk.in"}
+                            {contactInfo.admissionsEmail || "admissions@eduhawk.in"}
                           </div>
                         </div>
                       </a>
 
                       <a
-                        href={`mailto:${contactData.contactInfo?.schoolRelationsEmail || "schoolrelations@eduhawk.in"}`}
+                        href={`mailto:${contactInfo.schoolRelationsEmail || "schoolrelations@eduhawk.in"}`}
                         className="flex items-center gap-3 p-3 rounded-xl bg-slate-50 hover:bg-amber-50/60 border border-slate-100 hover:border-amber-200 transition group"
                       >
                         <div className="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-amber-600 shadow-2xs group-hover:scale-105 transition">
@@ -605,16 +668,17 @@ export default function Contact() {
                         </div>
                         <div>
                           <div className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">
-                            School Relations
+                            {content.officeContact?.schoolRelationsLabel ||
+                              "School Relations"}
                           </div>
                           <div className="font-bold text-[#0a2342]">
-                            {contactData.contactInfo?.schoolRelationsEmail || "schoolrelations@eduhawk.in"}
+                            {contactInfo.schoolRelationsEmail || "schoolrelations@eduhawk.in"}
                           </div>
                         </div>
                       </a>
 
                       <a
-                        href={`mailto:${contactData.contactInfo?.partnershipsEmail || "partnerships@eduhawk.in"}`}
+                        href={`mailto:${contactInfo.partnershipsEmail || "partnerships@eduhawk.in"}`}
                         className="flex items-center gap-3 p-3 rounded-xl bg-slate-50 hover:bg-amber-50/60 border border-slate-100 hover:border-amber-200 transition group"
                       >
                         <div className="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-amber-600 shadow-2xs group-hover:scale-105 transition">
@@ -622,10 +686,11 @@ export default function Contact() {
                         </div>
                         <div>
                           <div className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">
-                            Global Partnerships
+                            {content.officeContact?.partnershipsLabel ||
+                              "Global Partnerships"}
                           </div>
                           <div className="font-bold text-[#0a2342]">
-                            {contactData.contactInfo?.partnershipsEmail || "partnerships@eduhawk.in"}
+                            {contactInfo.partnershipsEmail || "partnerships@eduhawk.in"}
                           </div>
                         </div>
                       </a>
@@ -637,10 +702,12 @@ export default function Contact() {
                       </div>
                       <div>
                         <div className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">
-                          Office Timings
+                          {contactData.officeCard?.officeHoursLabel ||
+                            "Office Timings"}
                         </div>
                         <div className="font-semibold text-slate-700">
-                          10:00 AM - 7:00 PM (IST)
+                          {contactData.officeCard?.officeHours ||
+                            "10:00 AM - 7:00 PM (IST)"}
                         </div>
                       </div>
                     </div>
@@ -659,14 +726,14 @@ export default function Contact() {
             <div className="text-center max-w-3xl mx-auto mb-14">
               <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-amber-50 text-amber-900 text-xs font-bold uppercase tracking-wider mb-3 border border-amber-200/70">
                 <Building2 size={14} className="text-amber-600" />
-                Pan-India Presence
+                {content.branchesSection?.badge || "Pan-India Presence"}
               </span>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#0a2342] leading-tight mb-4">
-                Visit Our Branch Offices
+                {content.branchesSection?.title || "Visit Our Branch Offices"}
               </h2>
               <p className="text-gray-600 text-base sm:text-lg">
-                Book a face-to-face consultation at any of our counselling
-                centres in Delhi, Bihar, and Madhya Pradesh.
+                {content.branchesSection?.description ||
+                  "Book a face-to-face consultation at any of our counselling centres in Delhi, Bihar, and Madhya Pradesh."}
               </p>
             </div>
 
@@ -689,7 +756,8 @@ export default function Contact() {
                     </div>
 
                     <h4 className="text-xl font-bold text-[#0a2342] mb-2.5">
-                      {branch.city} Branch
+                      {branch.city}{" "}
+                      {content.branchesSection?.branchTitleSuffix || "Branch"}
                     </h4>
 
                     <p className="text-slate-600 text-xs sm:text-sm leading-relaxed mb-5">
@@ -714,7 +782,10 @@ export default function Contact() {
                         className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 hover:text-amber-700 transition"
                       >
                         <Navigation size={12} />
-                        <span>Get Directions</span>
+                        <span>
+                          {content.branchesSection?.directionsLabel ||
+                            "Get Directions"}
+                        </span>
                         <ExternalLink size={11} />
                       </a>
                     )}
@@ -728,24 +799,25 @@ export default function Contact() {
         {/* ─── MOBILE STICKY ACTION BAR ────────────────────────────────────── */}
         <div className="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 p-2.5 flex items-center justify-around sm:hidden shadow-2xl">
           <a
-            href="tel:+919630736070"
+            href={`tel:${(contactInfo.phone || "+91 96307 36070").replace(/\s/g, "")}`}
             className="flex-1 flex items-center justify-center gap-1.5 py-2.5 px-2 bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs rounded-xl transition"
           >
             <Phone size={14} className="text-slate-700" />
-            <span>Call Now</span>
+            <span>{content.mobileActions?.callLabel || "Call Now"}</span>
           </a>
           <button
             type="button"
             onClick={() =>
               window.open(
-                "https://api.whatsapp.com/send?phone=919630736070&text=Hi%20Edu-Hawk,%20I%20have%20an%20inquiry.",
-                "_blank"
+                `https://api.whatsapp.com/send?phone=${(contactInfo.whatsapp || "919630736070").replace(/\D/g, "")}&text=${encodeURIComponent(content.mobileActions?.whatsappMessage || "Hi Edu-Hawk, I have an inquiry.")}`,
+                "_blank",
+                "noopener,noreferrer"
               )
             }
             className="flex-1 flex items-center justify-center gap-1.5 py-2.5 px-2 mx-1.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl shadow-xs transition"
           >
             <MessageCircle size={14} />
-            <span>WhatsApp</span>
+            <span>{content.mobileActions?.whatsappLabel || "WhatsApp"}</span>
           </button>
           <a
             href="#inquiry-form"
@@ -754,7 +826,7 @@ export default function Contact() {
             }}
             className="flex-1 flex items-center justify-center gap-1.5 py-2.5 px-2 bg-gradient-to-r from-[#d4a853] to-[#f0c070] text-[#0a2342] font-extrabold text-xs rounded-xl shadow-xs transition"
           >
-            <span>Send Msg</span>
+            <span>{content.mobileActions?.messageLabel || "Send Msg"}</span>
           </a>
         </div>
       </div>
