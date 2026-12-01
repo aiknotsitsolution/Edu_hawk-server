@@ -6,7 +6,8 @@
   "hero": {
     "title": "Get in Touch with Edu-Hawk Experts",
     "subtitle": "Have questions about MBBS abroad? Visit our corporate office or branch centres, talk to a counsellor, or send us a message below.",
-    "image": "/uploads/home/contact-hero.webp"
+    "image": "/uploads/home/contact-hero.webp",
+    "imageAlt": "Edu Hawk Worldwide corporate office"
   },
   "contactInfo": {
     "phone": "+91 96307 36070",
@@ -16,7 +17,85 @@
     "schoolRelationsEmail": "schoolrelations@eduhawk.in",
     "partnershipsEmail": "partnerships@eduhawk.in",
     "whatsapp": "+91 9630736070",
-    "address": "Bajrang House, N-5, South Extension Part-1, New Delhi - 110049"
+    "address": "12/2 Old Sher Shah Suri Road 1st Floor Near Blinkit Store Sector 37 Faridabad Haryana 121003",
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.036209217567!2d77.2195!3d28.5685!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce33e1bb0f49f%3A0x187a2bd73bcafa58!2sEdu%20Hawk%20Worldwide%20-%20MBBS%20Abroad%20Consultants%20in%20Delhi!5e0!3m2!1sen!2sin!4v1790078295489!5m2!1sen!2sin"
+  },
+  "officeCard": {
+    "badge": "Corporate Head Office",
+    "hours": "Open Mon - Sat",
+    "title": "New Delhi Office",
+    "directHelplineLabel": "Direct Helpline",
+    "officeHoursLabel": "Office Timings",
+    "officeHours": "10:00 AM - 7:00 PM (IST)",
+    "mapTitle": "EduHawk New Delhi main office location on Google Maps"
+  },
+  "content": {
+    "pageTitle": "Contact Edu-Hawk Worldwide - MBBS Abroad Admission & Counselling",
+    "quickEnquiryLabel": "Quick Enquiry Form",
+    "form": {
+      "title": "Send Us a Message",
+      "description": "Fill out the form and our experienced MBBS abroad counselor will reach out to you within 24 hours.",
+      "firstNameLabel": "First Name",
+      "lastNameLabel": "Last Name",
+      "emailLabel": "Email Address",
+      "phoneLabel": "Phone Number (+91)",
+      "subjectLabel": "Interested Course / Subject",
+      "messageLabel": "Your Query or Message",
+      "firstNamePlaceholder": "e.g. Rahul",
+      "lastNamePlaceholder": "e.g. Sharma",
+      "emailPlaceholder": "your.email@gmail.com",
+      "phonePlaceholder": "+91 9630736070",
+      "messagePlaceholder": "Tell us about your NEET status, preferred country, budget, or questions...",
+      "wordCountLabel": "words",
+      "submitLabel": "Submit Enquiry",
+      "submittingLabel": "Sending Query...",
+      "privacyNotice": "Your details are 100% confidential. Zero spam guaranteed.",
+      "subjects": [
+        { "value": "MBBS Abroad Admission", "label": "MBBS Abroad Admission" },
+        { "value": "MBBS in Russia", "label": "MBBS in Russia" },
+        { "value": "MBBS in Georgia", "label": "MBBS in Georgia" },
+        { "value": "MBBS in Uzbekistan", "label": "MBBS in Uzbekistan" },
+        { "value": "MBBS in Kazakhstan", "label": "MBBS in Kazakhstan" },
+        { "value": "Study Abroad Programs (USA, UK, Canada)", "label": "Study Abroad Programs (USA, UK, Canada)" },
+        { "value": "Visa & Scholarship Inquiry", "label": "Visa & Scholarship Inquiry" },
+        { "value": "General Inquiry", "label": "General Inquiry" }
+      ],
+      "validation": {
+        "firstNameRequired": "First name is required",
+        "lastNameRequired": "Last name is required",
+        "emailRequired": "Email is required",
+        "emailInvalid": "Enter a valid email address",
+        "phoneInvalid": "Enter a valid phone number",
+        "messageRequired": "Message is required",
+        "messageMinWords": "Message must contain at least 5 words",
+        "formInvalid": "Please fill in all required fields correctly.",
+        "captchaRequired": "Please complete the reCAPTCHA verification below."
+      },
+      "feedback": {
+        "success": "Thank you! Your message has been sent successfully. Our counselling team will contact you within 24 hours.",
+        "failure": "Failed to send message. Please try again.",
+        "networkError": "Network error. Please check your internet connection or call us directly."
+      }
+    },
+    "officeContact": {
+      "generalEnquiriesLabel": "General Enquiries",
+      "admissionsLabel": "Admissions & Guidance",
+      "schoolRelationsLabel": "School Relations",
+      "partnershipsLabel": "Global Partnerships"
+    },
+    "branchesSection": {
+      "badge": "Pan-India Presence",
+      "title": "Visit Our Branch Offices",
+      "description": "Book a face-to-face consultation at any of our counselling centres in Delhi, Bihar, and Madhya Pradesh.",
+      "branchTitleSuffix": "Branch",
+      "directionsLabel": "Get Directions"
+    },
+    "mobileActions": {
+      "callLabel": "Call Now",
+      "whatsappLabel": "WhatsApp",
+      "whatsappMessage": "Hi Edu-Hawk, I have an inquiry.",
+      "messageLabel": "Send Msg"
+    }
   },
   "branches": [
     {

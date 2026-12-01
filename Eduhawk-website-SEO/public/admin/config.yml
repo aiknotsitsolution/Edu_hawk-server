@@ -187,14 +187,112 @@ collections:
               - { label: "Heading", name: "title", widget: "string" }
               - { label: "Subtitle", name: "subtitle", widget: "text" }
               - { label: "Hero Image", name: "image", widget: "image", required: false }
+              - { label: "Hero Image Alt Text", name: "imageAlt", widget: "string", required: false }
           - label: "Contact Info"
             name: "contactInfo"
             widget: "object"
             fields:
               - { label: "Phone", name: "phone", widget: "string" }
+              - { label: "Alternate Phone", name: "altPhone", widget: "string" }
               - { label: "Email", name: "email", widget: "string" }
+              - { label: "Admissions Email", name: "admissionsEmail", widget: "string" }
+              - { label: "School Relations Email", name: "schoolRelationsEmail", widget: "string" }
+              - { label: "Partnerships Email", name: "partnershipsEmail", widget: "string" }
               - { label: "WhatsApp", name: "whatsapp", widget: "string" }
-              - { label: "Address", name: "address", widget: "string" }
+              - { label: "Head Office Address", name: "address", widget: "text" }
+              - label: "Head Office Google Maps Embed URL"
+                name: "mapEmbedUrl"
+                widget: "string"
+                hint: "Paste the src URL from Google Maps > Share > Embed a map."
+          - label: "Head Office Card"
+            name: "officeCard"
+            widget: "object"
+            fields:
+              - { label: "Office Badge", name: "badge", widget: "string" }
+              - { label: "Opening Days", name: "hours", widget: "string" }
+              - { label: "Office Title", name: "title", widget: "string" }
+              - { label: "Direct Helpline Label", name: "directHelplineLabel", widget: "string" }
+              - { label: "Office Hours Label", name: "officeHoursLabel", widget: "string" }
+              - { label: "Office Hours", name: "officeHours", widget: "string" }
+              - { label: "Map Accessible Title", name: "mapTitle", widget: "string" }
+          - label: "Page Content"
+            name: "content"
+            widget: "object"
+            fields:
+              - { label: "Page Heading (SEO)", name: "pageTitle", widget: "string" }
+              - { label: "Enquiry Form Badge", name: "quickEnquiryLabel", widget: "string" }
+              - label: "Enquiry Form"
+                name: "form"
+                widget: "object"
+                fields:
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+                  - { label: "First Name Label", name: "firstNameLabel", widget: "string" }
+                  - { label: "Last Name Label", name: "lastNameLabel", widget: "string" }
+                  - { label: "Email Label", name: "emailLabel", widget: "string" }
+                  - { label: "Phone Label", name: "phoneLabel", widget: "string" }
+                  - { label: "Subject Label", name: "subjectLabel", widget: "string" }
+                  - { label: "Message Label", name: "messageLabel", widget: "string" }
+                  - { label: "First Name Placeholder", name: "firstNamePlaceholder", widget: "string" }
+                  - { label: "Last Name Placeholder", name: "lastNamePlaceholder", widget: "string" }
+                  - { label: "Email Placeholder", name: "emailPlaceholder", widget: "string" }
+                  - { label: "Phone Placeholder", name: "phonePlaceholder", widget: "string" }
+                  - { label: "Message Placeholder", name: "messagePlaceholder", widget: "string" }
+                  - { label: "Word Count Label", name: "wordCountLabel", widget: "string" }
+                  - label: "Subject Options"
+                    name: "subjects"
+                    widget: "list"
+                    fields:
+                      - { label: "Option Value", name: "value", widget: "string" }
+                      - { label: "Option Label", name: "label", widget: "string" }
+                  - { label: "Submit Button Label", name: "submitLabel", widget: "string" }
+                  - { label: "Submitting Label", name: "submittingLabel", widget: "string" }
+                  - { label: "Privacy Notice", name: "privacyNotice", widget: "text" }
+                  - label: "Validation Messages"
+                    name: "validation"
+                    widget: "object"
+                    fields:
+                      - { label: "First Name Required", name: "firstNameRequired", widget: "string" }
+                      - { label: "Last Name Required", name: "lastNameRequired", widget: "string" }
+                      - { label: "Email Required", name: "emailRequired", widget: "string" }
+                      - { label: "Invalid Email", name: "emailInvalid", widget: "string" }
+                      - { label: "Invalid Phone", name: "phoneInvalid", widget: "string" }
+                      - { label: "Message Required", name: "messageRequired", widget: "string" }
+                      - { label: "Message Minimum Words", name: "messageMinWords", widget: "string" }
+                      - { label: "Invalid Form", name: "formInvalid", widget: "string" }
+                      - { label: "reCAPTCHA Required", name: "captchaRequired", widget: "string" }
+                  - label: "Submission Messages"
+                    name: "feedback"
+                    widget: "object"
+                    fields:
+                      - { label: "Success Message", name: "success", widget: "text" }
+                      - { label: "Failure Message", name: "failure", widget: "string" }
+                      - { label: "Network Error Message", name: "networkError", widget: "text" }
+              - label: "Office Contact Labels"
+                name: "officeContact"
+                widget: "object"
+                fields:
+                  - { label: "General Enquiries Label", name: "generalEnquiriesLabel", widget: "string" }
+                  - { label: "Admissions Label", name: "admissionsLabel", widget: "string" }
+                  - { label: "School Relations Label", name: "schoolRelationsLabel", widget: "string" }
+                  - { label: "Partnerships Label", name: "partnershipsLabel", widget: "string" }
+              - label: "Branch Section"
+                name: "branchesSection"
+                widget: "object"
+                fields:
+                  - { label: "Badge", name: "badge", widget: "string" }
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+                  - { label: "Branch Card Title Suffix", name: "branchTitleSuffix", widget: "string" }
+                  - { label: "Directions Link Label", name: "directionsLabel", widget: "string" }
+              - label: "Mobile Action Bar"
+                name: "mobileActions"
+                widget: "object"
+                fields:
+                  - { label: "Call Button Label", name: "callLabel", widget: "string" }
+                  - { label: "WhatsApp Button Label", name: "whatsappLabel", widget: "string" }
+                  - { label: "WhatsApp Message", name: "whatsappMessage", widget: "string" }
+                  - { label: "Message Button Label", name: "messageLabel", widget: "string" }
           - label: "Branch Offices"
             name: "branches"
             widget: "list"
