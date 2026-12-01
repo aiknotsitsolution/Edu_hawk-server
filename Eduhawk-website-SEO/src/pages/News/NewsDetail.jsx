@@ -19,7 +19,7 @@ const API_BASE =
     ? `${import.meta.env.VITE_API_URL}/api/v1/news`
     : typeof window !== "undefined" && window.location.hostname === "localhost"
     ? "http://localhost:8000/api/v1/news"
-    : "https://edu-hawk-server.onrender.com/api/v1/news";
+    : "https://api.eduhawk.in/api/v1/news";
 
 export default function NewsDetail() {
   const { slugOrId } = useParams();

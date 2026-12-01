@@ -18,7 +18,7 @@
 // } from "react-icons/fa";
 // import { IoMdClose } from "react-icons/io";
 
-// const API = "https://edu-hawk-server.onrender.com/api/query/all";
+// const API = "https://api.eduhawk.in/api/query/all";
 
 // const Query = () => {
 //   const [data, setData] = useState([]);
@@ -160,7 +160,7 @@
 
 //     setDeletingId(id);
 //     try {
-//       const res = await fetch(`https://edu-hawk-server.onrender.com/api/query/delete/${id}`, {
+//       const res = await fetch(`https://api.eduhawk.in/api/query/delete/${id}`, {
 //         method: "DELETE",
 //       });
 //       if (!res.ok) throw new Error("Delete failed");
@@ -485,7 +485,7 @@ import {
   GraduationCap,
 } from "lucide-react";
 
-const API = "https://edu-hawk-server.onrender.com/api/query/all";
+const API = "https://api.eduhawk.in/api/query/all";
 
 const Query = () => {
   const [data, setData] = useState([]);
@@ -621,7 +621,7 @@ const Query = () => {
     setDeletingId(id);
     try {
       const res = await fetch(
-        `https://edu-hawk-server.onrender.com/api/query/delete/${id}`,
+        `https://api.eduhawk.in/api/query/delete/${id}`,
         {
           method: "DELETE",
         },

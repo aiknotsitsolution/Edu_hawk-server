@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://edu-hawk-server.onrender.com/api/technology/category",
+  baseURL: "https://api.eduhawk.in/api/blogcategory",
 });
 
 // CREATE

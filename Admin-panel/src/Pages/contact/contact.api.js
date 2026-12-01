@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "https://edu-hawk-server.onrender.com/api/contact";
+const API = "https://api.eduhawk.in/api/contact";
 
 // GET All Contacts
 export const getContactsApi = () => {

@@ -42,7 +42,7 @@ export const loginUser = createAsyncThunk(
   async (credentials, { rejectWithValue }) => {
     try {
       const response = await axios.post(
-        "https://edu-hawk-server.onrender.com/api/auth/login",
+        "https://api.eduhawk.in/api/auth/login",
         credentials,
         {
           headers: { "Content-Type": "application/json" },
@@ -71,7 +71,7 @@ export const restoreSession = createAsyncThunk(
 
     try {
       const response = await axios.get(
-        "https://edu-hawk-server.onrender.com/api/auth/me",
+        "https://api.eduhawk.in/api/auth/me",
         {
           headers,
           withCredentials: true,
@@ -87,12 +87,12 @@ export const restoreSession = createAsyncThunk(
       if (err.response?.status === 401) {
         try {
           await axios.post(
-            "https://edu-hawk-server.onrender.com/api/auth/refresh",
+            "https://api.eduhawk.in/api/auth/refresh",
             {},
             { headers, withCredentials: true },
           );
           const refreshedResponse = await axios.get(
-            "https://edu-hawk-server.onrender.com/api/auth/me",
+            "https://api.eduhawk.in/api/auth/me",
             { headers, withCredentials: true },
           );
           return refreshedResponse.data;
@@ -118,7 +118,7 @@ export const logoutUser = createAsyncThunk("auth/logout", async () => {
 
   try {
     await axios.post(
-      "https://edu-hawk-server.onrender.com/api/auth/logout",
+      "https://api.eduhawk.in/api/auth/logout",
       {},
       { headers, withCredentials: true },
     );
