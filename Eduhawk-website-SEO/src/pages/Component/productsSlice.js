@@ -1,13 +1,15 @@
 import { createSlice, createAsyncThunk } from "@reduxjs/toolkit";
 
 // Render API:
-const API_BASE = "https://edu-hawk-server.onrender.com";
+const API_BASE = "https://api.eduhawk.in";
 
 // Fetch All Products
 export const fetchProducts = createAsyncThunk(
   "products/fetchProducts",
-  async (_, { getState, rejectWithValue }) => {
-    try {
+  async (_, { getState, rejectWithValue }) =>
+  {
+    try
+    {
       const { activeCategory, searchQuery, currentPage, itemsPerPage } =
         getState().products;
       const params = new URLSearchParams({
@@ -19,16 +21,19 @@ export const fetchProducts = createAsyncThunk(
       if (searchQuery) params.set("search", searchQuery);
 
       let res;
-      try {
+      try
+      {
         res = await fetch(
           `${API_BASE}/api/product/paginated?${params.toString()}`,
         );
         if (!res.ok) throw new Error("Paginated endpoint not available");
-      } catch {
+      } catch
+      {
         res = await fetch(`${API_BASE}/api/product`);
       }
 
-      if (!res.ok) {
+      if (!res.ok)
+      {
         throw new Error(`HTTP ${res.status} – ${res.statusText}`);
       }
 
@@ -36,7 +41,8 @@ export const fetchProducts = createAsyncThunk(
       let allProducts = Array.isArray(json?.data) ? json.data : [];
 
       // If server provides pagination, return it directly
-      if (json?.pagination && json.pagination.total !== undefined) {
+      if (json?.pagination && json.pagination.total !== undefined)
+      {
         return {
           products: allProducts,
           pagination: json.pagination,
@@ -44,8 +50,10 @@ export const fetchProducts = createAsyncThunk(
       }
 
       // Client-side filtering & pagination fallback
-      if (activeCategory && activeCategory !== "All") {
-        allProducts = allProducts.filter((p) => {
+      if (activeCategory && activeCategory !== "All")
+      {
+        allProducts = allProducts.filter((p) =>
+        {
           const catName = p.category?.name || p.category;
           return (
             catName &&
@@ -54,9 +62,11 @@ export const fetchProducts = createAsyncThunk(
         });
       }
 
-      if (searchQuery) {
+      if (searchQuery)
+      {
         const q = searchQuery.toLowerCase();
-        allProducts = allProducts.filter((p) => {
+        allProducts = allProducts.filter((p) =>
+        {
           return (
             (p.name && p.name.toLowerCase().includes(q)) ||
             (p.description && p.description.toLowerCase().includes(q))
@@ -81,7 +91,8 @@ export const fetchProducts = createAsyncThunk(
           limit: itemsPerPage,
         },
       };
-    } catch (err) {
+    } catch (err)
+    {
       return rejectWithValue(err.message || "Failed to load products");
     }
   },
@@ -89,13 +100,17 @@ export const fetchProducts = createAsyncThunk(
 
 export const fetchCategories = createAsyncThunk(
   "products/fetchCategories",
-  async (_, { rejectWithValue }) => {
-    try {
+  async (_, { rejectWithValue }) =>
+  {
+    try
+    {
       let res;
-      try {
+      try
+      {
         res = await fetch(`${API_BASE}/api/blogcategory`);
         if (!res.ok) throw new Error("blogcategory not ok");
-      } catch {
+      } catch
+      {
         res = await fetch(`${API_BASE}/api/category`);
       }
 
@@ -105,7 +120,8 @@ export const fetchCategories = createAsyncThunk(
       return (json?.data ?? [])
         .map((category) => category?.name)
         .filter(Boolean);
-    } catch (err) {
+    } catch (err)
+    {
       return rejectWithValue(err.message || "Failed to load categories");
     }
   },
@@ -114,9 +130,11 @@ export const fetchCategories = createAsyncThunk(
 // Fetch Single Product by slug or ID with fallback support
 export const fetchProductBySlugOrId = createAsyncThunk(
   "products/fetchProductBySlugOrId",
-  async (value, { rejectWithValue }) => {
+  async (value, { rejectWithValue }) =>
+  {
     const target = value?.toString?.().trim();
-    if (!target) {
+    if (!target)
+    {
       return rejectWithValue("Invalid blog identifier");
     }
 
@@ -126,30 +144,37 @@ export const fetchProductBySlugOrId = createAsyncThunk(
       `${API_BASE}/api/product/slug/${target}`,
     ];
 
-    const fetchCandidate = async (url) => {
-      try {
+    const fetchCandidate = async (url) =>
+    {
+      try
+      {
         const res = await fetch(url);
         if (res.status === 404) return null;
         if (!res.ok) throw new Error(`HTTP ${res.status} – ${res.statusText}`);
         return res;
-      } catch {
+      } catch
+      {
         return null;
       }
     };
 
-    try {
-      for (const url of endpointCandidates) {
+    try
+    {
+      for (const url of endpointCandidates)
+      {
         const res = await fetchCandidate(url);
         if (!res) continue;
 
         const json = await res.json();
         const product = json?.data ?? json;
-        if (product && (product._id || product.name)) {
+        if (product && (product._id || product.name))
+        {
           return product;
         }
       }
       throw new Error("Product not found");
-    } catch (err) {
+    } catch (err)
+    {
       return rejectWithValue(err.message || "Failed to fetch product");
     }
   },
@@ -175,65 +200,80 @@ const productsSlice = createSlice({
   name: "products",
   initialState,
   reducers: {
-    setActiveCategory: (state, action) => {
+    setActiveCategory: (state, action) =>
+    {
       state.activeCategory = action.payload;
       state.currentPage = 1;
     },
-    setSearchQuery: (state, action) => {
+    setSearchQuery: (state, action) =>
+    {
       state.searchQuery = action.payload.trim();
       state.currentPage = 1;
     },
-    setCurrentPage: (state, action) => {
+    setCurrentPage: (state, action) =>
+    {
       state.currentPage = Number(action.payload);
     },
-    resetFilters: (state) => {
+    resetFilters: (state) =>
+    {
       state.activeCategory = "All";
       state.searchQuery = "";
       state.currentPage = 1;
     },
-    clearCurrentProduct: (state) => {
+    clearCurrentProduct: (state) =>
+    {
       state.currentProduct = null;
       state.relatedPosts = [];
     },
   },
-  extraReducers: (builder) => {
+  extraReducers: (builder) =>
+  {
     builder
       // Fetch All Products
-      .addCase(fetchProducts.pending, (state) => {
+      .addCase(fetchProducts.pending, (state) =>
+      {
         state.status = "loading";
         state.error = null;
       })
-      .addCase(fetchProducts.fulfilled, (state, action) => {
+      .addCase(fetchProducts.fulfilled, (state, action) =>
+      {
         state.status = "succeeded";
         const items = action.payload.products || [];
         state.products = items;
 
-        if (action.payload.pagination && action.payload.pagination.total !== undefined) {
+        if (action.payload.pagination && action.payload.pagination.total !== undefined)
+        {
           state.totalItems = action.payload.pagination.total;
           state.totalPages = action.payload.pagination.totalPages || 1;
-        } else {
+        } else
+        {
           state.totalItems = items.length;
           state.totalPages = Math.ceil(items.length / state.itemsPerPage) || 1;
         }
       })
-      .addCase(fetchProducts.rejected, (state, action) => {
+      .addCase(fetchProducts.rejected, (state, action) =>
+      {
         state.status = "failed";
         state.error = action.payload;
       })
-      .addCase(fetchCategories.fulfilled, (state, action) => {
+      .addCase(fetchCategories.fulfilled, (state, action) =>
+      {
         state.categories = ["All", ...new Set(action.payload)];
       })
 
       // Fetch Single Product by Slug or ID
-      .addCase(fetchProductBySlugOrId.pending, (state) => {
+      .addCase(fetchProductBySlugOrId.pending, (state) =>
+      {
         state.detailStatus = "loading";
         state.error = null;
       })
-      .addCase(fetchProductBySlugOrId.fulfilled, (state, action) => {
+      .addCase(fetchProductBySlugOrId.fulfilled, (state, action) =>
+      {
         state.detailStatus = "succeeded";
         state.currentProduct = action.payload;
       })
-      .addCase(fetchProductBySlugOrId.rejected, (state, action) => {
+      .addCase(fetchProductBySlugOrId.rejected, (state, action) =>
+      {
         state.detailStatus = "failed";
         state.error = action.payload;
       });
@@ -263,7 +303,8 @@ export const selectTotalItems = (state) => state.products.totalItems;
 export const selectTotalPages = (state) => state.products.totalPages;
 
 // Visible Products Selector
-export const selectVisibleProducts = (state) => {
+export const selectVisibleProducts = (state) =>
+{
   return {
     items: state.products.products,
     totalItems: state.products.totalItems,

@@ -39,7 +39,7 @@ const CreateProduct = () => {
       try {
         setFetchingCategories(true);
         const response = await fetch(
-          "https://edu-hawk-server.onrender.com/api/blogcategory",
+          "https://api.eduhawk.in/api/blogcategory",
         );
         if (!response.ok) throw new Error("Failed to load categories");
         const result = await response.json();

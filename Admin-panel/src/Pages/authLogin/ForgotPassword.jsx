@@ -14,7 +14,7 @@ export default function ForgotPassword() {
     setLoading(true);
     try {
       const response = await axios.post(
-        "https://edu-hawk-server.onrender.com/api/auth/forgot-password",
+        "https://api.eduhawk.in/api/auth/forgot-password",
         { email },
       );
       setMessage(response.data.message);

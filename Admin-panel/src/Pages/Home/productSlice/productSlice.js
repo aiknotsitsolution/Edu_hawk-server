@@ -5,7 +5,7 @@
 //   'product/fetchCategories',
 //   async (_, { rejectWithValue }) => {
 //     try {
-//       const response = await fetch("https://edu-hawk-server.onrender.com/api/blogcategory");
+//       const response = await fetch("https://api.eduhawk.in/api/blogcategory");
 //       if (!response.ok) throw new Error("Failed to load categories");
 
 //       const result = await response.json();
@@ -118,16 +118,19 @@ import { createProductApi } from "../product.api"; // adjust path
 
 export const fetchCategories = createAsyncThunk(
   "product/fetchCategories",
-  async (_, { rejectWithValue }) => {
-    try {
+  async (_, { rejectWithValue }) =>
+  {
+    try
+    {
       const res = await fetch(
-        "https://edu-hawk-server.onrender.com/api/blogcategory",
+        "https://api.eduhawk.in/api/blogcategory",
       );
       if (!res.ok) throw new Error("Failed to load categories");
       const data = await res.json();
       if (!data.success) throw new Error(data.message || "Failed");
       return data.data || [];
-    } catch (err) {
+    } catch (err)
+    {
       return rejectWithValue(err.message);
     }
   },
@@ -135,14 +138,18 @@ export const fetchCategories = createAsyncThunk(
 
 export const createProduct = createAsyncThunk(
   "product/createProduct",
-  async (formData, { rejectWithValue }) => {
-    try {
+  async (formData, { rejectWithValue }) =>
+  {
+    try
+    {
       const response = await createProductApi(formData);
-      if (!response.data?.success) {
+      if (!response.data?.success)
+      {
         throw new Error(response.data?.message || "Creation failed");
       }
       return response.data;
-    } catch (err) {
+    } catch (err)
+    {
       return rejectWithValue(err.response?.data?.message || err.message);
     }
   },
@@ -167,43 +174,54 @@ const productSlice = createSlice({
   name: "product",
   initialState,
   reducers: {
-    setFormField: (state, { payload: { field, value } }) => {
+    setFormField: (state, { payload: { field, value } }) =>
+    {
       state.form[field] = value;
     },
-    setImages: (state, { payload }) => {
+    setImages: (state, { payload }) =>
+    {
       state.form.images = payload;
     },
-    resetForm: (state) => {
+    resetForm: (state) =>
+    {
       state.form = { name: "", description: "", category: "", images: [] };
     },
-    clearError: (state) => {
+    clearError: (state) =>
+    {
       state.error = null;
     },
   },
-  extraReducers: (builder) => {
+  extraReducers: (builder) =>
+  {
     builder
-      .addCase(fetchCategories.pending, (state) => {
+      .addCase(fetchCategories.pending, (state) =>
+      {
         state.status.fetchingCategories = true;
         state.error = null;
       })
-      .addCase(fetchCategories.fulfilled, (state, action) => {
+      .addCase(fetchCategories.fulfilled, (state, action) =>
+      {
         state.status.fetchingCategories = false;
         state.categories = action.payload;
       })
-      .addCase(fetchCategories.rejected, (state, action) => {
+      .addCase(fetchCategories.rejected, (state, action) =>
+      {
         state.status.fetchingCategories = false;
         state.error = action.payload;
       })
 
-      .addCase(createProduct.pending, (state) => {
+      .addCase(createProduct.pending, (state) =>
+      {
         state.status.loading = true;
         state.error = null;
       })
-      .addCase(createProduct.fulfilled, (state) => {
+      .addCase(createProduct.fulfilled, (state) =>
+      {
         state.status.loading = false;
         state.form = { name: "", description: "", category: "", images: [] };
       })
-      .addCase(createProduct.rejected, (state, action) => {
+      .addCase(createProduct.rejected, (state, action) =>
+      {
         state.status.loading = false;
         state.error = action.payload;
       });

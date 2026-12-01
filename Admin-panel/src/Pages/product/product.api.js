@@ -1,22 +1,25 @@
 import axios from "axios";
 
-const API_URL = "https://edu-hawk-server.onrender.com/api/product";
+const API_URL = "https://api.eduhawk.in/api/product";
 
-export const createProductApi = (formData) => {
+export const createProductApi = (formData) =>
+{
   return axios.post(API_URL, formData, {
     headers: { "Content-Type": "multipart/form-data" },
   });
 };
 
-export const updateHomeApi = (id, data) => {
+export const updateHomeApi = (id, data) =>
+{
   return axios.put(
-    `https://edu-hawk-server.onrender.com/api/updatehome/${id}`,
+    `https://api.eduhawk.in/api/updatehome/${id}`,
     data,
   );
 };
 export const deleteHomeApi = (id) => axios.delete(`${API_URL}/${id}`);
 
-export const getProductsApi = () => {
+export const getProductsApi = () =>
+{
   return axios.get(API_URL);
 };
 export const getPaginatedProductsApi = ({
@@ -24,6 +27,6 @@ export const getPaginatedProductsApi = ({
   limit = 10,
   search = "",
 } = {}) =>
-  axios.get("https://edu-hawk-server.onrender.com/api/product/paginated", {
+  axios.get("https://api.eduhawk.in/api/product/paginated", {
     params: { page, limit, search },
   });

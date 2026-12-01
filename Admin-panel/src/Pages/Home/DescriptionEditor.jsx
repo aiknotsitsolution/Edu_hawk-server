@@ -55,7 +55,7 @@ class CustomUploadAdapter {
 
     try {
       const res = await fetch(
-        "https://edu-hawk-server.onrender.com/api/upload-description-image",
+        "https://api.eduhawk.in/api/upload-description-image",
         {
           method: "POST",
           body: formData,

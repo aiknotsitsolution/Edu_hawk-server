@@ -43,7 +43,7 @@ export default function ProductTable() {
         }),
         categories.length
           ? Promise.resolve({ success: true, data: categories })
-          : fetch("https://edu-hawk-server.onrender.com/api/blogcategory").then(
+          : fetch("https://api.eduhawk.in/api/blogcategory").then(
               (r) => r.json(),
             ),
       ]);

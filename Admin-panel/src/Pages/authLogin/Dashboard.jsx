@@ -49,19 +49,19 @@
 //         const [usersRes, queriesRes, contactsRes, productsRes, categoriesRes] =
 //           await Promise.all([
 //             axios
-//               .get("https://edu-hawk-server.onrender.com/api/users")
+//               .get("https://api.eduhawk.in/api/users")
 //               .catch(() => ({ data: { data: [] } })),
 //             axios
-//               .get("https://edu-hawk-server.onrender.com/api/query/all")
+//               .get("/api/query/all")
 //               .catch(() => ({ data: { data: [] } })),
 //             axios
-//               .get("https://edu-hawk-server.onrender.com/api/contact")
+//               .get("/api/contact")
 //               .catch(() => ({ data: { data: [] } })),
 //             axios
-//               .get("https://edu-hawk-server.onrender.com/api/product")
+//               .get("/api/product")
 //               .catch(() => ({ data: { data: [] } })),
 //             axios
-//               .get("https://edu-hawk-server.onrender.com/api/blogcategory")
+//               .get("/api/blogcategory")
 //               .catch(() => ({ data: { data: [] } })),
 //           ]);
 
@@ -512,19 +512,19 @@ const Dashboard = () => {
         const [usersRes, queriesRes, contactsRes, productsRes, categoriesRes] =
           await Promise.all([
             axios
-              .get("https://edu-hawk-server.onrender.com/api/users")
+              .get("https://api.eduhawk.in/api/users")
               .catch(() => ({ data: { data: [] } })),
             axios
-              .get("https://edu-hawk-server.onrender.com/api/query/all")
+              .get("https://api.eduhawk.in/api/query/all")
               .catch(() => ({ data: { data: [] } })),
             axios
-              .get("https://edu-hawk-server.onrender.com/api/contact")
+              .get("https://api.eduhawk.in/api/contact")
               .catch(() => ({ data: { data: [] } })),
             axios
-              .get("https://edu-hawk-server.onrender.com/api/product")
+              .get("https://api.eduhawk.in/api/product")
               .catch(() => ({ data: { data: [] } })),
             axios
-              .get("https://edu-hawk-server.onrender.com/api/blogcategory")
+              .get("https://api.eduhawk.in/api/blogcategory")
               .catch(() => ({ data: { data: [] } })),
           ]);
 

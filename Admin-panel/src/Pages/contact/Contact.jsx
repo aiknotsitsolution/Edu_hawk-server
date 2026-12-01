@@ -42,7 +42,7 @@
 //     try {
 //       setLoading(true);
 //       setError(null);
-//       const res = await axios.get("https://edu-hawk-server.onrender.com/api/contact");
+//       const res = await axios.get("https://api.eduhawk.in/api/contact");
 //       const contacts = Array.isArray(res.data)
 //         ? res.data
 //         : res.data?.data || [];
@@ -144,7 +144,7 @@
 
 //     setDeletingId(id);
 //     try {
-//       await axios.delete(`https://edu-hawk-server.onrender.com/api/contact/${id}`);
+//       await axios.delete(`https://api.eduhawk.in/api/contact/${id}`);
 //       setData((prev) => prev.filter((item) => item._id !== id));
 //       showToast("Message deleted successfully", "success");
 //     } catch (err) {
@@ -439,7 +439,7 @@ const Contact = () => {
       setLoading(true);
       setError(null);
       const res = await axios.get(
-        "https://edu-hawk-server.onrender.com/api/contact",
+        "https://api.eduhawk.in/api/contact",
       );
       const contacts = Array.isArray(res.data)
         ? res.data
@@ -532,7 +532,7 @@ const Contact = () => {
     setDeletingId(id);
     try {
       await axios.delete(
-        `https://edu-hawk-server.onrender.com/api/contact/${id}`,
+        `https://api.eduhawk.in/api/contact/${id}`,
       );
       setData((prev) => prev.filter((item) => item._id !== id));
       toast.success("Message deleted successfully");
